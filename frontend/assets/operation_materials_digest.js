@@ -1,0 +1,1 @@
+window.SUPPLEMENTAL_OPERATION_MATERIALS_DIGEST = {"coverage_ratio": 0.9941, "digest_id": "SUPPLEMENTAL-OPERATION-MECHANISM-EXPANSION-V1", "includes_gorbachev_memoirs": true, "mechanism_rows": 61, "operationMaterialsStatus": "active", "operationMaterialsStatusText": "补充史料矩阵已接入：37个来源、23996页、61条机制行", "page_count": 23996, "source_count": 37, "visibility": "frontend_counts_only"};

@@ -1,0 +1,34 @@
+{
+  "table_id": "exo-energy-oil-price-v1",
+  "kind": "exogenous_historical_series",
+  "compiled": "2026-06-12",
+  "title": "外生历史序列：乌拉尔/布伦特原油现货价 + 苏联能源创汇锚点（1984-1991）",
+  "hard_rule": "外生历史输入序列：模型与运行时不得修改这些值；仅由玩家决策缓冲其向计算态的传导。结局由计算态得出，绝不把任何外生数字写成强制结局。真实缺口优先权威源回填，无法定值者标 calibration_missing 并留研究线索，绝不臆造。",
+  "consumption_status": "wired_to_hard_currency_settlement",
+  "consumption_note": "本表已由运行时只读消费：model_adapter._hard_currency_external_account 将油价锚点、能源创汇锚和硬通货约束合成为硬通货月账，并通过 FORM-FISCAL-003、external_economy_feedback_state 与能源/粮食进口/国际金融等后续状态相连。外生值仍不可由模型或玩家改写；玩家只能缓冲其传导效果。",
+  "primary_unit": "USD_per_barrel",
+  "basis_caveat": "西方现货价(Urals/Brent)为苏联实际出口价的代理；苏联对经互会能源出口价滞后且部分以可转移卢布结算，接入结算前须先解决换算基差。毛口径与实现价有别。",
+  "series": [
+    {"date": "1984-01", "value": 28.55, "evidence_grade": "C", "source_id": "EXO-OIL-SRC-01", "note": "高位基期。"},
+    {"date": "1985-06", "value_band": "27-28", "evidence_grade": "C", "source_id": "EXO-OIL-SRC-01", "note": "模拟起点 M01；1985-09 沙特变政前仍在高位。"},
+    {"date": "1986-01-31", "value": 19.95, "evidence_grade": "C", "source_id": "EXO-OIL-SRC-02", "note": "崩塌后首个低位锚。"},
+    {"date": "1986-12", "value_band": "<22", "evidence_grade": "C", "source_id": "EXO-OIL-SRC-02", "note": "进入持续低位区间。"},
+    {"date": "1990-08", "value_band": "<22_until_here", "evidence_grade": "C", "source_id": "EXO-OIL-SRC-02", "note": "低位区间延续至 1990-08 伊拉克入侵科威特，此后短暂回升。"}
+  ],
+  "trigger_events": [
+    {"date": "1985-09-13", "event": "沙特放弃限产（产量×5.5、价格÷6.1）", "role": "1986 年油价崩塌的外生触发；不得写成强制结局，仅作外生输入冲击。", "evidence_grade": "C", "source_id": "EXO-OIL-SRC-02"}
+  ],
+  "related_baseline_points": [
+    {"key": "soviet_oil_hard_currency_earnings_1985", "value": 13.5, "unit": "billion_usd_per_year", "evidence_grade": "C", "source_id": "EXO-OIL-SRC-03", "note": "约值。运行时作为一九八五硬通货创汇锚进入硬通货月账；后续如补入出口量和实现价，可继续细分为物理产量与价格基差。"},
+    {"key": "energy_share_of_hard_currency_1985", "value": 0.60, "value_band": "0.60-0.67", "unit": "share_of_hard_currency_income", "evidence_grade": "C", "source_id": "EXO-OIL-SRC-03", "note": "专家口径约 2/3；1973-85 能源占硬通货增量收入≈80%。落表区分存量比 vs 增量比。"}
+  ],
+  "remaining_gaps": [
+    "苏联对经互会能源出口的可转移卢布结算价 vs 西方现货价的换算基差（用于深化 FORM-WEST-001/FORM-FISCAL-003 的外部约束分解）。",
+    "Narkhoz 1985（582pp）石油物理产量的 OCR 提取（证据A，落物理量前必做）。"
+  ],
+  "sources": [
+    {"source_id": "EXO-OIL-SRC-01", "name": "OilPrice.com", "note": "Urals/Brent 历史现货价。"},
+    {"source_id": "EXO-OIL-SRC-02", "name": "S&P Global", "note": "1985-86 价格轨迹与沙特变政。"},
+    {"source_id": "EXO-OIL-SRC-03", "name": "Wikipedia Soviet foreign trade / ASPertierra 摘述", "note": "能源出口创汇与硬通货占比。"}
+  ]
+}

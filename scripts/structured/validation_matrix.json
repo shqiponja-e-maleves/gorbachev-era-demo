@@ -1,0 +1,236 @@
+[
+  {
+    "failure_code": "CANDIDATE-CONTRACT-INVALID",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "AGENDA-CONTROL-STATE-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "TRACK-A-MECHANISM-STATE-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "INVALID-JSON",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "FULL-SCRIPT-READ-MISSING",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "SOURCE-BOUNDARY-INVALID",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "STRUCTURED-SCRIPT-RESOURCE-INVALID",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "MECHANISM-SOURCE-LINKAGE-MISSING",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "RULE-CALL-MISSING",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "MONTH-CONTINUITY-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "HARD-STATE-MISSING",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "MODEL-CALL-CONTRACT-INVALID",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "VALIDATION-RULE-STATE-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "SETTLEMENT-ACCURACY-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "UNION-INDICATOR-CLOSURE-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "CROSS-DOMAIN-BALANCE-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "FORMULA-REGISTRY-REFERENCE-INVALID",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "FORMULA-RECALCULATION-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "FISCAL-SUPPLY-MONEY-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "POLITBURO-VOTE-INVALID",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "CADRE-TRANSMISSION-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "REPUBLIC-AGGREGATE-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "REPUBLIC-UNION-ALIGNMENT-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "MILITARY-READINESS-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "ENDGAME-FACT-MAPPING-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "FRONTEND-LEAK-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "FRONTEND-PROJECTION-MISMATCH",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "KEY-FACT-CONCEALED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "HISTORICAL-PRESSURE-MISSING",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "QUARTER-AUDIT-MISSING",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "THRESHOLD-REGISTRY-INVALID",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "DIRECTIVE-ROUTING-INVALID",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "NUMERIC-FLOW-EVENT-MISSING",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "MECHANISM-CALL-AUDIT-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "LEDGER-LINKAGE-MISSING",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "D-GRADE-WRITTEN-AS-SUCCESS",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  },
+  {
+    "failure_code": "REGRESSION-SCENARIO-FAILED",
+    "frontend_message": "本轮结果未达发布条件",
+    "layer": "validation",
+    "severity": "blocker"
+  }
+]

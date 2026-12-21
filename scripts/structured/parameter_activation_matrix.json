@@ -1,0 +1,358 @@
+[
+  {
+    "applicability": "every_month_before_frontend_commit",
+    "audit_method": "hard_gate_then_weighted_score_threshold",
+    "candidate_paths": [
+      "validation_report.component_scores",
+      "validation_report.overall_score"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "score_thresholds",
+    "parameter_path": "score_thresholds",
+    "runtime_entrypoint": "ValidationEngine.load_weights_and_validate.overall_score_gate",
+    "runtime_layer": "validation",
+    "source_paragraph_ids": [
+      "P02246",
+      "P05433",
+      "P04159"
+    ],
+    "source_rule_ids": [
+      "FORM-RULE-355",
+      "FRONTEND-885",
+      "VIS-AUDIT-223"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "every_month_M01_M79",
+    "audit_method": "indicator_delta_range_and_source_group_check",
+    "candidate_paths": [
+      "numeric_flows[*].raw_delta",
+      "hard_state_candidate.union_indicators"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "base_indicator_deltas",
+    "parameter_path": "model_parameters.base_indicator_deltas",
+    "runtime_entrypoint": "MockRegressionAdapter.build_indicator_deltas.base_indicator_deltas",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P00073",
+      "P00086",
+      "P00075",
+      "P00085"
+    ],
+    "source_rule_ids": [
+      "VIS-AUDIT-021",
+      "VIS-AUDIT-025",
+      "FORM-RULE-016",
+      "FORM-RULE-022"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "when_user_directive_present",
+    "audit_method": "directive_delta_range_and_workstream_check",
+    "candidate_paths": [
+      "numeric_flows[*].raw_delta",
+      "directives_review[*]"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "directive_indicator_deltas",
+    "parameter_path": "model_parameters.directive_indicator_deltas",
+    "runtime_entrypoint": "MockRegressionAdapter.directive_indicator_deltas",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P00019",
+      "P00020",
+      "P00021",
+      "P00023",
+      "P00585"
+    ],
+    "source_rule_ids": [
+      "DIRECTIVE-006",
+      "DIRECTIVE-007",
+      "DIRECTIVE-008",
+      "DIRECTIVE-009",
+      "DIRECTIVE-040"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "when_directive_workstream_selected",
+    "audit_method": "workstream_delta_range_and_agency_routing_check",
+    "candidate_paths": [
+      "numeric_flows[*].responsibility_chain",
+      "state_delta.institutions"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "workstream_indicator_deltas",
+    "parameter_path": "model_parameters.workstream_indicator_deltas",
+    "runtime_entrypoint": "MockRegressionAdapter.workstream_indicator_deltas",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P00070",
+      "P00084",
+      "P00088",
+      "P00089"
+    ],
+    "source_rule_ids": [
+      "DIRECTIVE-017",
+      "FORM-RULE-021",
+      "FORM-RULE-024",
+      "FORM-RULE-025"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "every_month_after_M01",
+    "audit_method": "rollover_delta_range_and_lag_check",
+    "candidate_paths": [
+      "numeric_flows[*]",
+      "state_delta.review_queue"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "monthly_rollover_indicator_deltas",
+    "parameter_path": "model_parameters.monthly_rollover_indicator_deltas",
+    "runtime_entrypoint": "MockRegressionAdapter.monthly_rollover_indicator_deltas",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P00076",
+      "P00073",
+      "P00085"
+    ],
+    "source_rule_ids": [
+      "ENDGAME-001",
+      "VIS-AUDIT-021",
+      "FORM-RULE-022"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "historical_pressure_months_and_endgame_window",
+    "audit_method": "pressure_delta_range_and_conditioning_check",
+    "candidate_paths": [
+      "historical_pressure_sources[*]",
+      "numeric_flows[*].trigger_fact"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "historical_pressure_indicator_deltas",
+    "parameter_path": "model_parameters.historical_pressure_indicator_deltas",
+    "runtime_entrypoint": "MockRegressionAdapter.historical_pressure_indicator_deltas",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P00006",
+      "P00008",
+      "P00010",
+      "P00653"
+    ],
+    "source_rule_ids": [
+      "PRESSURE-001",
+      "DIRECTIVE-001",
+      "TIME-STATE-001",
+      "HARD-STATE-031"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "every_month_with_fiscal_supply_money_effect",
+    "audit_method": "fiscal_delta_range_and_conservation_check",
+    "candidate_paths": [
+      "hard_state_candidate.fiscal_ledger",
+      "state_delta.fiscal_ledger"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "fiscal_flow_deltas",
+    "parameter_path": "model_parameters.fiscal_flow_deltas",
+    "runtime_entrypoint": "MockRegressionAdapter.fiscal_ledger",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P00056",
+      "P00057",
+      "P00519",
+      "P00132"
+    ],
+    "source_rule_ids": [
+      "FORM-RULE-004",
+      "FORM-RULE-005",
+      "FORM-RULE-093",
+      "VIS-AUDIT-044"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "every_month_with_fiscal_supply_money_effect",
+    "audit_method": "historical_magnitude_dimensions_and_deficit_identity_check",
+    "candidate_paths": [
+      "hard_state_candidate.fiscal_ledger.historical_magnitude_account",
+      "state_delta.fiscal_ledger.historical_magnitude_account"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "fiscal_magnitude_defaults",
+    "parameter_path": "model_parameters.fiscal_magnitude_defaults",
+    "runtime_entrypoint": "MockRegressionAdapter.historical_magnitude_account",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P13003",
+      "P00056",
+      "P00057"
+    ],
+    "source_rule_ids": [
+      "VIS-AUDIT-298",
+      "FORM-RULE-004",
+      "FORM-RULE-005"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "every_month_with_fiscal_supply_money_effect",
+    "audit_method": "external_constraint_variable_and_aggregate_check",
+    "candidate_paths": [
+      "hard_state_candidate.fiscal_ledger.external_economic_constraints",
+      "state_delta.fiscal_ledger.external_economic_constraints"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "external_economic_deltas",
+    "parameter_path": "model_parameters.external_economic_deltas",
+    "runtime_entrypoint": "MockRegressionAdapter.external_economic_constraints",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P13005",
+      "P13004",
+      "P00056"
+    ],
+    "source_rule_ids": [
+      "FORM-RULE-618",
+      "FORM-RULE-617",
+      "FORM-RULE-004"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "every_month_with_republic_effect",
+    "audit_method": "republic_delta_range_and_changed_republic_check",
+    "candidate_paths": [
+      "hard_state_candidate.republic_ledger",
+      "state_delta.republic_ledger"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "republic_risk_deltas",
+    "parameter_path": "model_parameters.republic_risk_deltas",
+    "runtime_entrypoint": "MockRegressionAdapter.republic_ledger",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P00058",
+      "P00089",
+      "P00893",
+      "P00983"
+    ],
+    "source_rule_ids": [
+      "FORM-RULE-006",
+      "FORM-RULE-025",
+      "ENDGAME-040",
+      "DIRECTIVE-067"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "every_month_with_military_effect",
+    "audit_method": "readiness_delta_range_and_authorization_check",
+    "candidate_paths": [
+      "hard_state_candidate.military",
+      "state_delta.military"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "military_readiness_deltas",
+    "parameter_path": "model_parameters.military_readiness_deltas",
+    "runtime_entrypoint": "MockRegressionAdapter.military_readiness",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P00525",
+      "P00680",
+      "P00090",
+      "P00092"
+    ],
+    "source_rule_ids": [
+      "FORM-RULE-095",
+      "TIME-STATE-016",
+      "FORM-RULE-026",
+      "FORM-RULE-028"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "every_month_with_force_or_afghan_effect",
+    "audit_method": "fatigue_delta_range_and_lag_check",
+    "candidate_paths": [
+      "hard_state_candidate.military",
+      "state_delta.military"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "military_fatigue_deltas",
+    "parameter_path": "model_parameters.military_fatigue_deltas",
+    "runtime_entrypoint": "MockRegressionAdapter.military_fatigue",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P00525",
+      "P00680",
+      "P00090",
+      "P00597"
+    ],
+    "source_rule_ids": [
+      "FORM-RULE-095",
+      "TIME-STATE-016",
+      "FORM-RULE-026",
+      "FORM-RULE-107"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  },
+  {
+    "applicability": "when_politburo_vote_requested",
+    "audit_method": "vote_parameter_range_and_formal_member_only_check",
+    "candidate_paths": [
+      "politburo_vote_snapshot.formal_vote_totals",
+      "numeric_flows[*].formula_id"
+    ],
+    "closure_audit": "source_bound_range_limited_and_runtime_bound_before_frontend_commit",
+    "enabled": true,
+    "failure_code": "PARAMETER-REGISTRY-INVALID",
+    "parameter_group": "politburo_vote",
+    "parameter_path": "model_parameters.politburo_vote",
+    "runtime_entrypoint": "MockRegressionAdapter.politburo_vote_snapshot",
+    "runtime_layer": "model_candidate_and_validation",
+    "source_paragraph_ids": [
+      "P00063",
+      "P00064",
+      "P00149"
+    ],
+    "source_rule_ids": [
+      "FORM-RULE-011",
+      "FORM-RULE-012",
+      "FORM-RULE-042"
+    ],
+    "validation_method": "parameter_source_range_and_runtime_binding_check"
+  }
+]

@@ -1,0 +1,2227 @@
+{
+  "baseline_dimension_index": {
+    "agricultural_output": [
+      "ECON-SRC-07"
+    ],
+    "agriculture": [
+      "ECON-SRC-02"
+    ],
+    "capital_construction": [
+      "ECON-SRC-04"
+    ],
+    "capital_investment": [
+      "ECON-SRC-07"
+    ],
+    "cmea_trade": [
+      "ECON-SRC-01"
+    ],
+    "construction_lag": [
+      "ECON-SRC-04"
+    ],
+    "consumer_goods": [
+      "ECON-SRC-06"
+    ],
+    "consumption": [
+      "ECON-SRC-05"
+    ],
+    "energy": [
+      "ECON-SRC-06"
+    ],
+    "energy_exchange": [
+      "ECON-SRC-01"
+    ],
+    "enterprise_efficiency": [
+      "ECON-SRC-03"
+    ],
+    "external_credit": [
+      "ECON-SRC-01"
+    ],
+    "fixed_assets": [
+      "ECON-SRC-03"
+    ],
+    "fixed_investment": [
+      "ECON-SRC-04"
+    ],
+    "food_supply": [
+      "ECON-SRC-02"
+    ],
+    "foreign_trade": [
+      "ECON-SRC-01",
+      "ECON-SRC-07"
+    ],
+    "general_indicators": [
+      "ECON-SRC-05"
+    ],
+    "grain": [
+      "ECON-SRC-02"
+    ],
+    "gross_social_product": [
+      "ECON-SRC-07"
+    ],
+    "housing": [
+      "ECON-SRC-04"
+    ],
+    "industrial_capacity": [
+      "ECON-SRC-04"
+    ],
+    "industrial_output": [
+      "ECON-SRC-06",
+      "ECON-SRC-07"
+    ],
+    "infrastructure": [
+      "ECON-SRC-04"
+    ],
+    "intensification": [
+      "ECON-SRC-03"
+    ],
+    "investment": [
+      "ECON-SRC-05"
+    ],
+    "labor": [
+      "ECON-SRC-05"
+    ],
+    "labor_productivity": [
+      "ECON-SRC-03",
+      "ECON-SRC-07"
+    ],
+    "livestock": [
+      "ECON-SRC-02"
+    ],
+    "machine_building": [
+      "ECON-SRC-06"
+    ],
+    "material_production": [
+      "ECON-SRC-06"
+    ],
+    "national_income": [
+      "ECON-SRC-05",
+      "ECON-SRC-07"
+    ],
+    "population": [
+      "ECON-SRC-05"
+    ],
+    "procurement": [
+      "ECON-SRC-02"
+    ],
+    "production": [
+      "ECON-SRC-05"
+    ],
+    "quality": [
+      "ECON-SRC-03"
+    ],
+    "raw_materials": [
+      "ECON-SRC-06"
+    ],
+    "republic_food_balance": [
+      "ECON-SRC-02"
+    ],
+    "retail_trade": [
+      "ECON-SRC-07"
+    ],
+    "rural_investment": [
+      "ECON-SRC-02"
+    ],
+    "socialist_world_comparison": [
+      "ECON-SRC-01"
+    ],
+    "technology_dependence": [
+      "ECON-SRC-01"
+    ],
+    "technology_upgrade": [
+      "ECON-SRC-03"
+    ],
+    "transport": [
+      "ECON-SRC-07"
+    ],
+    "transport_load": [
+      "ECON-SRC-06"
+    ]
+  },
+  "baseline_row_count": 48,
+  "baseline_rows": [
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "cmea_trade",
+      "linked_formula_ids": [
+        "FORM-FISCAL-003",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001",
+        "FORM-ENDGAME-001"
+      ],
+      "linked_indicators": [
+        "国际环境",
+        "财政压力",
+        "供应稳定",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1986,
+      "row_id": "ECON-BASE-0001",
+      "source_id": "ECON-SRC-01",
+      "source_type": "mir_socializma_1986",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "socialist_world_comparison",
+      "linked_formula_ids": [
+        "FORM-FISCAL-003",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001",
+        "FORM-ENDGAME-001"
+      ],
+      "linked_indicators": [
+        "国际环境",
+        "财政压力",
+        "供应稳定",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1986,
+      "row_id": "ECON-BASE-0002",
+      "source_id": "ECON-SRC-01",
+      "source_type": "mir_socializma_1986",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "foreign_trade",
+      "linked_formula_ids": [
+        "FORM-FISCAL-003",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001",
+        "FORM-ENDGAME-001"
+      ],
+      "linked_indicators": [
+        "国际环境",
+        "财政压力",
+        "供应稳定",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1986,
+      "row_id": "ECON-BASE-0003",
+      "source_id": "ECON-SRC-01",
+      "source_type": "mir_socializma_1986",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "technology_dependence",
+      "linked_formula_ids": [
+        "FORM-FISCAL-003",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001",
+        "FORM-ENDGAME-001"
+      ],
+      "linked_indicators": [
+        "国际环境",
+        "财政压力",
+        "供应稳定",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1986,
+      "row_id": "ECON-BASE-0004",
+      "source_id": "ECON-SRC-01",
+      "source_type": "mir_socializma_1986",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "external_credit",
+      "linked_formula_ids": [
+        "FORM-FISCAL-003",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001",
+        "FORM-ENDGAME-001"
+      ],
+      "linked_indicators": [
+        "国际环境",
+        "财政压力",
+        "供应稳定",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1986,
+      "row_id": "ECON-BASE-0005",
+      "source_id": "ECON-SRC-01",
+      "source_type": "mir_socializma_1986",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "energy_exchange",
+      "linked_formula_ids": [
+        "FORM-FISCAL-003",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001",
+        "FORM-ENDGAME-001"
+      ],
+      "linked_indicators": [
+        "国际环境",
+        "财政压力",
+        "供应稳定",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1986,
+      "row_id": "ECON-BASE-0006",
+      "source_id": "ECON-SRC-01",
+      "source_type": "mir_socializma_1986",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "agriculture",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "供应稳定",
+        "财政压力",
+        "群众支持",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0007",
+      "source_id": "ECON-SRC-02",
+      "source_type": "narhoz_1987_apk",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "grain",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "供应稳定",
+        "财政压力",
+        "群众支持",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0008",
+      "source_id": "ECON-SRC-02",
+      "source_type": "narhoz_1987_apk",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "livestock",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "供应稳定",
+        "财政压力",
+        "群众支持",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0009",
+      "source_id": "ECON-SRC-02",
+      "source_type": "narhoz_1987_apk",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "food_supply",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "供应稳定",
+        "财政压力",
+        "群众支持",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0010",
+      "source_id": "ECON-SRC-02",
+      "source_type": "narhoz_1987_apk",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "procurement",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "供应稳定",
+        "财政压力",
+        "群众支持",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0011",
+      "source_id": "ECON-SRC-02",
+      "source_type": "narhoz_1987_apk",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "rural_investment",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "供应稳定",
+        "财政压力",
+        "群众支持",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0012",
+      "source_id": "ECON-SRC-02",
+      "source_type": "narhoz_1987_apk",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "republic_food_balance",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "供应稳定",
+        "财政压力",
+        "群众支持",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0013",
+      "source_id": "ECON-SRC-02",
+      "source_type": "narhoz_1987_apk",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "intensification",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-ACTOR-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "机关执行率",
+        "供应稳定",
+        "保守派压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0014",
+      "source_id": "ECON-SRC-03",
+      "source_type": "narhoz_1987_intensification",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "labor_productivity",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-ACTOR-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "机关执行率",
+        "供应稳定",
+        "保守派压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0015",
+      "source_id": "ECON-SRC-03",
+      "source_type": "narhoz_1987_intensification",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "fixed_assets",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-ACTOR-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "机关执行率",
+        "供应稳定",
+        "保守派压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0016",
+      "source_id": "ECON-SRC-03",
+      "source_type": "narhoz_1987_intensification",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "technology_upgrade",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-ACTOR-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "机关执行率",
+        "供应稳定",
+        "保守派压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0017",
+      "source_id": "ECON-SRC-03",
+      "source_type": "narhoz_1987_intensification",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "quality",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-ACTOR-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "机关执行率",
+        "供应稳定",
+        "保守派压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0018",
+      "source_id": "ECON-SRC-03",
+      "source_type": "narhoz_1987_intensification",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "enterprise_efficiency",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-ACTOR-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "机关执行率",
+        "供应稳定",
+        "保守派压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0019",
+      "source_id": "ECON-SRC-03",
+      "source_type": "narhoz_1987_intensification",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "capital_construction",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0020",
+      "source_id": "ECON-SRC-04",
+      "source_type": "narhoz_1987_capital_construction",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "fixed_investment",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0021",
+      "source_id": "ECON-SRC-04",
+      "source_type": "narhoz_1987_capital_construction",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "construction_lag",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0022",
+      "source_id": "ECON-SRC-04",
+      "source_type": "narhoz_1987_capital_construction",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "infrastructure",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0023",
+      "source_id": "ECON-SRC-04",
+      "source_type": "narhoz_1987_capital_construction",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "housing",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0024",
+      "source_id": "ECON-SRC-04",
+      "source_type": "narhoz_1987_capital_construction",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "industrial_capacity",
+      "linked_formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0025",
+      "source_id": "ECON-SRC-04",
+      "source_type": "narhoz_1987_capital_construction",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "general_indicators",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-NONLINEAR-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0026",
+      "source_id": "ECON-SRC-05",
+      "source_type": "narhoz_1987_general_indicators",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "national_income",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-NONLINEAR-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0027",
+      "source_id": "ECON-SRC-05",
+      "source_type": "narhoz_1987_general_indicators",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "population",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-NONLINEAR-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0028",
+      "source_id": "ECON-SRC-05",
+      "source_type": "narhoz_1987_general_indicators",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "labor",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-NONLINEAR-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0029",
+      "source_id": "ECON-SRC-05",
+      "source_type": "narhoz_1987_general_indicators",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "production",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-NONLINEAR-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0030",
+      "source_id": "ECON-SRC-05",
+      "source_type": "narhoz_1987_general_indicators",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "consumption",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-NONLINEAR-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0031",
+      "source_id": "ECON-SRC-05",
+      "source_type": "narhoz_1987_general_indicators",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "investment",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-NONLINEAR-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0032",
+      "source_id": "ECON-SRC-05",
+      "source_type": "narhoz_1987_general_indicators",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "material_production",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "供应稳定",
+        "财政压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0033",
+      "source_id": "ECON-SRC-06",
+      "source_type": "narhoz_1987_material_production",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "industrial_output",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "供应稳定",
+        "财政压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0034",
+      "source_id": "ECON-SRC-06",
+      "source_type": "narhoz_1987_material_production",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "energy",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "供应稳定",
+        "财政压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0035",
+      "source_id": "ECON-SRC-06",
+      "source_type": "narhoz_1987_material_production",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "raw_materials",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "供应稳定",
+        "财政压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0036",
+      "source_id": "ECON-SRC-06",
+      "source_type": "narhoz_1987_material_production",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "machine_building",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "供应稳定",
+        "财政压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0037",
+      "source_id": "ECON-SRC-06",
+      "source_type": "narhoz_1987_material_production",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "consumer_goods",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "供应稳定",
+        "财政压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0038",
+      "source_id": "ECON-SRC-06",
+      "source_type": "narhoz_1987_material_production",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "transport_load",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001"
+      ],
+      "linked_indicators": [
+        "企业执行力",
+        "供应稳定",
+        "财政压力",
+        "危机热度"
+      ],
+      "publication_year": 1987,
+      "row_id": "ECON-BASE-0039",
+      "source_id": "ECON-SRC-06",
+      "source_type": "narhoz_1987_material_production",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "national_income",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "publication_year": 1985,
+      "row_id": "ECON-BASE-0040",
+      "source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "gross_social_product",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "publication_year": 1985,
+      "row_id": "ECON-BASE-0041",
+      "source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "industrial_output",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "publication_year": 1985,
+      "row_id": "ECON-BASE-0042",
+      "source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "agricultural_output",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "publication_year": 1985,
+      "row_id": "ECON-BASE-0043",
+      "source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "capital_investment",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "publication_year": 1985,
+      "row_id": "ECON-BASE-0044",
+      "source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "labor_productivity",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "publication_year": 1985,
+      "row_id": "ECON-BASE-0045",
+      "source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "retail_trade",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "publication_year": 1985,
+      "row_id": "ECON-BASE-0046",
+      "source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "transport",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "publication_year": 1985,
+      "row_id": "ECON-BASE-0047",
+      "source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "visibility_level": "backend"
+    },
+    {
+      "calibration_policy": "use_pdf_as_authoritative_baseline_source; no fabricated numeric value without parsed table evidence",
+      "dimension": "foreign_trade",
+      "linked_formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "linked_indicators": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "publication_year": 1985,
+      "row_id": "ECON-BASE-0048",
+      "source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "visibility_level": "backend"
+    }
+  ],
+  "economic_links": [
+    {
+      "baseline_dimensions": [
+        "cmea_trade",
+        "socialist_world_comparison",
+        "foreign_trade",
+        "technology_dependence",
+        "external_credit",
+        "energy_exchange"
+      ],
+      "coverage": "社会主义阵营、经互会和国际经济比较",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-FISCAL-003",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001",
+        "FORM-ENDGAME-001"
+      ],
+      "indicator_fields": [
+        "国际环境",
+        "财政压力",
+        "供应稳定",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "财政现金信任",
+        "共和国法权竞争"
+      ],
+      "parameter_groups": [
+        "external_economic_deltas",
+        "historical_pressure_indicator_deltas",
+        "republic_risk_deltas"
+      ],
+      "publication_year": 1986,
+      "runtime_entrypoint": "ValidationEngine.check_external_economic_constraints",
+      "settlement_objects": [
+        "external_economic_constraints",
+        "endgame_audit",
+        "republic_ledger"
+      ],
+      "source_id": "ECON-SRC-01",
+      "source_type": "mir_socializma_1986",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "agriculture",
+        "grain",
+        "livestock",
+        "food_supply",
+        "procurement",
+        "rural_investment",
+        "republic_food_balance"
+      ],
+      "coverage": "农业、粮食、食品供应和农工综合体",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "indicator_fields": [
+        "供应稳定",
+        "财政压力",
+        "群众支持",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "供应短缺级联",
+        "财政现金信任"
+      ],
+      "parameter_groups": [
+        "fiscal_flow_deltas",
+        "fiscal_magnitude_defaults",
+        "external_economic_deltas",
+        "republic_risk_deltas"
+      ],
+      "publication_year": 1987,
+      "runtime_entrypoint": "ValidationEngine.check_fiscal_supply_money_balance_and_check_republic_aggregate",
+      "settlement_objects": [
+        "fiscal_supply_money_balance",
+        "historical_magnitude_account",
+        "external_economic_constraints",
+        "nonlinear_lag_queue",
+        "republic_ledger"
+      ],
+      "source_id": "ECON-SRC-02",
+      "source_type": "narhoz_1987_apk",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "intensification",
+        "labor_productivity",
+        "fixed_assets",
+        "technology_upgrade",
+        "quality",
+        "enterprise_efficiency"
+      ],
+      "coverage": "集约化、效率、技术改造和劳动生产率",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-ACTOR-001"
+      ],
+      "indicator_fields": [
+        "企业执行力",
+        "机关执行率",
+        "供应稳定",
+        "保守派压力",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "政治局分歧传导",
+        "供应短缺级联"
+      ],
+      "parameter_groups": [
+        "workstream_indicator_deltas",
+        "monthly_rollover_indicator_deltas",
+        "directive_indicator_deltas"
+      ],
+      "publication_year": 1987,
+      "runtime_entrypoint": "ValidationEngine.check_cross_domain_policy_balance_and_check_nonlinear_lag_queue",
+      "settlement_objects": [
+        "policy_effect_matrix",
+        "nonlinear_lag_queue",
+        "actor_preference_matrix"
+      ],
+      "source_id": "ECON-SRC-03",
+      "source_type": "narhoz_1987_intensification",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "capital_construction",
+        "fixed_investment",
+        "construction_lag",
+        "infrastructure",
+        "housing",
+        "industrial_capacity"
+      ],
+      "coverage": "基建、固定资产投资和长期建设滞后",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "indicator_fields": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "财政现金信任",
+        "供应短缺级联",
+        "共和国法权竞争"
+      ],
+      "parameter_groups": [
+        "fiscal_magnitude_defaults",
+        "fiscal_flow_deltas",
+        "republic_risk_deltas"
+      ],
+      "publication_year": 1987,
+      "runtime_entrypoint": "ValidationEngine.check_fiscal_supply_money_balance_and_check_republic_aggregate",
+      "settlement_objects": [
+        "historical_magnitude_account",
+        "fiscal_supply_money_balance",
+        "nonlinear_lag_queue",
+        "republic_ledger"
+      ],
+      "source_id": "ECON-SRC-04",
+      "source_type": "narhoz_1987_capital_construction",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "general_indicators",
+        "national_income",
+        "population",
+        "labor",
+        "production",
+        "consumption",
+        "investment"
+      ],
+      "coverage": "1987年国民经济综合指标",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-NONLINEAR-001"
+      ],
+      "indicator_fields": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "财政现金信任",
+        "供应短缺级联"
+      ],
+      "parameter_groups": [
+        "base_indicator_deltas",
+        "fiscal_magnitude_defaults"
+      ],
+      "publication_year": 1987,
+      "runtime_entrypoint": "ValidationEngine.check_historical_magnitude_account",
+      "settlement_objects": [
+        "historical_magnitude_account",
+        "fiscal_supply_money_balance",
+        "numeric_flows"
+      ],
+      "source_id": "ECON-SRC-05",
+      "source_type": "narhoz_1987_general_indicators",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "material_production",
+        "industrial_output",
+        "energy",
+        "raw_materials",
+        "machine_building",
+        "consumer_goods",
+        "transport_load"
+      ],
+      "coverage": "物质生产、工业、能源和基础产业",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001"
+      ],
+      "indicator_fields": [
+        "企业执行力",
+        "供应稳定",
+        "财政压力",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "供应短缺级联"
+      ],
+      "parameter_groups": [
+        "base_indicator_deltas",
+        "fiscal_flow_deltas",
+        "monthly_rollover_indicator_deltas"
+      ],
+      "publication_year": 1987,
+      "runtime_entrypoint": "ValidationEngine.check_cross_domain_policy_balance_and_check_nonlinear_lag_queue",
+      "settlement_objects": [
+        "fiscal_supply_money_balance",
+        "nonlinear_lag_queue",
+        "policy_effect_matrix"
+      ],
+      "source_id": "ECON-SRC-06",
+      "source_type": "narhoz_1987_material_production",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "national_income",
+        "gross_social_product",
+        "industrial_output",
+        "agricultural_output",
+        "capital_investment",
+        "labor_productivity",
+        "retail_trade",
+        "transport",
+        "foreign_trade"
+      ],
+      "coverage": "全联盟国民经济年度基线",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "indicator_fields": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "供应短缺级联",
+        "财政现金信任",
+        "共和国法权竞争"
+      ],
+      "parameter_groups": [
+        "fiscal_magnitude_defaults",
+        "fiscal_flow_deltas",
+        "external_economic_deltas",
+        "base_indicator_deltas"
+      ],
+      "publication_year": 1985,
+      "runtime_entrypoint": "ValidationEngine.check_historical_magnitude_account",
+      "settlement_objects": [
+        "historical_magnitude_account",
+        "fiscal_supply_money_balance",
+        "external_economic_constraints",
+        "nonlinear_lag_queue",
+        "republic_ledger"
+      ],
+      "source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    }
+  ],
+  "file_size_bytes": 176259596,
+  "formula_link_index": {
+    "FORM-ACTOR-001": [
+      "ECON-SRC-03"
+    ],
+    "FORM-COMPLEXITY-001": [
+      "ECON-SRC-03",
+      "ECON-SRC-04",
+      "ECON-SRC-06",
+      "ECON-SRC-07"
+    ],
+    "FORM-ENDGAME-001": [
+      "ECON-SRC-01"
+    ],
+    "FORM-FISCAL-001": [
+      "ECON-SRC-02",
+      "ECON-SRC-04",
+      "ECON-SRC-05",
+      "ECON-SRC-06",
+      "ECON-SRC-07"
+    ],
+    "FORM-FISCAL-002": [
+      "ECON-SRC-02",
+      "ECON-SRC-04",
+      "ECON-SRC-05",
+      "ECON-SRC-07"
+    ],
+    "FORM-FISCAL-003": [
+      "ECON-SRC-01",
+      "ECON-SRC-02",
+      "ECON-SRC-07"
+    ],
+    "FORM-FISCAL-004": [
+      "ECON-SRC-02",
+      "ECON-SRC-03",
+      "ECON-SRC-04",
+      "ECON-SRC-06",
+      "ECON-SRC-07"
+    ],
+    "FORM-NONLINEAR-001": [
+      "ECON-SRC-01",
+      "ECON-SRC-02",
+      "ECON-SRC-03",
+      "ECON-SRC-04",
+      "ECON-SRC-05",
+      "ECON-SRC-06",
+      "ECON-SRC-07"
+    ],
+    "FORM-REPUBLIC-001": [
+      "ECON-SRC-01",
+      "ECON-SRC-02",
+      "ECON-SRC-04",
+      "ECON-SRC-07"
+    ],
+    "FORM-UNION-001": [
+      "ECON-SRC-03",
+      "ECON-SRC-05",
+      "ECON-SRC-06",
+      "ECON-SRC-07"
+    ]
+  },
+  "index_id": "ECONOMIC-STAT-SOURCE-INDEX-1985-1987-V1",
+  "indicator_link_index": {
+    "企业执行力": [
+      "ECON-SRC-03",
+      "ECON-SRC-04",
+      "ECON-SRC-05",
+      "ECON-SRC-06",
+      "ECON-SRC-07"
+    ],
+    "供应稳定": [
+      "ECON-SRC-01",
+      "ECON-SRC-02",
+      "ECON-SRC-03",
+      "ECON-SRC-04",
+      "ECON-SRC-05",
+      "ECON-SRC-06",
+      "ECON-SRC-07"
+    ],
+    "保守派压力": [
+      "ECON-SRC-03"
+    ],
+    "共和国离心风险": [
+      "ECON-SRC-01",
+      "ECON-SRC-02",
+      "ECON-SRC-04",
+      "ECON-SRC-07"
+    ],
+    "危机热度": [
+      "ECON-SRC-01",
+      "ECON-SRC-02",
+      "ECON-SRC-03",
+      "ECON-SRC-04",
+      "ECON-SRC-05",
+      "ECON-SRC-06",
+      "ECON-SRC-07"
+    ],
+    "国际环境": [
+      "ECON-SRC-01",
+      "ECON-SRC-07"
+    ],
+    "机关执行率": [
+      "ECON-SRC-03"
+    ],
+    "群众支持": [
+      "ECON-SRC-02",
+      "ECON-SRC-05",
+      "ECON-SRC-07"
+    ],
+    "财政压力": [
+      "ECON-SRC-01",
+      "ECON-SRC-02",
+      "ECON-SRC-04",
+      "ECON-SRC-05",
+      "ECON-SRC-06",
+      "ECON-SRC-07"
+    ]
+  },
+  "linkage_count": 7,
+  "mechanism_links": [
+    {
+      "baseline_dimensions": [
+        "cmea_trade",
+        "socialist_world_comparison",
+        "foreign_trade",
+        "technology_dependence",
+        "external_credit",
+        "energy_exchange"
+      ],
+      "coverage": "社会主义阵营、经互会和国际经济比较",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-FISCAL-003",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001",
+        "FORM-ENDGAME-001"
+      ],
+      "indicator_fields": [
+        "国际环境",
+        "财政压力",
+        "供应稳定",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "财政现金信任",
+        "共和国法权竞争"
+      ],
+      "parameter_groups": [
+        "external_economic_deltas",
+        "historical_pressure_indicator_deltas",
+        "republic_risk_deltas"
+      ],
+      "publication_year": 1986,
+      "runtime_entrypoint": "ValidationEngine.check_external_economic_constraints",
+      "settlement_objects": [
+        "external_economic_constraints",
+        "endgame_audit",
+        "republic_ledger"
+      ],
+      "source_id": "ECON-SRC-01",
+      "source_type": "mir_socializma_1986",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "agriculture",
+        "grain",
+        "livestock",
+        "food_supply",
+        "procurement",
+        "rural_investment",
+        "republic_food_balance"
+      ],
+      "coverage": "农业、粮食、食品供应和农工综合体",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "indicator_fields": [
+        "供应稳定",
+        "财政压力",
+        "群众支持",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "供应短缺级联",
+        "财政现金信任"
+      ],
+      "parameter_groups": [
+        "fiscal_flow_deltas",
+        "fiscal_magnitude_defaults",
+        "external_economic_deltas",
+        "republic_risk_deltas"
+      ],
+      "publication_year": 1987,
+      "runtime_entrypoint": "ValidationEngine.check_fiscal_supply_money_balance_and_check_republic_aggregate",
+      "settlement_objects": [
+        "fiscal_supply_money_balance",
+        "historical_magnitude_account",
+        "external_economic_constraints",
+        "nonlinear_lag_queue",
+        "republic_ledger"
+      ],
+      "source_id": "ECON-SRC-02",
+      "source_type": "narhoz_1987_apk",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "intensification",
+        "labor_productivity",
+        "fixed_assets",
+        "technology_upgrade",
+        "quality",
+        "enterprise_efficiency"
+      ],
+      "coverage": "集约化、效率、技术改造和劳动生产率",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-ACTOR-001"
+      ],
+      "indicator_fields": [
+        "企业执行力",
+        "机关执行率",
+        "供应稳定",
+        "保守派压力",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "政治局分歧传导",
+        "供应短缺级联"
+      ],
+      "parameter_groups": [
+        "workstream_indicator_deltas",
+        "monthly_rollover_indicator_deltas",
+        "directive_indicator_deltas"
+      ],
+      "publication_year": 1987,
+      "runtime_entrypoint": "ValidationEngine.check_cross_domain_policy_balance_and_check_nonlinear_lag_queue",
+      "settlement_objects": [
+        "policy_effect_matrix",
+        "nonlinear_lag_queue",
+        "actor_preference_matrix"
+      ],
+      "source_id": "ECON-SRC-03",
+      "source_type": "narhoz_1987_intensification",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "capital_construction",
+        "fixed_investment",
+        "construction_lag",
+        "infrastructure",
+        "housing",
+        "industrial_capacity"
+      ],
+      "coverage": "基建、固定资产投资和长期建设滞后",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "indicator_fields": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "共和国离心风险",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "财政现金信任",
+        "供应短缺级联",
+        "共和国法权竞争"
+      ],
+      "parameter_groups": [
+        "fiscal_magnitude_defaults",
+        "fiscal_flow_deltas",
+        "republic_risk_deltas"
+      ],
+      "publication_year": 1987,
+      "runtime_entrypoint": "ValidationEngine.check_fiscal_supply_money_balance_and_check_republic_aggregate",
+      "settlement_objects": [
+        "historical_magnitude_account",
+        "fiscal_supply_money_balance",
+        "nonlinear_lag_queue",
+        "republic_ledger"
+      ],
+      "source_id": "ECON-SRC-04",
+      "source_type": "narhoz_1987_capital_construction",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "general_indicators",
+        "national_income",
+        "population",
+        "labor",
+        "production",
+        "consumption",
+        "investment"
+      ],
+      "coverage": "1987年国民经济综合指标",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-NONLINEAR-001"
+      ],
+      "indicator_fields": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "财政现金信任",
+        "供应短缺级联"
+      ],
+      "parameter_groups": [
+        "base_indicator_deltas",
+        "fiscal_magnitude_defaults"
+      ],
+      "publication_year": 1987,
+      "runtime_entrypoint": "ValidationEngine.check_historical_magnitude_account",
+      "settlement_objects": [
+        "historical_magnitude_account",
+        "fiscal_supply_money_balance",
+        "numeric_flows"
+      ],
+      "source_id": "ECON-SRC-05",
+      "source_type": "narhoz_1987_general_indicators",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "material_production",
+        "industrial_output",
+        "energy",
+        "raw_materials",
+        "machine_building",
+        "consumer_goods",
+        "transport_load"
+      ],
+      "coverage": "物质生产、工业、能源和基础产业",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001"
+      ],
+      "indicator_fields": [
+        "企业执行力",
+        "供应稳定",
+        "财政压力",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "供应短缺级联"
+      ],
+      "parameter_groups": [
+        "base_indicator_deltas",
+        "fiscal_flow_deltas",
+        "monthly_rollover_indicator_deltas"
+      ],
+      "publication_year": 1987,
+      "runtime_entrypoint": "ValidationEngine.check_cross_domain_policy_balance_and_check_nonlinear_lag_queue",
+      "settlement_objects": [
+        "fiscal_supply_money_balance",
+        "nonlinear_lag_queue",
+        "policy_effect_matrix"
+      ],
+      "source_id": "ECON-SRC-06",
+      "source_type": "narhoz_1987_material_production",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_dimensions": [
+        "national_income",
+        "gross_social_product",
+        "industrial_output",
+        "agricultural_output",
+        "capital_investment",
+        "labor_productivity",
+        "retail_trade",
+        "transport",
+        "foreign_trade"
+      ],
+      "coverage": "全联盟国民经济年度基线",
+      "failure_code": "ECONOMIC-BASELINE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-UNION-001",
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "indicator_fields": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "供应短缺级联",
+        "财政现金信任",
+        "共和国法权竞争"
+      ],
+      "parameter_groups": [
+        "fiscal_magnitude_defaults",
+        "fiscal_flow_deltas",
+        "external_economic_deltas",
+        "base_indicator_deltas"
+      ],
+      "publication_year": 1985,
+      "runtime_entrypoint": "ValidationEngine.check_historical_magnitude_account",
+      "settlement_objects": [
+        "historical_magnitude_account",
+        "fiscal_supply_money_balance",
+        "external_economic_constraints",
+        "nonlinear_lag_queue",
+        "republic_ledger"
+      ],
+      "source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "validation_method": "economic_stat_baseline_linkage_check",
+      "visibility_level": "backend"
+    }
+  ],
+  "page_count": 2584,
+  "source_count": 9,
+  "source_index_hash": "ce87b3f27c27232edd2b53eac3737901d3c3bc4ea121232704b68aef2ae22ee9",
+  "sources": [
+    {
+      "baseline_status": "authoritative_pdf_baseline_indexed_without_frontend_exposure",
+      "coverage": "社会主义阵营、经互会和国际经济比较",
+      "file_name": "mir_socializma_v_cifrah_i_faktah1986.pdf",
+      "file_sha256": "5f1fcd10df797c20e29b74b4035aa0d57be622c65bceaa11a84fb7be737b859d",
+      "file_size_bytes": 18169299,
+      "local_package_path": "scripts/economic_sources/mir_socializma_v_cifrah_i_faktah1986.pdf",
+      "page_count": 177,
+      "pdf_object_count": 949,
+      "publication_year": 1986,
+      "source_id": "ECON-SRC-01",
+      "source_name": "Мир социализма в цифрах и фактах, 1986",
+      "source_type": "mir_socializma_1986",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_status": "authoritative_pdf_baseline_indexed_without_frontend_exposure",
+      "coverage": "农业、粮食、食品供应和农工综合体",
+      "file_name": "narhoz_sssr_1987_apk.pdf",
+      "file_sha256": "0aa937b303052f565727e3c5ef8188632879c0e7413342ea88b80d319fe3f97a",
+      "file_size_bytes": 18928120,
+      "local_package_path": "scripts/economic_sources/narhoz_sssr_1987_apk.pdf",
+      "page_count": 124,
+      "pdf_object_count": 888,
+      "publication_year": 1987,
+      "source_id": "ECON-SRC-02",
+      "source_name": "Народное хозяйство СССР в 1987 г.: агропромышленный комплекс",
+      "source_type": "narhoz_1987_apk",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_status": "authoritative_pdf_baseline_indexed_without_frontend_exposure",
+      "coverage": "集约化、效率、技术改造和劳动生产率",
+      "file_name": "narhoz_sssr_1987_intensifikaciya.pdf",
+      "file_sha256": "e79c96efc1bb4c04b70a6f690f8030029dea41cfc019b351f89d3a49abf8f003",
+      "file_size_bytes": 11227185,
+      "local_package_path": "scripts/economic_sources/narhoz_sssr_1987_intensifikaciya.pdf",
+      "page_count": 63,
+      "pdf_object_count": 457,
+      "publication_year": 1987,
+      "source_id": "ECON-SRC-03",
+      "source_name": "Народное хозяйство СССР в 1987 г.: интенсификация",
+      "source_type": "narhoz_1987_intensification",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_status": "authoritative_pdf_baseline_indexed_without_frontend_exposure",
+      "coverage": "基建、固定资产投资和长期建设滞后",
+      "file_name": "narhoz_sssr_1987_kapstroy.pdf",
+      "file_sha256": "d1f57990f3477d535b5f4a0a7ee7a009b92542128c126a7c9b7c8c732eb347fe",
+      "file_size_bytes": 4066700,
+      "local_package_path": "scripts/economic_sources/narhoz_sssr_1987_kapstroy.pdf",
+      "page_count": 24,
+      "pdf_object_count": 175,
+      "publication_year": 1987,
+      "source_id": "ECON-SRC-04",
+      "source_name": "Народное хозяйство СССР в 1987 г.: капитальное строительство",
+      "source_type": "narhoz_1987_capital_construction",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_status": "authoritative_pdf_baseline_indexed_without_frontend_exposure",
+      "coverage": "1987年国民经济综合指标",
+      "file_name": "narhoz_sssr_1987_obshchie_pokazteli.pdf",
+      "file_sha256": "2a3d11c7e84fb1e2f30730fe5ac6632dfe9d20fac5ede9d49f5f80050e1edbdf",
+      "file_size_bytes": 2711902,
+      "local_package_path": "scripts/economic_sources/narhoz_sssr_1987_obshchie_pokazteli.pdf",
+      "page_count": 13,
+      "pdf_object_count": 113,
+      "publication_year": 1987,
+      "source_id": "ECON-SRC-05",
+      "source_name": "Народное хозяйство СССР в 1987 г.: общие показатели",
+      "source_type": "narhoz_1987_general_indicators",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_status": "authoritative_pdf_baseline_indexed_without_frontend_exposure",
+      "coverage": "物质生产、工业、能源和基础产业",
+      "file_name": "narhoz_sssr_1987_razvitie_mat._proizvodstva.pdf",
+      "file_sha256": "cdef1271047088d0c970385d2c0141618f6c2c54b54fed362401726f3613030e",
+      "file_size_bytes": 11462392,
+      "local_package_path": "scripts/economic_sources/narhoz_sssr_1987_razvitie_mat._proizvodstva.pdf",
+      "page_count": 77,
+      "pdf_object_count": 533,
+      "publication_year": 1987,
+      "source_id": "ECON-SRC-06",
+      "source_name": "Народное хозяйство СССР в 1987 г.: развитие материального производства",
+      "source_type": "narhoz_1987_material_production",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_status": "authoritative_pdf_baseline_indexed_without_frontend_exposure",
+      "coverage": "全联盟国民经济年度基线",
+      "file_name": "narodnoe_hozyaystvo_sssr_v_1985g.pdf",
+      "file_sha256": "79596df1824e4bd4a692510f00ea7c1867ea1255b55dc1b6fffd82f1dff30edb",
+      "file_size_bytes": 33750260,
+      "local_package_path": "scripts/economic_sources/narodnoe_hozyaystvo_sssr_v_1985g.pdf",
+      "page_count": 582,
+      "pdf_object_count": 2927,
+      "publication_year": 1985,
+      "source_id": "ECON-SRC-07",
+      "source_name": "Народное хозяйство СССР в 1985 г.",
+      "source_type": "narhoz_1985_full",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_status": "authoritative_pdf_baseline_indexed_without_frontend_exposure",
+      "coverage": "全联盟国民经济70周年长期时间序列基线(含1985年及1960-1987多年序列)",
+      "file_name": "narodnoe_hozyaystvo_sssr_za_70_let_1987.pdf",
+      "file_sha256": "064b0d376636c9382fd23956d427d71afd71d9c581e7ff89c067f6248f1d06fb",
+      "file_size_bytes": 50855502,
+      "local_package_path": "scripts/economic_sources/narodnoe_hozyaystvo_sssr_za_70_let_1987.pdf",
+      "page_count": 772,
+      "pdf_object_count": 3201,
+      "publication_year": 1987,
+      "source_id": "ECON-SRC-08",
+      "source_name": "Народное хозяйство СССР за 70 лет (юбилейный статистический ежегодник, 1987)",
+      "source_type": "narhoz_1987_70let_anniversary",
+      "visibility_level": "backend"
+    },
+    {
+      "baseline_status": "authoritative_pdf_baseline_indexed_without_frontend_exposure",
+      "coverage": "全联盟国民经济1990年度基线(改革末期年鉴)",
+      "file_name": "narodnoe_hozyaystvo_sssr_v_1990g.pdf",
+      "file_sha256": "c5ab011236e692b69de8830b3800b2096fb4538e2f8b656855186a40a644dce3",
+      "file_size_bytes": 25088236,
+      "local_package_path": "scripts/economic_sources/narodnoe_hozyaystvo_sssr_v_1990g.pdf",
+      "page_count": 752,
+      "pdf_object_count": 7116,
+      "publication_year": 1990,
+      "source_id": "ECON-SRC-09",
+      "source_name": "Народное хозяйство СССР в 1990 г.",
+      "source_type": "narhoz_1990_full",
+      "visibility_level": "backend"
+    }
+  ],
+  "visibility_level": "backend"
+}

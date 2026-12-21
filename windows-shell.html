@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <style>
+    :root {
+      --ink: #3c090c;
+      --wine: #6f1116;
+      --gold: #b58a38;
+      --paper: #ead9b8;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; overflow: hidden; }
+    body {
+      display: block;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 50% 52%, rgba(86, 30, 27, 0.5), rgba(27, 8, 10, 0.95) 68%),
+        linear-gradient(115deg, #180709, #4b1718 44%, #140506);
+      font-family: "STSong", "Songti SC", "SimSun", "宋体", serif;
+      isolation: isolate;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      top:0;right:0;bottom:0;left:0;inset: 0;
+      z-index: -3;
+      background:
+        linear-gradient(90deg, rgba(28, 7, 9, 0.48), rgba(70, 31, 25, 0.16) 48%, rgba(22, 6, 8, 0.54)),
+        url("splash_gorbachev.jpg") center center / contain no-repeat;
+      filter: sepia(0.22) saturate(0.76) contrast(0.9) brightness(0.72);
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      top:0;right:0;bottom:0;left:0;inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(circle at 51% 53%, rgba(238, 223, 193, 0.28), rgba(36, 9, 10, 0.64) 58%, rgba(12, 4, 5, 0.86)),
+        repeating-radial-gradient(circle at 50% 50%, rgba(255, 245, 214, 0.06) 0 1px, transparent 1px 4px);
+      mix-blend-mode: normal;
+      pointer-events: none;
+    }
+    .grain {
+      position: fixed;
+      top:-18%;right:-18%;bottom:-18%;left:-18%;inset: -18%;
+      z-index: -1;
+      opacity: 0.13;
+      background-image:
+        repeating-linear-gradient(14deg, rgba(255,255,255,0.18) 0 1px, transparent 1px 7px),
+        repeating-linear-gradient(93deg, rgba(0,0,0,0.14) 0 1px, transparent 1px 9px);
+      transform: rotate(-2deg);
+    }
+    main {
+      position: fixed;
+      right: 32px;
+      right: clamp(32px, 6vw, 86px);
+      bottom: 28px;
+      bottom: clamp(28px, 6vh, 64px);
+      width: min(560px, calc(100vw - 64px));
+      min-height: 204px;
+      padding: 30px 40px 34px;
+      border: 1px solid rgba(126, 88, 45, 0.38);
+      border-radius: 10px;
+      background:
+        radial-gradient(circle at 22% 26%, rgba(255, 249, 224, 0.6), transparent 0.9px),
+        radial-gradient(circle at 69% 74%, rgba(110, 34, 29, 0.11), transparent 1.1px),
+        repeating-radial-gradient(ellipse at center, rgba(126, 25, 22, 0.045) 0 1px, transparent 1px 9px),
+        repeating-linear-gradient(92deg, rgba(89, 38, 21, 0.038) 0 1px, transparent 1px 10px),
+        repeating-linear-gradient(0deg, rgba(255, 248, 224, 0.14) 0 2px, transparent 2px 6px),
+        linear-gradient(92deg, rgba(241, 224, 188, 0.82), rgba(236, 218, 184, 0.76) 61%, rgba(228, 205, 164, 0.68));
+      box-shadow:
+        0 30px 82px rgba(12, 4, 5, 0.42),
+        0 12px 26px rgba(90, 27, 20, 0.16),
+        0 2px 0 rgba(255, 246, 220, 0.68) inset,
+        0 -18px 42px rgba(89, 41, 21, 0.13) inset,
+        0 0 0 1px rgba(255, 244, 215, 0.38) inset;
+      transform: none;
+      -webkit-backdrop-filter: blur(0.8px) saturate(0.96);
+      backdrop-filter: blur(0.8px) saturate(0.96);
+      overflow: hidden;
+    }
+    main::before {
+      content: "";
+      position: absolute;
+      top:12px;right:12px;bottom:12px;left:12px;inset: 12px;
+      border: 1px solid rgba(121, 35, 31, 0.18);
+      border-radius: 7px;
+      pointer-events: none;
+      z-index: 3;
+    }
+    main::after {
+      content: "";
+      position: absolute;
+      top:0;right:0;bottom:0;left:0;inset: 0;
+      background:
+        radial-gradient(ellipse at 38% 43%, rgba(255, 246, 215, 0.18), transparent 48%),
+        linear-gradient(180deg, rgba(255,255,255,0.1), transparent 34%, rgba(78, 22, 18, 0.06));
+      pointer-events: none;
+      z-index: 1;
+    }
+    .kremlin-mark {
+      position: absolute;
+      right: 30px;
+      bottom: 28px;
+      width: 278px;
+      height: 116px;
+      background: url("splash_kremlin_soviet.png") right bottom / 278px auto no-repeat;
+      opacity: 0.2;
+      mix-blend-mode: multiply;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .copy {
+      position: relative;
+      z-index: 2;
+      max-width: 480px;
+    }
+    h1 {
+      margin: 0 0 24px;
+      color: #351011;
+      font-family: "STSong", "Songti SC", "SimSun", "宋体", serif;
+      font-size: 31px;
+      font-weight: 500;
+      letter-spacing: 0;
+      text-shadow: 0 1px 0 rgba(255, 246, 220, 0.78);
+    }
+    .status {
+      position: relative;
+      height: 76px;
+      padding-left: 1px;
+      color: #5b1a1b;
+      max-width: 572px;
+    }
+    .status-line {
+      position: absolute;
+      left: 0;
+      top: 0;
+      display: block;
+      margin: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      font-size: 20px;
+      line-height: 32px;
+      text-shadow: 0 1px 0 rgba(255, 244, 210, 0.62);
+      will-change: transform, opacity;
+      width: max-content;
+      max-width: 0;
+      opacity: 0;
+    }
+    .status-line::after {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 20px;
+      margin-left: 4px;
+      transform: translateY(4px);
+      background: rgba(108, 20, 22, 0.62);
+      animation: cursorBlink 0.72s steps(2, start) infinite;
+    }
+    .status-line.line-1 {
+      animation:
+        typeReveal 0.9s steps(15, end) 0s both,
+        lineOneTimeline 8s linear 0s both;
+    }
+    .status-line.line-2 {
+      animation:
+        typeReveal 1.12s steps(17, end) 0.18s both,
+        lineTwoTimeline 8s linear 0s both;
+    }
+    .status-line.line-3 {
+      font-size: 19px;
+      animation:
+        typeReveal 1.18s steps(25, end) 2.44s both,
+        lineThreeTimeline 8s linear 0s both;
+    }
+    .seal-line {
+      position: absolute;
+      left: 46px;
+      right: 46px;
+      bottom: 18px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(116, 26, 24, 0.32), transparent);
+    }
+    .app-frame {
+      position: fixed;
+      top:0;right:0;bottom:0;left:0;inset: 0;
+      z-index: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      opacity: 0;
+      background: #efe3cc;
+      pointer-events: none;
+      transition: opacity 520ms ease;
+    }
+    body.app-loaded .app-frame {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    body.app-loaded main,
+    body.app-loaded .grain {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 520ms ease;
+    }
+    @keyframes cursorBlink { 50% { opacity: 0; } }
+    @keyframes typeReveal {
+      from { max-width: 0; }
+      to { max-width: 31em; }
+    }
+    @keyframes lineOneTimeline {
+      0%, 22% { opacity: 1; transform: translateY(0); filter: blur(0); }
+      27%, 100% { opacity: 0; transform: translateY(-24px); filter: blur(1px); }
+    }
+    @keyframes lineTwoTimeline {
+      0%, 22% { opacity: 1; transform: translateY(40px); filter: blur(0); }
+      28%, 47% { opacity: 1; transform: translateY(0); filter: blur(0); }
+      53%, 100% { opacity: 0; transform: translateY(-24px); filter: blur(1px); }
+    }
+    @keyframes lineThreeTimeline {
+      0%, 28% { opacity: 0; transform: translateY(40px); filter: blur(0); }
+      32%, 47% { opacity: 1; transform: translateY(40px); filter: blur(0); }
+      53%, 100% { opacity: 1; transform: translateY(0); filter: blur(0); }
+    }
+  </style>
+</head>
+<body>
+  <iframe id="appFrame" class="app-frame" title="历史模拟器：戈尔巴乔夫时代"></iframe>
+  <div class="grain"></div>
+  <main>
+    <div class="kremlin-mark" aria-hidden="true"></div>
+    <section class="copy" aria-label="启动状态">
+      <h1>历史模拟器：戈尔巴乔夫时代</h1>
+      <div class="status">
+        <p class="status-line line-1">苏联部长会议正在汇报....</p>
+        <p class="status-line line-2">苏联最高苏维埃主席团正在汇报....</p>
+        <p class="status-line line-3">苏共中央总务部正在编制本月总书记专题报告.....</p>
+      </div>
+    </section>
+    <div class="seal-line" aria-hidden="true"></div>
+  </main>
+  <script>
+    (() => {
+      const CHANNEL = "history-sim-shell-music";
+      const appFrame = document.getElementById("appFrame");
+      const homeTracks = [
+        { title: "首页曲目 1", url: "/assets/music/home/01.%20%D0%B3%D0%B8%D0%BC%D0%BD%20%D0%BF%D0%B8%D0%BE%D0%BD%D0%B5%D1%80%D0%BE%D0%B2%20%D0%A1%D0%A1%D0%A1%D0%A0%20-%20%D0%9C%D1%8B%20%D0%B4%D0%B5%D1%82%D0%B8%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D1%85.mp3" },
+        { title: "首页曲目 2", url: "/assets/music/home/02.%20Gimn_-_Gimn_demokraticheskoj_molodyozhi_(Dydka.com).mp3" },
+        { title: "首页曲目 3", url: "/assets/music/home/03.%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%20%D0%9F%D0%B0%D1%85%D0%BC%D1%83%D1%82%D0%BE%D0%B2%D0%B0-%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B8%CC%86%20%D0%94%D0%BE%D0%B1%D1%80%D0%BE%D0%BD%D1%80%D0%B0%D0%B2%D0%BE%D0%B2-%D0%AE%D1%80%D0%B8%D0%B8%CC%86%20%D0%93%D1%83%D0%BB%D1%8F%D0%B5%D0%B2%20-%20%D0%A1%D0%BE%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D1%8C%D0%B5%20%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_(HugeMusic.ru).mp3" },
+        { title: "首页曲目 4", url: "/assets/music/home/04.%20-_Nasha_Rodina_-_Revolyuciya_(Dydka.com).mp3" },
+        { title: "首页曲目 5", url: "/assets/music/home/05.%20Hor_Sovetskoj_Armii_-_Est_u_revolyucii_nachalo_(Dydka.com)%202.mp3" },
+        { title: "首页曲目 6", url: "/assets/music/home/06.%20CCC%25d0%25a0%25.mp3" }
+      ];
+      const audio = new Audio();
+      let appBaseURL = "";
+      const state = {
+        context: "home",
+        playlists: { home: homeTracks.slice(), game: [] },
+        indices: { home: 0, game: -1 },
+        gameOrder: [],
+        gameOrderPosition: -1,
+        currentTrack: null,
+        isPlaying: false,
+        pending: false,
+        volume: 0.5,
+        gain: 0,
+        fadeTimer: 0
+      };
+      audio.preload = "auto";
+      audio.volume = 0;
+      audio.setAttribute("playsinline", "");
+      audio.setAttribute("webkit-playsinline", "");
+      document.body.appendChild(audio);
+
+      function normalizeTracks(items, baseURL) {
+        return (Array.isArray(items) ? items : [])
+          .filter((item) => item && item.url)
+          .map((item, index) => ({
+            title: String(item.title || item.source || "曲目 " + (index + 1)),
+            url: new URL(String(item.url), baseURL || window.location.href).href,
+            source: String(item.source || item.url)
+          }));
+      }
+
+      function currentList() {
+        return state.playlists[state.context] || [];
+      }
+
+      function currentIndex() {
+        if (state.context === "game") {
+          return state.gameOrder[state.gameOrderPosition] || 0;
+        }
+        return state.indices.home >= 0 ? state.indices.home : 0;
+      }
+
+      function emitState() {
+        if (!appFrame || !appFrame.contentWindow || !appBaseURL) return;
+        appFrame.contentWindow.postMessage({
+          channel: CHANNEL,
+          action: "state",
+          context: state.context,
+          isPlaying: state.isPlaying,
+          pending: state.pending,
+          volume: Math.round(state.volume * 100),
+          index: currentIndex(),
+          currentTrack: state.currentTrack ? {
+            title: state.currentTrack.title,
+            url: state.currentTrack.url,
+            source: state.currentTrack.source || ""
+          } : null
+        }, new URL(appBaseURL).origin);
+      }
+
+      function applyVolume() {
+        audio.volume = Math.max(0, Math.min(1, state.volume * state.gain));
+      }
+
+      function ramp(to, ms) {
+        window.clearInterval(state.fadeTimer);
+        const from = state.gain;
+        const started = performance.now();
+        state.fadeTimer = window.setInterval(() => {
+          const progress = Math.min(1, (performance.now() - started) / ms);
+          const eased = progress < 0.5 ? 2 * progress * progress : 1 - Math.pow(-2 * progress + 2, 2) / 2;
+          state.gain = Math.max(0, Math.min(1, from + (to - from) * eased));
+          applyVolume();
+          if (progress >= 1) window.clearInterval(state.fadeTimer);
+        }, 33);
+      }
+
+      function buildGameOrder(avoidIndex = -1) {
+        const list = state.playlists.game || [];
+        const order = list.map((_, index) => index);
+        for (let i = order.length - 1; i > 0; i -= 1) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [order[i], order[j]] = [order[j], order[i]];
+        }
+        if (order.length > 1 && order[0] === avoidIndex) {
+          [order[0], order[1]] = [order[1], order[0]];
+        }
+        state.gameOrder = order;
+        state.gameOrderPosition = order.length ? 0 : -1;
+      }
+
+      function playCurrent(options = {}) {
+        const list = currentList();
+        const index = currentIndex();
+        const track = list[index];
+        if (!track) {
+          state.isPlaying = false;
+          state.pending = false;
+          emitState();
+          return;
+        }
+        if (!options.forceNew && state.currentTrack && state.currentTrack.url === track.url && !audio.paused) {
+          emitState();
+          return;
+        }
+        state.currentTrack = track;
+        audio.src = track.url;
+        audio.currentTime = 0;
+        state.gain = 0;
+        applyVolume();
+        audio.play().then(() => {
+          state.isPlaying = true;
+          state.pending = false;
+          ramp(1, options.fadeMs || 900);
+          emitState();
+        }).catch(() => {
+          state.isPlaying = false;
+          state.pending = true;
+          emitState();
+        });
+      }
+
+      function playAdjacent(direction) {
+        const list = currentList();
+        if (!list.length) return;
+        if (state.context === "game") {
+          if (!state.gameOrder.length || state.gameOrderPosition < 0) {
+            buildGameOrder(state.indices.game);
+          } else if (direction < 0 && state.gameOrderPosition > 0) {
+            state.gameOrderPosition -= 1;
+          } else if (direction < 0) {
+            buildGameOrder(state.indices.game);
+          } else {
+            state.gameOrderPosition += 1;
+            if (state.gameOrderPosition >= state.gameOrder.length) buildGameOrder(state.indices.game);
+          }
+          state.indices.game = state.gameOrder[state.gameOrderPosition] || 0;
+        } else {
+          state.indices.home = (currentIndex() + direction + list.length) % list.length;
+        }
+        playCurrent({ forceNew: true, fadeMs: 900 });
+      }
+
+      function pauseMusic() {
+        state.isPlaying = false;
+        state.pending = false;
+        ramp(0, 420);
+        window.setTimeout(() => audio.pause(), 450);
+        emitState();
+      }
+
+      function resumeMusic() {
+        if (!state.currentTrack) {
+          playCurrent({ forceNew: true, fadeMs: 900 });
+          return;
+        }
+        audio.play().then(() => {
+          state.isPlaying = true;
+          state.pending = false;
+          ramp(1, 700);
+          emitState();
+        }).catch(() => {
+          state.isPlaying = false;
+          state.pending = true;
+          emitState();
+        });
+      }
+
+      function setContext(context) {
+        const nextContext = context === "game" ? "game" : "home";
+        if (state.context === nextContext && state.currentTrack) {
+          emitState();
+          return;
+        }
+        state.context = nextContext;
+        if (state.context === "game") {
+          buildGameOrder(state.indices.game);
+        }
+        playCurrent({ forceNew: true, fadeMs: 1100 });
+      }
+
+      function handleMessage(event) {
+        const message = event.data || {};
+        if (message.channel !== CHANNEL || event.source !== appFrame.contentWindow ||
+            !appBaseURL || event.origin !== new URL(appBaseURL).origin) return;
+        if (message.action === "configure") {
+          if (message.playlists && message.playlists.home) {
+            state.playlists.home = normalizeTracks(message.playlists.home, appBaseURL);
+          }
+          if (message.playlists && message.playlists.game) {
+            state.playlists.game = normalizeTracks(message.playlists.game, appBaseURL);
+          }
+          emitState();
+          return;
+        }
+        if (message.action === "setVolume") {
+          const value = Number(message.volume);
+          if (Number.isFinite(value)) {
+            state.volume = Math.max(0, Math.min(1, value / 100));
+            applyVolume();
+            emitState();
+          }
+          return;
+        }
+        if (message.action === "setContext") {
+          setContext(message.context);
+          return;
+        }
+        if (message.action === "action") {
+          if (message.name === "prev") playAdjacent(-1);
+          if (message.name === "next") playAdjacent(1);
+          if (message.name === "play") state.isPlaying ? pauseMusic() : resumeMusic();
+          return;
+        }
+        if (message.action === "requestState") {
+          emitState();
+        }
+      }
+
+      function unlockPending() {
+        if (state.pending) resumeMusic();
+      }
+
+      function loadApp(url) {
+        appBaseURL = url.endsWith("/") ? url : url + "/";
+        appFrame.onload = () => {
+          window.setTimeout(() => {
+            document.body.classList.add("app-loaded");
+            emitState();
+          }, 120);
+        };
+        appFrame.src = url;
+      }
+
+      audio.addEventListener("ended", () => playAdjacent(1));
+      window.addEventListener("message", handleMessage);
+      document.addEventListener("pointerdown", unlockPending, true);
+      document.addEventListener("keydown", unlockPending, true);
+      window.historySimLoadApp = loadApp;
+      playCurrent({ forceNew: true, fadeMs: 900 });
+    })();
+  </script>
+</body>
+</html>

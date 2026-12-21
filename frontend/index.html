@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>历史模拟器：戈尔巴乔夫时代</title>
+    <link rel="stylesheet" href="./styles.css?v=archive-tab-surfaces-20260716-1" />
+  </head>
+  <body>
+    <section id="homeScreen" class="home-screen">
+      <div class="home-scene" aria-hidden="true">
+        <div class="home-scene-layer home-scene-outside"></div>
+        <div class="home-scene-layer home-scene-room"></div>
+        <div class="home-scene-layer home-scene-curtain-left"></div>
+        <div class="home-scene-layer home-scene-curtain-right"></div>
+        <div class="home-scene-layer home-scene-glass"></div>
+      <div class="home-scene-layer home-scene-dust"></div>
+      </div>
+      <div class="home-inner">
+        <div id="homeYear" class="home-year" data-year="1985" aria-label="1985 年">
+          <img src="./assets/lenin-home-emblem.png" alt="" aria-hidden="true" draggable="false" />
+        </div>
+        <div class="home-title-lock">
+          <h1><span>历史模拟器：</span><span>戈尔巴乔夫时代</span></h1>
+          <p class="home-russian-title"><span>Исторический симулятор:</span><span>эпоха М. С. Горбачёва</span></p>
+        </div>
+        <div class="home-actions">
+          <button id="enterGameBtn" class="home-primary interface-locked">建立档案</button>
+          <button id="saveArchiveBtn" class="home-secondary">档案库</button>
+          <button id="guideBtn" class="home-secondary">工作说明</button>
+          <button id="apiSettingsBtn" class="home-secondary">通道设置</button>
+          <button id="quitBtn" class="home-secondary">退出</button>
+        </div>
+        <p id="homeInterfaceStatus" class="home-interface-status" role="status">正在读取通道状态。</p>
+      </div>
+      <div class="home-footer">
+        <span>版本号：3.2.2026.06</span>
+        <span>研发：“在马克思主义旗帜下”编译组</span>
+      </div>
+      <div id="interfaceNoticeModal" class="interface-notice-modal hidden" role="dialog" aria-modal="true" aria-labelledby="interfaceNoticeTitle">
+        <div class="interface-notice-box">
+          <h2 id="interfaceNoticeTitle">需要先设置研判通道</h2>
+          <p>请先点击总页面的“通道设置”，选择研判通道，填写通道名称和访问凭证，并完成“测试通道连通”。通道连通确认后，方可建立本月档案。</p>
+          <button id="interfaceNoticeCloseBtn" class="home-primary">关闭</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="guideScreen" class="guide-screen hidden">
+      <div class="home-scene" aria-hidden="true">
+        <div class="home-scene-layer home-scene-outside"></div>
+        <div class="home-scene-layer home-scene-room"></div>
+        <div class="home-scene-layer home-scene-curtain-left"></div>
+        <div class="home-scene-layer home-scene-curtain-right"></div>
+        <div class="home-scene-layer home-scene-glass"></div>
+        <div class="home-scene-layer home-scene-dust"></div>
+      </div>
+      <div class="guide-inner">
+        <button id="guideBackBtn" class="guide-back">返回</button>
+        <h1>工作说明</h1>
+        <div class="guide-copy guide-copy-long">
+          <p>本办公材料以一九八五年六月苏联改革初期为基准月，供总书记以苏共中央总书记办公室工作口径连续审阅月度材料、处理呈文、作出批示，并检查有关决定在党、国家机关、加盟共和国、军队、财政、国民经济和社会秩序中的后续影响。反酗酒运动、加速发展方针、切尔诺贝利事故、阿富汗方向、纳戈尔诺—卡拉巴赫问题、波罗的海民族运动、东欧局势、新联盟条约等重大压力，均按历史条件和制度约束列入月度研判。</p>
+          <p>本办公材料的工作重点，是在连续治理过程中检验苏联国家机器的组织能力、改革承载能力和联盟维系能力。总书记须在政治稳定、经济改革、财政安全、军队服从、共和国协调、公开性边界、干部更替和国际压力之间作出权衡。各项批示均须经过机关办理、财政物资、干部责任、共和国反馈和下月检查等环节，不得把政策意图直接视为执行结果。</p>
+          <p>每个工作月形成一份月报。总书记阅读当月信息纲要，查看需要处理的呈文、指标变化、党务组织状态、加盟共和国问题、国民经济、紧急预警、国际情况以及下月日程。对于呈送文件，可批准、退件、退件要求补充，或在特定条件下以总书记令强制推动。所有决定均进入长期档案，并在后续月份通过执行进度、财政消耗、干部反应、群众情绪、共和国反馈和国际环境继续表现。</p>
+          <p>本办公材料适用于研究历史决策、制度约束、改革风险和国家治理复杂性的工作场景。总书记需要耐心阅读材料，理解不同系统之间的牵连关系，并在长期后果中复核自己的路线。工作进程可按阶段保存，并推进至一九九一年十二月，以观察不同路线下苏联改革、保守整顿、新联盟谈判或继续治理的可能结果。</p>
+          <p class="guide-signature">苏共中央总务部</p>
+        </div>
+	        <button id="guideEnterBtn" class="home-primary interface-locked">建立档案</button>
+	        <p id="guideInterfaceStatus" class="home-interface-status" role="status">正在读取通道状态。</p>
+	      </div>
+	    </section>
+
+	    <section id="saveScreen" class="guide-screen hidden">
+      <div class="home-scene" aria-hidden="true">
+        <div class="home-scene-layer home-scene-outside"></div>
+        <div class="home-scene-layer home-scene-room"></div>
+        <div class="home-scene-layer home-scene-curtain-left"></div>
+        <div class="home-scene-layer home-scene-curtain-right"></div>
+        <div class="home-scene-layer home-scene-glass"></div>
+        <div class="home-scene-layer home-scene-dust"></div>
+      </div>
+	      <div class="guide-inner settings-inner">
+	        <button id="saveBackBtn" class="guide-back">返回</button>
+	        <h1>档案库</h1>
+	        <div class="guide-copy settings-copy">
+	          <div class="save-table-head">
+	            <span>档案名</span>
+	            <span>本机时间</span>
+	            <span>档案月份</span>
+	          </div>
+	          <div id="saveList" class="save-list"></div>
+	          <div class="settings-actions">
+	            <button id="loadSaveBtn" class="home-primary" disabled>读取档案</button>
+	            <button id="deleteSaveBtn" class="home-secondary" disabled>删除档案</button>
+	          </div>
+	          <p id="saveStatus" class="settings-message">请选择一个档案。</p>
+	        </div>
+	      </div>
+	    </section>
+
+	    <section id="settingsScreen" class="guide-screen hidden">
+      <div class="home-scene" aria-hidden="true">
+        <div class="home-scene-layer home-scene-outside"></div>
+        <div class="home-scene-layer home-scene-room"></div>
+        <div class="home-scene-layer home-scene-curtain-left"></div>
+        <div class="home-scene-layer home-scene-curtain-right"></div>
+        <div class="home-scene-layer home-scene-glass"></div>
+        <div class="home-scene-layer home-scene-dust"></div>
+      </div>
+	      <div class="guide-inner settings-inner">
+	        <button id="settingsBackBtn" class="guide-back">返回</button>
+	        <h1>通道和语言设置</h1>
+	        <div class="guide-copy settings-copy">
+	          <section class="settings-subsection interface-settings-section">
+	            <div class="settings-section-title">
+	              <h2>通道设置</h2>
+	              <span>模型配置</span>
+	            </div>
+	            <div class="model-channel-list">
+	              <section class="model-channel-panel" data-channel-panel="main_simulation">
+	                <div class="model-channel-heading">
+	                  <label class="model-channel-toggle"><input id="mainEnabledInput" type="checkbox" />启用主推演模型</label>
+	                  <strong>主推演模型</strong>
+	                </div>
+	                <p class="model-channel-note">用于主推演中的政治判断、影子推演、议程生成、风险解释、机制候选、月度推演辅助与叙事建议。正式数值和硬状态仍由本地规则结算。</p>
+	                <div class="settings-grid model-channel-grid">
+	                  <label><span>服务提供方</span><select id="mainProviderSelect"></select></label>
+	                  <label><span>模型名称</span><input id="mainModelInput" type="text" list="modelPresetOptions" placeholder="请输入模型名称" /></label>
+	                  <label><span>API 地址</span><input id="mainBaseUrlInput" type="text" placeholder="留空则使用内置地址" /></label>
+	                  <label><span>API 密钥</span><input id="mainApiKeyInput" class="secret-input" type="password" aria-label="访问凭证（只允许粘贴或重新输入，不显示明文）" placeholder="留空则保留原凭证" autocomplete="off" spellcheck="false" autocapitalize="off" /></label>
+	                  <label class="settings-checkbox"><input id="mainUseDefaultKeyInput" type="checkbox" />使用系统默认密钥</label>
+	                  <label><span>上下文上限</span><input id="mainContextLimitInput" type="number" min="1" step="1000" /></label>
+	                  <label><span>最大输出长度</span><input id="mainMaxOutputInput" type="number" min="16" step="128" /></label>
+	                  <label><span>超时时间秒数</span><input id="mainTimeoutInput" type="number" min="10" max="300" step="5" /></label>
+	                  <label><span>重试次数</span><input id="mainRetryInput" type="number" min="0" max="5" step="1" /></label>
+	                  <label><span>温度</span><input id="mainTemperatureInput" type="number" min="0" max="2" step="0.05" /></label>
+	                  <label><span>top_p</span><input id="mainTopPInput" type="number" min="0" max="1" step="0.05" /></label>
+	                  <label><span>推理/思考模式</span><input id="mainReasoningModeInput" type="text" placeholder="可留空" /></label>
+	                  <label class="settings-checkbox"><input id="mainJsonModeInput" type="checkbox" />严格格式模式</label>
+	                  <label class="settings-checkbox"><input id="mainToolCallingInput" type="checkbox" />工具调用</label>
+	                </div>
+	                <div class="settings-status"><span>主推演模型密钥</span><strong id="mainApiKeyStatus">读取中</strong></div>
+	                <button id="testMainModelConfigBtn" class="home-secondary" type="button">测试主推演模型</button>
+	              </section>
+
+	              <section class="model-channel-panel" data-channel-panel="meeting_simulation">
+	                <div class="model-channel-heading">
+	                  <label class="model-channel-toggle"><input id="meetingEnabledInput" type="checkbox" />启用会议推演模型</label>
+	                  <strong>会议推演模型</strong>
+		                </div>
+		                <p class="model-channel-note">用于会前个别沟通、政治局会议发言、委员互动、会议记录草案、会议口吻与表决理由草拟。正式表决结果和后续状态仍由本地规则校验。</p>
+		                <div class="meeting-rule-strip" aria-label="会议推演规则">
+		                  <span><b>个别沟通</b><em>30分钟</em></span>
+		                  <span><b>政治局例会</b><em>60分钟</em></span>
+		                  <span><b>既往发言</b><em>按人调阅</em></span>
+		                </div>
+		                <div class="settings-grid model-channel-grid">
+	                  <label><span>服务提供方</span><select id="meetingProviderSelect"></select></label>
+	                  <label><span>模型名称</span><input id="meetingModelInput" type="text" list="modelPresetOptions" placeholder="请输入模型名称" /></label>
+	                  <label><span>API 地址</span><input id="meetingBaseUrlInput" type="text" placeholder="留空则使用内置地址" /></label>
+	                  <label><span>API 密钥</span><input id="meetingApiKeyInput" class="secret-input" type="password" aria-label="访问凭证（只允许粘贴或重新输入，不显示明文）" placeholder="留空则保留原凭证" autocomplete="off" spellcheck="false" autocapitalize="off" /></label>
+	                  <label class="settings-checkbox"><input id="meetingUseDefaultKeyInput" type="checkbox" />使用系统默认密钥</label>
+	                  <label><span>上下文上限</span><input id="meetingContextLimitInput" type="number" min="1" step="1000" /></label>
+	                  <label><span>最大输出长度</span><input id="meetingMaxOutputInput" type="number" min="16" step="128" /></label>
+	                  <label><span>超时时间秒数</span><input id="meetingTimeoutInput" type="number" min="10" max="300" step="5" /></label>
+	                  <label><span>重试次数</span><input id="meetingRetryInput" type="number" min="0" max="5" step="1" /></label>
+	                  <label><span>温度</span><input id="meetingTemperatureInput" type="number" min="0" max="2" step="0.05" /></label>
+	                  <label><span>top_p</span><input id="meetingTopPInput" type="number" min="0" max="1" step="0.05" /></label>
+	                  <label><span>推理/思考模式</span><input id="meetingReasoningModeInput" type="text" placeholder="可留空" /></label>
+	                  <label class="settings-checkbox"><input id="meetingJsonModeInput" type="checkbox" />严格格式模式</label>
+	                  <label class="settings-checkbox"><input id="meetingToolCallingInput" type="checkbox" />工具调用</label>
+	                </div>
+	                <div class="settings-status"><span>会议推演模型密钥</span><strong id="meetingApiKeyStatus">读取中</strong></div>
+	                <button id="testMeetingModelConfigBtn" class="home-secondary" type="button">测试会议推演模型</button>
+	              </section>
+	              <datalist id="modelPresetOptions">
+	                <option value="qwen_3_5_plus">Qwen-3.5-plus</option>
+	                <option value="deepseek_v4_pro">Deepseek V4 Pro</option>
+	                <option value="qwen_3_6_plus">Qwen 3.6 Plus</option>
+	                <option value="deepseek_v4_flash">Deepseek V4 Flash</option>
+	              </datalist>
+	            </div>
+	            <div class="settings-actions">
+	              <button id="saveModelConfigBtn" class="home-primary">确认并返回总页面</button>
+	              <button id="resetModelConfigBtn" class="home-secondary" type="button">恢复默认参数</button>
+	            </div>
+	            <p id="modelConfigStatus" class="settings-message">请分别配置主推演模型和会议推演模型，并完成两个通道的连接测试。测试通过后，方可从总页面建立本月档案。</p>
+	          </section>
+	          <section class="settings-subsection language-settings-section">
+	            <div class="settings-section-title">
+	              <h2>系统语言</h2>
+	              <span>公文语言</span>
+	            </div>
+	            <div class="settings-grid language-grid">
+	              <label>
+	                <span>界面语言</span>
+	                <select id="languageSelect">
+	                  <option value="zh">汉语</option>
+	                  <option value="ru">俄语</option>
+	                </select>
+	              </label>
+	            </div>
+	            <p id="languageConfigStatus" class="settings-message">汉语为默认语言。选择俄语并保存后，系统界面改用俄语。</p>
+	            <div class="settings-actions">
+	              <button id="saveLanguageSettingsBtn" class="home-secondary">保存设置</button>
+	            </div>
+	          </section>
+	          <section class="settings-subsection music-settings-section">
+	            <div class="settings-section-title">
+	              <h2>系统音乐</h2>
+	              <span>背景音乐</span>
+	            </div>
+	            <div class="music-settings-row">
+	              <label for="musicVolumeInput">音乐音量</label>
+	              <input id="musicVolumeInput" type="range" min="0" max="100" step="1" value="50" aria-label="音乐音量大小" />
+	              <output id="musicVolumeOutput" for="musicVolumeInput">50%</output>
+	            </div>
+	            <p id="musicConfigStatus" class="settings-message">首页循环播放启动歌单；进入办公材料页面后自动切换为完整苏联歌曲库。</p>
+	          </section>
+	        </div>
+	      </div>
+	    </section>
+
+	    <div id="gameScreen" class="shell hidden">
+      <aside class="timeline-panel">
+        <div class="brand-block">
+          <div class="brand-mark" id="brandYear">1985</div>
+          <div>
+            <h1><span>历史模拟器：</span><span>戈尔巴乔夫时代</span></h1>
+            <p id="routeName" class="office-line"><span>苏共中央办公系统·</span><span>苏共中央总书记办公室</span></p>
+          </div>
+        </div>
+	        <div class="timeline-tools">
+	          <button id="gameBackBtn" class="secondary-btn full">返回</button>
+	          <button id="startBtn" class="primary-btn">建立本月档案</button>
+	          <button id="resetBtn" class="secondary-btn full">储存进度</button>
+	        </div>
+        <div class="side-brief">
+          <section class="side-radio-card" aria-label="音乐播放器">
+            <div id="simRadioWidget" class="sim-radio-widget" data-music-radio>
+              <img class="sim-radio-base" src="./assets/radio/radio-base-clean.png" alt="" draggable="false" />
+              <img class="sim-radio-needle" src="./assets/radio/needle-red.svg" alt="" draggable="false" />
+              <img class="sim-radio-knob sim-radio-knob-prev" data-music-knob="prev" src="./assets/radio/knob-prev.png" alt="" draggable="false" />
+              <img class="sim-radio-knob sim-radio-knob-play" data-music-knob="play" src="./assets/radio/knob-play.png" alt="" draggable="false" />
+              <img class="sim-radio-knob sim-radio-knob-next" data-music-knob="next" src="./assets/radio/knob-next.png" alt="" draggable="false" />
+              <button class="sim-radio-hit sim-radio-hit-prev" type="button" data-music-action="prev" aria-label="上一曲"></button>
+              <button class="sim-radio-hit sim-radio-hit-play" type="button" data-music-action="play" aria-label="播放或暂停" aria-pressed="false"></button>
+              <button class="sim-radio-hit sim-radio-hit-next" type="button" data-music-action="next" aria-label="下一曲"></button>
+            </div>
+            <span id="musicStateLabel" class="sr-only">系统音乐</span>
+            <span id="musicTrackTitle" class="sr-only">准备调频</span>
+            <span id="sideDate" class="sr-only">未建档</span>
+          </section>
+          <div class="side-brief-row side-economy-row">
+            <span>全苏财政预算和国民经济</span>
+            <div id="sideEconomy" class="side-economy-table" aria-label="全苏财政预算和国民经济统计表">
+              <table>
+                <tbody>
+                  <tr><th>项目</th><th>情况</th></tr>
+                  <tr><td>财政</td><td>未建档</td></tr>
+                  <tr><td>国民经济</td><td>未建档</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="side-brief-row">
+            <span>档案状态</span>
+            <strong id="sideArchive">等待建立</strong>
+          </div>
+        </div>
+        <div class="archive-records">
+          <h3>档案记录</h3>
+          <div id="historyList" class="history-list">暂无记录</div>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div class="archive-masthead" aria-label="苏共中央档案抬头">
+            <img src="./assets/central-committee-masthead-wide.png" alt="Подлежит возврату в течение суток в 1-й сектор Общего отдела ЦК КПСС. Совершенно секретно. Особая папка. Коммунистическая Партия Советского Союза. Центральный Комитет" />
+          </div>
+          <div class="topbar-telemetry" aria-label="当前月度和档案状态">
+            <div class="eyebrow">当前月度</div>
+            <div class="month-title" id="currentMonth">未建档</div>
+            <div id="publicStatus">等待建档</div>
+            <div id="archiveStatus">本地档案待建立</div>
+          </div>
+        </header>
+
+        <nav id="workspaceTabs" class="tabs" aria-label="月报栏目" role="tablist">
+          <button id="workspace-tab-overview" type="button" class="tab active" data-tab="overview" role="tab" aria-controls="content" aria-selected="true"><span>信息</span><span>纲要</span></button>
+          <button id="workspace-tab-documents" type="button" class="tab" data-tab="documents" role="tab" aria-controls="content" aria-selected="false" tabindex="-1"><span>呈文</span></button>
+          <button id="workspace-tab-indicators" type="button" class="tab" data-tab="indicators" role="tab" aria-controls="content" aria-selected="false" tabindex="-1"><span>指标</span></button>
+          <button id="workspace-tab-republics" type="button" class="tab" data-tab="republics" role="tab" aria-controls="content" aria-selected="false" tabindex="-1"><span>加盟</span><span>共和国</span></button>
+          <button id="workspace-tab-economy" type="button" class="tab" data-tab="economy" role="tab" aria-controls="content" aria-selected="false" tabindex="-1"><span>国民</span><span>经济</span></button>
+          <button id="workspace-tab-cadres" type="button" class="tab" data-tab="cadres" role="tab" aria-controls="content" aria-selected="false" tabindex="-1"><span>党务</span><span>组织</span></button>
+          <button id="workspace-tab-crises" type="button" class="tab" data-tab="crises" role="tab" aria-controls="content" aria-selected="false" tabindex="-1"><span>紧急</span><span>预警</span></button>
+          <button id="workspace-tab-international" type="button" class="tab" data-tab="international" role="tab" aria-controls="content" aria-selected="false" tabindex="-1"><span>国际</span><span>情况</span></button>
+          <button id="workspace-tab-next_month" type="button" class="tab" data-tab="next_month" role="tab" aria-controls="content" aria-selected="false" tabindex="-1"><span>下月</span><span>日程</span></button>
+        </nav>
+
+        <section id="content" class="content-panel" role="tabpanel" aria-labelledby="workspace-tab-overview" tabindex="0">
+          <div class="empty-state">
+            <h2>等待建档</h2>
+            <p>点击左侧按钮后调入一九八五年六月材料。</p>
+          </div>
+        </section>
+
+        <footer class="bottom-bar">
+          <div>
+            <span class="bottom-label">本月待办</span>
+            <span id="todoLine">暂无</span>
+          </div>
+          <div>
+            <span class="bottom-label">下月检查</span>
+            <span id="reviewLine">暂无</span>
+          </div>
+        </footer>
+      </main>
+
+      <aside class="directive-panel">
+        <div class="directive-header">
+          <h2>总书记批示</h2>
+          <span id="directiveMonth">未建档</span>
+        </div>
+        <section class="directive-block">
+          <h3>呈送文件批示</h3>
+          <div class="directive-field">
+            <label for="directiveDocumentSelect">批示文件</label>
+            <select id="directiveDocumentSelect" disabled>
+              <option value="">尚无呈送文件</option>
+            </select>
+          </div>
+          <div class="agency-display">
+            <span>收文机关</span>
+            <strong id="directiveAgency">待选择文件</strong>
+          </div>
+          <textarea id="directiveInput" placeholder="建档后可批示" disabled></textarea>
+          <div class="directive-actions">
+            <button class="secondary-btn attitude-btn" data-action="approve" data-text="批准，按呈请机关办理口径办理，并列入下月书面检查。">批准</button>
+            <button class="secondary-btn attitude-btn" data-action="return" data-text="退件，要求呈请机关重拟并补充财政、干部和执行承接说明。">退件</button>
+            <button class="secondary-btn attitude-btn" data-action="force" data-text="强制通过，但必须由书记处、政治局和责任机关同步承接程序、执行和善后风险。">强制通过</button>
+            <button class="secondary-btn attitude-btn" data-action="supplement" data-text="退件要求补充，补足程序、预算、物资、干部和两个月内影响测算后再报。">退件要求补充</button>
+          </div>
+          <div id="fileDecisionStatus" class="assignment-check">请选择文件、填写批示，并按下处理态度。</div>
+          <button id="stageDocumentDirective" class="secondary-btn full special-submit">交书记处预研</button>
+          <button id="submitDirective" class="primary-btn full">提请政治局表决</button>
+          <div id="submitReadinessHint" class="assignment-check">处理完全部文件和总书记特别批示后，才能提请政治局表决。</div>
+        </section>
+        <section class="directive-block special-block">
+          <h3>总书记特别批示</h3>
+          <div class="directive-field">
+            <label for="specialDirectiveInput">批示内容</label>
+          <textarea id="specialDirectiveInput" placeholder="建档后可批示" disabled></textarea>
+          </div>
+          <div class="directive-field">
+            <label for="assigneeSelect">特别批示交办人员</label>
+            <select id="assigneeSelect" disabled>
+              <option value="">建档后选择交办人员</option>
+            </select>
+          </div>
+          <div class="agency-display">
+            <span>职责口径</span>
+            <strong id="assignmentScope">待选择交办人员</strong>
+          </div>
+          <div id="assignmentCheck" class="assignment-check">填写批示后自动核对职责归口</div>
+          <div id="specialDecisionStatus" class="assignment-check">填写特别批示；如本月无特别批示，请写“无意见”并抄送书记处。</div>
+          <button id="submitSpecialDirective" class="secondary-btn full special-submit">抄送书记处</button>
+        </section>
+	      </aside>
+	    </div>
+	    <div id="busyOverlay" class="busy-overlay hidden" aria-live="polite" aria-busy="true" tabindex="-1">
+	      <div id="busyMessage" class="busy-message">等待苏共中央总务部汇报中......</div>
+	    </div>
+	    <div id="summaryModal" class="summary-modal hidden" role="dialog" aria-modal="true" aria-labelledby="summaryTitle">
+	      <div class="summary-dialog">
+	        <div class="summary-dialog-head">
+	          <h2 id="summaryTitle">阶段性总结</h2>
+	          <span id="summaryPageIndicator">1 / 1</span>
+	        </div>
+	        <div id="summaryPageText" class="summary-page-text"></div>
+	        <div class="summary-actions">
+	          <button id="summaryPrevBtn" class="secondary-btn">上一页</button>
+	          <button id="summaryNextBtn" class="secondary-btn">下一页</button>
+	          <button id="summaryCloseBtn" class="primary-btn">关闭</button>
+	        </div>
+	      </div>
+	    </div>
+	    <div id="preMeetingConsultationModal" class="pre-meeting-modal hidden" role="dialog" aria-modal="true" aria-labelledby="preMeetingConsultationTitle">
+	      <div class="pre-meeting-dialog">
+	        <div class="pre-meeting-head">
+	          <div>
+	            <h2 id="preMeetingConsultationTitle">苏共中央政治局会前个别沟通</h2>
+	            <p id="preMeetingConsultationSubtitle">书记处记录；正式政治局会议仍须逐件讨论、审议和表决。</p>
+	          </div>
+	          <span id="preMeetingConsultationClock">0 / 30分钟</span>
+	        </div>
+	        <div class="pre-meeting-layout">
+	          <aside class="pre-meeting-sidebar">
+	            <div id="preMeetingPrimaryActor" class="pre-meeting-actor-card"></div>
+	            <label class="pre-meeting-field pre-meeting-invite-field hidden" aria-hidden="true">
+	              <span>请某同志一并参加</span>
+	              <select id="preMeetingInviteSelect"></select>
+	            </label>
+	            <div id="preMeetingParticipants" class="pre-meeting-participants"></div>
+	            <div id="preMeetingCommitments" class="pre-meeting-commitments"></div>
+	          </aside>
+	          <section class="pre-meeting-main">
+	            <div><div id="talkFocus"></div><div id="preMeetingStatusStrip" class="meeting-status-strip"></div></div>
+	            <div id="preMeetingTranscript" class="pre-meeting-transcript" role="log" aria-label="会前个别沟通记录" aria-live="polite" tabindex="0"></div>
+	            <div class="talk-composer"><textarea id="preMeetingInput" class="pre-meeting-input" rows="3" maxlength="1400" placeholder="输入谈话内容，按回车发送，按 Shift 和回车换行。"></textarea><button type="button" id="preMeetingSend">发送</button></div>
+	            <div id="preMeetingWarning" class="pre-meeting-warning" aria-live="polite"></div>
+	            <div class="pre-meeting-actions">
+	              <button id="preMeetingSecretariatMemoBtn" class="secondary-btn" type="button">会谈纪要送书记处</button>
+	              <button id="preMeetingEndBtn" class="primary-btn" type="button">结束本次沟通</button>
+	            </div>
+	          </section>
+	        </div>
+	      </div>
+	    </div>
+	    <div id="politburoMeetingModal" class="politburo-meeting-modal hidden" role="dialog" aria-modal="true" aria-labelledby="politburoMeetingTitle">
+	      <div class="politburo-meeting-dialog">
+	        <div class="politburo-meeting-head">
+	          <div>
+	            <h2 id="politburoMeetingTitle">苏共中央政治局例会</h2>
+	            <p id="politburoMeetingSubtitle">逐件讨论、审议并表决本月形成的政治局文件。</p>
+	          </div>
+	          <span id="politburoMeetingProgress">0 / 0</span>
+	        </div>
+	        <div class="politburo-meeting-layout">
+	          <aside id="politburoMeetingAgenda" class="politburo-meeting-agenda" aria-label="会议议程"></aside>
+	          <section class="politburo-meeting-main">
+	            <div class="politburo-meeting-context">
+	              <div id="politburoMeetingCurrent" class="politburo-meeting-current"></div>
+	              <div id="politburoMeetingSupervisorNote" class="politburo-meeting-supervisor-note"></div>
+	              <div id="politburoMeetingStatusStrip" class="meeting-status-strip"></div>
+	            </div>
+	            <div class="politburo-meeting-workspace">
+	              <div id="politburoMeetingTranscript" class="politburo-meeting-transcript" role="log" aria-label="政治局会议讨论记录" aria-live="polite" tabindex="0"></div>
+	              <div id="politburoMeetingHostActions" class="politburo-host-actions" aria-label="当前议程的程序处理" aria-live="polite"></div>
+	              <div id="politburoMeetingComposer" class="politburo-meeting-composer">
+	                <label class="politburo-meeting-input-label" for="politburoMeetingInput">总书记发言与文件形成意见</label>
+	                <textarea id="politburoMeetingInput" class="politburo-meeting-input" rows="6" maxlength="1600"></textarea>
+	              </div>
+	            </div>
+	            <div id="politburoMeetingWarning" class="politburo-meeting-warning" aria-live="polite"></div>
+		            <div id="politburoCirculationActions" class="politburo-meeting-actions politburo-circulation-actions">
+		              <button id="politburoCirculationDoneBtn" class="primary-btn" type="button">文件传阅完毕</button>
+		            </div>
+		            <div id="politburoFormalActions" class="politburo-meeting-actions">
+		              <button id="politburoMeetingEndBtn" class="primary-btn" type="button" disabled>会议结束</button>
+		            </div>
+		          </section>
+	        </div>
+	      </div>
+	    </div>
+	    <div id="saveProgressModal" class="interface-notice-modal hidden" role="dialog" aria-modal="true" aria-labelledby="saveProgressTitle">
+	      <div class="interface-notice-box">
+	        <h2 id="saveProgressTitle">储存进度</h2>
+	        <p>请输入本次办公档案的档案名。</p>
+	        <input id="saveNameInput" class="save-name-input" type="text" maxlength="80" placeholder="例如：1986年改革稳妥线" />
+	        <div class="modal-action-row">
+	          <button id="confirmSaveProgressBtn" class="home-primary">确认储存</button>
+	          <button id="cancelSaveProgressBtn" class="home-secondary">取消</button>
+	        </div>
+	      </div>
+	    </div>
+	    <div id="deleteSaveModal" class="interface-notice-modal hidden" role="dialog" aria-modal="true" aria-labelledby="deleteSaveTitle">
+	      <div class="interface-notice-box">
+	        <h2 id="deleteSaveTitle">确认删除档案</h2>
+	        <p id="deleteSaveText">删除后不可从档案库读取。</p>
+	        <div class="modal-action-row">
+	          <button id="confirmDeleteSaveBtn" class="home-primary">确认删除</button>
+	          <button id="cancelDeleteSaveBtn" class="home-secondary">取消</button>
+	        </div>
+	      </div>
+	    </div>
+	    <script src="./assets/terminology_glossary.js"></script>
+	    <script src="./assets/operation_materials_digest.js"></script>
+	    <script src="./assets/music-library.js?v=music-20260612-5"></script>
+	    <script src="./app.js?v=ru-projection-display-20260619-5"></script>
+	  </body>
+	</html>

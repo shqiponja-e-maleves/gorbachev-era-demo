@@ -1,0 +1,43 @@
+{
+  "backend": {
+    "frontend_access": "deny_direct_access",
+    "purpose": "保留硬状态、人物机构财政军队数据库、文件台账、事件台账和批示复查队列",
+    "stored_objects": [
+      "hard_state_snapshots",
+      "state_deltas",
+      "event_ledger",
+      "document_ledger",
+      "directive_ledger",
+      "numeric_flows"
+    ]
+  },
+  "frontend": {
+    "allowed_objects": [
+      "ui_projection",
+      "public_month_report",
+      "public_documents",
+      "public_indicator_changes",
+      "directive_input"
+    ],
+    "forbidden_objects": [
+      "monthly_candidate",
+      "hidden_backend",
+      "rule_catalog",
+      "formula_registry",
+      "validation_report",
+      "audit_logs"
+    ],
+    "purpose": "只显示玩家需要看到的月报、文件、指标和批示区"
+  },
+  "validation": {
+    "commit_condition": "hard_gate_pass == true AND overall_score >= 0.90 AND blocker_count == 0 AND leak_failure == false AND concealment_failure == false",
+    "purpose": "确定性判断模型候选是否合格",
+    "responsibilities": [
+      "hard_gate_check",
+      "overall_score",
+      "formula_recalculation",
+      "visibility_audit",
+      "regression_sample_check"
+    ]
+  }
+}

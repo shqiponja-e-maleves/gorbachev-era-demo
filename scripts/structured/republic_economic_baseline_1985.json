@@ -1,0 +1,70 @@
+{
+  "baseline_id": "republic-economic-baseline-1985-v1",
+  "year": 1985,
+  "source_priority": [
+    "local_package_statistical_pdf",
+    "authoritative_external_statistical_source",
+    "calibrated_republic_ledger_allocation"
+  ],
+  "sum_check_policy": "all displayed republic values are rescaled to the current all-union table total before projection",
+  "economic_driver_policy": "republic-level dependency and self-sufficiency drivers are explicit settlement inputs for forward republic-alignment only after authoritative table extraction; null values are calibration_missing and must produce ParamGapRequest rather than imputation.",
+  "economic_driver_schema": {
+    "union_budget_transfer_dependency": {
+      "unit": "index_0_100",
+      "direction": "higher_means_more_vulnerable_to_union_budget_stress",
+      "candidate_source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "page": null,
+      "confidence": "calibration_missing",
+      "evidence_grade": "missing",
+      "missing_policy": "do_not_impute_or_backfill"
+    },
+    "energy_self_sufficiency": {
+      "unit": "index_0_100",
+      "direction": "higher_means_more_buffer_against_import_and_hard_currency_shock",
+      "candidate_source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "page": null,
+      "confidence": "calibration_missing",
+      "evidence_grade": "missing",
+      "missing_policy": "do_not_impute_or_backfill"
+    },
+    "grain_self_sufficiency": {
+      "unit": "index_0_100",
+      "direction": "higher_means_more_buffer_against_food_and_grain_import_shock",
+      "candidate_source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "page": null,
+      "confidence": "calibration_missing",
+      "evidence_grade": "missing",
+      "missing_policy": "do_not_impute_or_backfill"
+    },
+    "consumer_supply_fragility": {
+      "unit": "index_0_100",
+      "direction": "higher_means_consumer_squeeze_transmits_more_strongly_to_republic_risk",
+      "candidate_source_id": "ECON-SRC-07",
+      "source_type": "narhoz_1985_full",
+      "page": null,
+      "confidence": "calibration_missing",
+      "evidence_grade": "missing",
+      "missing_policy": "do_not_impute_or_backfill"
+    }
+  },
+  "rows": [
+    {"republic_id": "russian_sfsr", "population_thousand": 144080, "urban_population_thousand": 105968, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "ukrainian_ssr", "population_thousand": 50994, "urban_population_thousand": 33696, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "belorussian_ssr", "population_thousand": 10008, "urban_population_thousand": 6319, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "uzbek_ssr", "population_thousand": 18487, "urban_population_thousand": 7745, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "kazakh_ssr", "population_thousand": 16028, "urban_population_thousand": 9223, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "georgian_ssr", "population_thousand": 5234, "urban_population_thousand": 2833, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "azerbaijan_ssr", "population_thousand": 6708, "urban_population_thousand": 3617, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "lithuanian_ssr", "population_thousand": 3603, "urban_population_thousand": 2389, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "moldavian_ssr", "population_thousand": 4147, "urban_population_thousand": 1895, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "latvian_ssr", "population_thousand": 2622, "urban_population_thousand": 1854, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "kirghiz_ssr", "population_thousand": 4051, "urban_population_thousand": 1607, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "tajik_ssr", "population_thousand": 4648, "urban_population_thousand": 1553, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "armenian_ssr", "population_thousand": 3362, "urban_population_thousand": 2281, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "turkmen_ssr", "population_thousand": 3270, "urban_population_thousand": 1552, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"},
+    {"republic_id": "estonian_ssr", "population_thousand": 1542, "urban_population_thousand": 1104, "economic_driver_values": {"union_budget_transfer_dependency": null, "energy_self_sufficiency": null, "grain_self_sufficiency": null, "consumer_supply_fragility": null}, "economic_driver_confidence": "calibration_missing"}
+  ]
+}

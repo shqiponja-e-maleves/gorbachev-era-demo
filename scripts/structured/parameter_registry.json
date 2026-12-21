@@ -1,0 +1,1022 @@
+{
+  "change_control": "任何参数越过可调区间必须生成新版本和回归测试记录",
+  "formula_weights_source": "formula_registry.default_weight",
+  "model_parameters": {
+    "base_indicator_deltas": {
+      "source_paragraph_ids": [
+        "P00073",
+        "P00086",
+        "P00075",
+        "P00085"
+      ],
+      "source_rule_ids": [
+        "VIS-AUDIT-021",
+        "VIS-AUDIT-025",
+        "FORM-RULE-016",
+        "FORM-RULE-022"
+      ],
+      "企业执行力": {
+        "default": 1,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "供应稳定": {
+        "default": -1,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "保守派压力": {
+        "default": 1,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "全党团结": {
+        "default": 1,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "公开性压力": {
+        "default": 1,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "共和国离心风险": {
+        "default": 0,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "军队服从": {
+        "default": 0,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "危机热度": {
+        "default": 1,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "国际环境": {
+        "default": 1,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "总书记权威": {
+        "default": 2,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "机关执行率": {
+        "default": 1,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "群众支持": {
+        "default": 0,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      },
+      "财政压力": {
+        "default": 2,
+        "max": 4,
+        "min": -3,
+        "version": "indicator-base-v1"
+      }
+    },
+    "directive_indicator_deltas": {
+      "approve": {
+        "总书记权威": {
+          "default": 1,
+          "max": 3,
+          "min": -2,
+          "version": "directive-v1"
+        },
+        "机关执行率": {
+          "default": 1,
+          "max": 3,
+          "min": -2,
+          "version": "directive-v1"
+        }
+      },
+      "d_grade": {
+        "危机热度": {
+          "default": 1,
+          "max": 3,
+          "min": -4,
+          "version": "directive-v1"
+        },
+        "总书记权威": {
+          "default": -2,
+          "max": 3,
+          "min": -4,
+          "version": "directive-v1"
+        },
+        "机关执行率": {
+          "default": -2,
+          "max": 3,
+          "min": -4,
+          "version": "directive-v1"
+        }
+      },
+      "force": {
+        "保守派压力": {
+          "default": -1,
+          "max": 4,
+          "min": -3,
+          "version": "directive-v1"
+        },
+        "公开性压力": {
+          "default": 1,
+          "max": 4,
+          "min": -3,
+          "version": "directive-v1"
+        },
+        "总书记权威": {
+          "default": 2,
+          "max": 4,
+          "min": -3,
+          "version": "directive-v1"
+        }
+      },
+      "politburo_vote_requested": {
+        "保守派压力": {
+          "default": 1,
+          "max": 3,
+          "min": -2,
+          "version": "directive-v1"
+        },
+        "全党团结": {
+          "default": 1,
+          "max": 3,
+          "min": -2,
+          "version": "directive-v1"
+        },
+        "机关执行率": {
+          "default": 1,
+          "max": 3,
+          "min": -2,
+          "version": "directive-v1"
+        }
+      },
+      "reject": {
+        "全党团结": {
+          "default": -1,
+          "max": 2,
+          "min": -3,
+          "version": "directive-v1"
+        },
+        "机关执行率": {
+          "default": -1,
+          "max": 2,
+          "min": -3,
+          "version": "directive-v1"
+        }
+      },
+      "source_paragraph_ids": [
+        "P00019",
+        "P00020",
+        "P00021",
+        "P00023",
+        "P00585"
+      ],
+      "source_rule_ids": [
+        "DIRECTIVE-006",
+        "DIRECTIVE-007",
+        "DIRECTIVE-008",
+        "DIRECTIVE-009",
+        "DIRECTIVE-040"
+      ]
+    },
+    "external_economic_deltas": {
+      "afghan_war_cost_base": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "external-economy-v1"
+      },
+      "comecon_trade_pressure_base": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "external-economy-v1"
+      },
+      "crisis_credit_pressure": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "external-economy-v1"
+      },
+      "defense_burden_base": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "external-economy-v1"
+      },
+      "eastern_europe_subsidy_base": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "external-economy-v1"
+      },
+      "government_import_program_pressure": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "external-economy-v1"
+      },
+      "government_supply_import_pressure": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "external-economy-v1"
+      },
+      "grain_import_pressure_base": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "external-economy-v1"
+      },
+      "hard_currency_pressure_base": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "external-economy-v1"
+      },
+      "oil_price_pressure_base": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "external-economy-v1"
+      },
+      "source_paragraph_ids": [
+        "P13005",
+        "P13004",
+        "P00056"
+      ],
+      "source_rule_ids": [
+        "FORM-RULE-618",
+        "FORM-RULE-617",
+        "FORM-RULE-004"
+      ],
+      "western_credit_dependency_base": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "external-economy-v1"
+      }
+    },
+    "fiscal_flow_deltas": {
+      "black_market_pressure_base": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "fiscal-v1"
+      },
+      "black_market_pressure_d_grade": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "fiscal-v1"
+      },
+      "budget_outlays_b_grade": {
+        "default": 1,
+        "max": 3,
+        "min": 0,
+        "version": "fiscal-v1"
+      },
+      "budget_outlays_base": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "fiscal-v1"
+      },
+      "budget_outlays_government": {
+        "default": 2,
+        "max": 5,
+        "min": 0,
+        "version": "fiscal-v1"
+      },
+      "budget_outlays_m01": {
+        "default": 1,
+        "max": 3,
+        "min": 0,
+        "version": "fiscal-v1"
+      },
+      "cash_wage_pressure_after_m01": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "fiscal-v1"
+      },
+      "cash_wage_pressure_b_grade": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "fiscal-v1"
+      },
+      "cash_wage_pressure_base": {
+        "default": 1,
+        "max": 4,
+        "min": 0,
+        "version": "fiscal-v1"
+      },
+      "source_paragraph_ids": [
+        "P00056",
+        "P00057",
+        "P00519",
+        "P00132"
+      ],
+      "source_rule_ids": [
+        "FORM-RULE-004",
+        "FORM-RULE-005",
+        "FORM-RULE-093",
+        "VIS-AUDIT-044"
+      ],
+      "supply_capacity_base": {
+        "default": -1,
+        "max": 1,
+        "min": -4,
+        "version": "fiscal-v1"
+      },
+      "supply_capacity_government": {
+        "default": -1,
+        "max": 1,
+        "min": -4,
+        "version": "fiscal-v1"
+      },
+      "verified_revenue_d_grade": {
+        "default": -1,
+        "max": 0,
+        "min": -4,
+        "version": "fiscal-v1"
+      },
+      "verified_revenue_m01": {
+        "default": -2,
+        "max": 0,
+        "min": -5,
+        "version": "fiscal-v1"
+      }
+    },
+    "fiscal_magnitude_defaults": {
+      "anti_alcohol_revenue_loss_bln_rubles": {
+        "default": 6,
+        "max": 35,
+        "min": 0,
+        "version": "fiscal-magnitude-v1"
+      },
+      "budget_outlays_bln_rubles": {
+        "default": 373,
+        "max": 540,
+        "min": 260,
+        "version": "fiscal-magnitude-v1"
+      },
+      "budget_revenue_bln_rubles": {
+        "default": 360,
+        "max": 500,
+        "min": 250,
+        "version": "fiscal-magnitude-v1"
+      },
+      "cash_emission_pressure_bln_rubles": {
+        "default": 8,
+        "max": 80,
+        "min": 0,
+        "version": "fiscal-magnitude-v1"
+      },
+      "consumer_goods_gap_bln_rubles": {
+        "default": 15,
+        "max": 120,
+        "min": 0,
+        "version": "fiscal-magnitude-v1"
+      },
+      "energy_export_revenue_bln_usd": {
+        "default": 24,
+        "max": 120,
+        "min": 0,
+        "version": "fiscal-magnitude-v1"
+      },
+      "enterprise_non_cash_balance_bln_rubles": {
+        "default": 30,
+        "max": 200,
+        "min": 0,
+        "version": "fiscal-magnitude-v1"
+      },
+      "government_program_outlay_bln_rubles": {
+        "default": 4,
+        "max": 40,
+        "min": 0,
+        "version": "fiscal-magnitude-v1"
+      },
+      "grain_import_mln_tons": {
+        "default": 35,
+        "max": 70,
+        "min": 0,
+        "version": "fiscal-magnitude-v1"
+      },
+      "hard_currency_reserves_bln_usd": {
+        "default": 12,
+        "max": 80,
+        "min": 0,
+        "version": "fiscal-magnitude-v1"
+      },
+      "military_outlays_bln_rubles": {
+        "default": 70,
+        "max": 180,
+        "min": 0,
+        "version": "fiscal-magnitude-v1"
+      },
+      "source_paragraph_ids": [
+        "P13003",
+        "P00056",
+        "P00057"
+      ],
+      "source_rule_ids": [
+        "VIS-AUDIT-298",
+        "FORM-RULE-004",
+        "FORM-RULE-005"
+      ],
+      "wage_fund_pressure_bln_rubles": {
+        "default": 11,
+        "max": 100,
+        "min": 0,
+        "version": "fiscal-magnitude-v1"
+      }
+    },
+    "historical_pressure_indicator_deltas": {
+      "M26": {
+        "企业执行力": {
+          "default": 2,
+          "max": 4,
+          "min": -4,
+          "version": "pressure-v1"
+        },
+        "供应稳定": {
+          "default": -1,
+          "max": 4,
+          "min": -4,
+          "version": "pressure-v1"
+        },
+        "机关执行率": {
+          "default": -1,
+          "max": 4,
+          "min": -4,
+          "version": "pressure-v1"
+        },
+        "财政压力": {
+          "default": 1,
+          "max": 4,
+          "min": -4,
+          "version": "pressure-v1"
+        }
+      },
+      "M35": {
+        "供应稳定": {
+          "default": -1,
+          "max": 4,
+          "min": -4,
+          "version": "pressure-v1"
+        },
+        "公开性压力": {
+          "default": 1,
+          "max": 4,
+          "min": -4,
+          "version": "pressure-v1"
+        },
+        "危机热度": {
+          "default": 1,
+          "max": 4,
+          "min": -4,
+          "version": "pressure-v1"
+        },
+        "群众支持": {
+          "default": -1,
+          "max": 4,
+          "min": -4,
+          "version": "pressure-v1"
+        },
+        "财政压力": {
+          "default": 1,
+          "max": 4,
+          "min": -4,
+          "version": "pressure-v1"
+        }
+      },
+      "M50": {
+        "供应稳定": {
+          "default": -2,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "危机热度": {
+          "default": 3,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "机关执行率": {
+          "default": -1,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "群众支持": {
+          "default": -2,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "财政压力": {
+          "default": 2,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        }
+      },
+      "M68": {
+        "供应稳定": {
+          "default": -2,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "公开性压力": {
+          "default": 2,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "共和国离心风险": {
+          "default": 1,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "危机热度": {
+          "default": 2,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "群众支持": {
+          "default": -2,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "财政压力": {
+          "default": 3,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        }
+      },
+      "M75_M79": {
+        "供应稳定": {
+          "default": -1,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "共和国离心风险": {
+          "default": 2,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "军队服从": {
+          "default": -1,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "危机热度": {
+          "default": 2,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        },
+        "财政压力": {
+          "default": 2,
+          "max": 5,
+          "min": -5,
+          "version": "pressure-v1"
+        }
+      },
+      "source_paragraph_ids": [
+        "P00006",
+        "P00008",
+        "P00010",
+        "P00653"
+      ],
+      "source_rule_ids": [
+        "PRESSURE-001",
+        "DIRECTIVE-001",
+        "TIME-STATE-001",
+        "HARD-STATE-031"
+      ]
+    },
+    "military_fatigue_deltas": {
+      "afghan_theater_base": {
+        "default": 12,
+        "max": 20,
+        "min": 6,
+        "version": "military-v1"
+      },
+      "force_action": {
+        "default": 4,
+        "max": 8,
+        "min": 0,
+        "version": "military-v1"
+      },
+      "government_afghan_central_asia": {
+        "default": 2,
+        "max": 6,
+        "min": 0,
+        "version": "military-v1"
+      },
+      "source_paragraph_ids": [
+        "P00525",
+        "P00680",
+        "P00090",
+        "P00597"
+      ],
+      "source_rule_ids": [
+        "FORM-RULE-095",
+        "TIME-STATE-016",
+        "FORM-RULE-026",
+        "FORM-RULE-107"
+      ]
+    },
+    "military_readiness_deltas": {
+      "government_afghan_central_asia": {
+        "default": -1,
+        "max": 1,
+        "min": -4,
+        "version": "military-v1"
+      },
+      "m01_afghan_theater": {
+        "default": -3,
+        "max": 0,
+        "min": -6,
+        "version": "military-v1"
+      },
+      "m01_strategic_western": {
+        "default": 1,
+        "max": 3,
+        "min": 0,
+        "version": "military-v1"
+      },
+      "politburo_authorized_internal": {
+        "default": 2,
+        "max": 5,
+        "min": 0,
+        "version": "military-v1"
+      },
+      "secretariat_review_internal": {
+        "default": -1,
+        "max": 1,
+        "min": -4,
+        "version": "military-v1"
+      },
+      "source_paragraph_ids": [
+        "P00525",
+        "P00680",
+        "P00090",
+        "P00092"
+      ],
+      "source_rule_ids": [
+        "FORM-RULE-095",
+        "TIME-STATE-016",
+        "FORM-RULE-026",
+        "FORM-RULE-028"
+      ]
+    },
+    "monthly_rollover_indicator_deltas": {
+      "source_paragraph_ids": [
+        "P00076",
+        "P00073",
+        "P00085"
+      ],
+      "source_rule_ids": [
+        "ENDGAME-001",
+        "VIS-AUDIT-021",
+        "FORM-RULE-022"
+      ],
+      "供应稳定": {
+        "default": -1,
+        "max": 3,
+        "min": -3,
+        "version": "rollover-v1"
+      },
+      "财政压力": {
+        "default": 1,
+        "max": 3,
+        "min": -3,
+        "version": "rollover-v1"
+      }
+    },
+    "politburo_vote": {
+      "abstain_penalty": {
+        "default": 1,
+        "max": 3,
+        "min": 0,
+        "version": "politburo-v1"
+      },
+      "abstain_penalty_threshold": {
+        "default": 2,
+        "max": 4,
+        "min": 1,
+        "version": "politburo-v1"
+      },
+      "authority_delta_max": {
+        "default": 4,
+        "max": 6,
+        "min": 1,
+        "version": "politburo-v1"
+      },
+      "authority_delta_min": {
+        "default": -4,
+        "max": -1,
+        "min": -6,
+        "version": "politburo-v1"
+      },
+      "d_grade_no_ratio": {
+        "default": 0.6,
+        "max": 0.8,
+        "min": 0.4,
+        "version": "politburo-v1"
+      },
+      "default_no_votes": {
+        "default": 2,
+        "max": 5,
+        "min": 0,
+        "version": "politburo-v1"
+      },
+      "default_yes_reserve": {
+        "default": 3,
+        "max": 6,
+        "min": 1,
+        "version": "politburo-v1"
+      },
+      "faction_d_grade_abstain_floor": {
+        "default": 1,
+        "max": 3,
+        "min": 0,
+        "version": "politburo-faction-v2"
+      },
+      "faction_forced_no_bonus": {
+        "default": 1,
+        "max": 3,
+        "min": 0,
+        "version": "politburo-faction-v2"
+      },
+      "faction_government_reserve_bonus": {
+        "default": 1,
+        "max": 2,
+        "min": 0,
+        "version": "politburo-faction-v2"
+      },
+      "faction_legislative_abstain_bonus": {
+        "default": 1,
+        "max": 2,
+        "min": 0,
+        "version": "politburo-faction-v2"
+      },
+      "faction_rejected_no_bonus": {
+        "default": 1,
+        "max": 3,
+        "min": 0,
+        "version": "politburo-faction-v2"
+      },
+      "forced_no_cap": {
+        "default": 3,
+        "max": 6,
+        "min": 1,
+        "version": "politburo-v1"
+      },
+      "forced_yes_reserve": {
+        "default": 4,
+        "max": 7,
+        "min": 1,
+        "version": "politburo-v1"
+      },
+      "rejected_no_cap": {
+        "default": 3,
+        "max": 6,
+        "min": 1,
+        "version": "politburo-v1"
+      },
+      "rejected_yes_reserve": {
+        "default": 5,
+        "max": 8,
+        "min": 2,
+        "version": "politburo-v1"
+      },
+      "source_paragraph_ids": [
+        "P00063",
+        "P00064",
+        "P00149"
+      ],
+      "source_rule_ids": [
+        "FORM-RULE-011",
+        "FORM-RULE-012",
+        "FORM-RULE-042"
+      ]
+    },
+    "republic_risk_deltas": {
+      "all_union_special_caucasus": {
+        "default": 3,
+        "max": 6,
+        "min": 0,
+        "version": "republic-v1"
+      },
+      "d_grade_changed_republic": {
+        "default": 2,
+        "max": 5,
+        "min": 0,
+        "version": "republic-v1"
+      },
+      "government_core": {
+        "default": 1,
+        "max": 3,
+        "min": 0,
+        "version": "republic-v1"
+      },
+      "legislative_baltic": {
+        "default": 5,
+        "max": 8,
+        "min": 1,
+        "version": "republic-v1"
+      },
+      "m01_baltic": {
+        "default": 3,
+        "max": 6,
+        "min": 0,
+        "version": "republic-v1"
+      },
+      "source_paragraph_ids": [
+        "P00058",
+        "P00089",
+        "P00893",
+        "P00983"
+      ],
+      "source_rule_ids": [
+        "FORM-RULE-006",
+        "FORM-RULE-025",
+        "ENDGAME-040",
+        "DIRECTIVE-067"
+      ]
+    },
+    "workstream_indicator_deltas": {
+      "all_union_special": {
+        "全党团结": {
+          "default": -1,
+          "max": 4,
+          "min": -3,
+          "version": "workstream-v1"
+        },
+        "群众支持": {
+          "default": 1,
+          "max": 4,
+          "min": -3,
+          "version": "workstream-v1"
+        }
+      },
+      "government": {
+        "企业执行力": {
+          "default": 1,
+          "max": 4,
+          "min": -4,
+          "version": "workstream-v1"
+        },
+        "供应稳定": {
+          "default": -1,
+          "max": 4,
+          "min": -4,
+          "version": "workstream-v1"
+        },
+        "财政压力": {
+          "default": 1,
+          "max": 4,
+          "min": -4,
+          "version": "workstream-v1"
+        }
+      },
+      "legislative": {
+        "公开性压力": {
+          "default": 1,
+          "max": 4,
+          "min": -3,
+          "version": "workstream-v1"
+        },
+        "共和国离心风险": {
+          "default": 1,
+          "max": 4,
+          "min": -3,
+          "version": "workstream-v1"
+        }
+      },
+      "source_paragraph_ids": [
+        "P00070",
+        "P00084",
+        "P00088",
+        "P00089"
+      ],
+      "source_rule_ids": [
+        "DIRECTIVE-017",
+        "FORM-RULE-021",
+        "FORM-RULE-024",
+        "FORM-RULE-025"
+      ]
+    }
+  },
+  "score_thresholds": {
+    "directive_consistency": {
+      "default": 0.07,
+      "max": 0.12,
+      "min": 0.04,
+      "version": "validation-v1"
+    },
+    "evidence_chain": {
+      "default": 0.12,
+      "max": 0.18,
+      "min": 0.08,
+      "version": "validation-v1"
+    },
+    "formula_recalculation": {
+      "default": 0.16,
+      "max": 0.22,
+      "min": 0.1,
+      "version": "validation-v1"
+    },
+    "hard_state_completeness": {
+      "default": 0.14,
+      "max": 0.2,
+      "min": 0.1,
+      "version": "validation-v1"
+    },
+    "historical_pressure": {
+      "default": 0.08,
+      "max": 0.12,
+      "min": 0.04,
+      "version": "validation-v1"
+    },
+    "overall_score_min": {
+      "default": 0.9,
+      "max": 0.96,
+      "min": 0.85,
+      "version": "validation-v1"
+    },
+    "projection_mapping": {
+      "default": 0.1,
+      "max": 0.14,
+      "min": 0.06,
+      "version": "validation-v1"
+    },
+    "regression_trace": {
+      "default": 0.05,
+      "max": 0.1,
+      "min": 0.02,
+      "version": "validation-v1"
+    },
+    "rule_call_coverage": {
+      "default": 0.18,
+      "max": 0.24,
+      "min": 0.12,
+      "version": "validation-v1"
+    },
+    "visibility": {
+      "default": 0.1,
+      "max": 0.16,
+      "min": 0.08,
+      "version": "validation-v1"
+    }
+  },
+  "score_thresholds_source_paragraph_ids": [
+    "P02246",
+    "P05433",
+    "P04159"
+  ],
+  "score_thresholds_source_rule_ids": [
+    "FORM-RULE-355",
+    "FRONTEND-885",
+    "VIS-AUDIT-223"
+  ],
+  "source_policy": {
+    "basis": "locked_docx_structured_rule_table",
+    "external_fact_check_scope": "人物履历、事件日期、公开数据核查；不得替代脚本机制、公式、联动、阈值或结算参数",
+    "model_candidate_limit": "模型只能生成候选稿；参数解释和结算门槛以本地注册表与校验器为准"
+  },
+  "version": "parameter-default-v2"
+}

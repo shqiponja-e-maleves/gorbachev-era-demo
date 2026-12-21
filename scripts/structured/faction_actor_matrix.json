@@ -1,0 +1,153 @@
+{
+  "matrix_id": "faction-actor-matrix-v1",
+  "source_policy": "political faction and actor judgments are runtime facts derived from cadre source files and mechanism source files; model narrative cannot override voting rights or office influence",
+  "actors": [
+    {
+      "person_id": "gorbachev",
+      "canonical_name": "米·谢·戈尔巴乔夫",
+      "month_start": "1985-06",
+      "month_end": "1991-12",
+      "office_ids": ["general_secretary", "politburo_full_member", "secretariat"],
+      "faction": "改革总书记线",
+      "voting_rights": {"politburo_full_vote": true, "secretariat_influence": true},
+      "is_player": true,
+      "can_receive_special_directive": false,
+      "influence_weights": {
+        "cadre_nomination": 0.8,
+        "central_committee_plenum": 0.75,
+        "supreme_soviet_procedure": 0.35,
+        "government_budget": 0.35,
+        "security_authorization": 0.5
+      },
+      "source_refs": ["cpsu_politburo_secretariat_1985_1991", "cadre_source_index"]
+    },
+    {
+      "person_id": "ligachev",
+      "canonical_name": "叶·库·利加乔夫",
+      "month_start": "1985-06",
+      "month_end": "1990-07",
+      "office_ids": ["secretariat_org_cadres", "politburo_full_member"],
+      "faction": "保守组织线",
+      "voting_rights": {"politburo_full_vote": true, "secretariat_influence": true},
+      "is_player": false,
+      "can_receive_special_directive": true,
+      "portfolio_tags": ["party", "organization", "cadres", "discipline"],
+      "assignment_priority": {"party_secretariat": 100},
+      "influence_weights": {
+        "cadre_nomination": 0.85,
+        "central_committee_plenum": 0.65,
+        "supreme_soviet_procedure": 0.25,
+        "government_budget": 0.2,
+        "security_authorization": 0.35
+      },
+      "source_refs": ["cpsu_politburo_secretariat_1985_1991", "central_faction_struggle_mechanism"]
+    },
+    {
+      "person_id": "gromyko",
+      "canonical_name": "安·安·葛罗米柯",
+      "month_start": "1985-06",
+      "month_end": "1988-09",
+      "office_ids": ["politburo_full_member", "foreign_minister_until_1985_07", "supreme_soviet_presidium_chair_from_1985_07"],
+      "faction": "外交程序稳健线",
+      "voting_rights": {"politburo_full_vote": true, "supreme_soviet_influence": true},
+      "is_player": false,
+      "can_receive_special_directive": true,
+      "portfolio_tags": ["diplomacy", "supreme_soviet", "state_protocol", "legal"],
+      "assignment_priority": {"supreme_soviet": 90},
+      "influence_weights": {
+        "cadre_nomination": 0.3,
+        "central_committee_plenum": 0.45,
+        "supreme_soviet_procedure": 0.8,
+        "government_budget": 0.2,
+        "security_authorization": 0.25
+      },
+      "source_refs": ["cpsu_politburo_secretariat_1985_1991", "ussr_supreme_soviet_presidium_committees_1985_1991"]
+    },
+    {
+      "person_id": "tikhonov",
+      "canonical_name": "尼·亚·吉洪诺夫",
+      "month_start": "1985-06",
+      "month_end": "1985-09",
+      "office_ids": ["council_ministers_chair", "politburo_full_member"],
+      "faction": "政府计划稳健线",
+      "voting_rights": {"politburo_full_vote": true, "government_presidium_influence": true},
+      "is_player": false,
+      "can_receive_special_directive": true,
+      "portfolio_tags": ["government", "economy", "budget", "supply"],
+      "assignment_priority": {"council_ministers": 100},
+      "influence_weights": {
+        "cadre_nomination": 0.25,
+        "central_committee_plenum": 0.35,
+        "supreme_soviet_procedure": 0.25,
+        "government_budget": 0.8,
+        "security_authorization": 0.15
+      },
+      "source_refs": ["ussr_council_ministers_departments_1985_1991", "economic_mechanism_rules"]
+    },
+    {
+      "person_id": "ryzhkov",
+      "canonical_name": "尼·伊·雷日科夫",
+      "month_start": "1985-06",
+      "month_end": "1991-01",
+      "office_ids": ["politburo_full_member", "industrial_government_line", "council_ministers_chair_from_1985_10"],
+      "faction": "工业政府改革线",
+      "voting_rights": {"politburo_full_vote": true, "government_presidium_influence": true},
+      "is_player": false,
+      "can_receive_special_directive": true,
+      "portfolio_tags": ["government", "economy", "industry", "supply"],
+      "assignment_priority": {"council_ministers": 90},
+      "influence_weights": {
+        "cadre_nomination": 0.35,
+        "central_committee_plenum": 0.45,
+        "supreme_soviet_procedure": 0.3,
+        "government_budget": 0.9,
+        "security_authorization": 0.2
+      },
+      "source_refs": ["ussr_council_ministers_departments_1985_1991", "economic_mechanism_rules"]
+    },
+    {
+      "person_id": "yakovlev",
+      "canonical_name": "亚·尼·雅科夫列夫",
+      "month_start": "1986-03",
+      "month_end": "1990-07",
+      "office_ids": ["secretariat_propaganda_glasnost"],
+      "faction": "公开性改革思想线",
+      "voting_rights": {"politburo_full_vote": false, "secretariat_influence": true},
+      "is_player": false,
+      "can_receive_special_directive": true,
+      "portfolio_tags": ["party", "propaganda", "glasnost", "ideology"],
+      "assignment_priority": {"party_secretariat": 55},
+      "influence_weights": {
+        "cadre_nomination": 0.25,
+        "central_committee_plenum": 0.45,
+        "supreme_soviet_procedure": 0.35,
+        "government_budget": 0.1,
+        "security_authorization": 0.1
+      },
+      "source_refs": ["cpsu_cc_apparatus_departments_1985_1991", "central_faction_struggle_mechanism"]
+    }
+  ],
+  "institutional_actors": [
+    {
+      "actor_id": "cpsu_secretariat",
+      "name": "苏共中央书记处",
+      "portfolio_tags": ["party", "organization", "cadres", "discipline", "propaganda"],
+      "default_response_modes": ["support", "conditional_support", "delay", "resist"],
+      "source_refs": ["cpsu_politburo_secretariat_1985_1991", "cpsu_cc_apparatus_departments_1985_1991"]
+    },
+    {
+      "actor_id": "council_ministers",
+      "name": "苏联部长会议",
+      "portfolio_tags": ["government", "economy", "budget", "supply", "planning"],
+      "default_response_modes": ["conditional_support", "delay", "resist"],
+      "source_refs": ["ussr_council_ministers_departments_1985_1991", "economic_mechanism_rules"]
+    },
+    {
+      "actor_id": "supreme_soviet_presidium",
+      "name": "苏联最高苏维埃主席团",
+      "portfolio_tags": ["legislative", "supreme_soviet", "legal", "state_protocol"],
+      "default_response_modes": ["support", "conditional_support", "procedural_delay"],
+      "source_refs": ["ussr_supreme_soviet_presidium_committees_1985_1991"]
+    }
+  ]
+}

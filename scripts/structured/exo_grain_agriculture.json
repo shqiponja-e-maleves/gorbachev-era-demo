@@ -1,0 +1,38 @@
+{
+  "table_id": "exo-grain-agriculture-v1",
+  "kind": "exogenous_historical_series",
+  "compiled": "2026-06-12",
+  "title": "外生历史序列：粮食进口量 + 粮食产量 + 消费价格冻结锚 + 食品补贴（1984-1991）",
+  "hard_rule": "外生历史输入序列：模型与运行时不得修改这些值；仅由玩家决策缓冲其向计算态的传导。结局由计算态得出，绝不把任何外生数字写成强制结局。真实缺口优先权威源回填，无法定值者标 calibration_missing 并留研究线索，绝不臆造。",
+  "consumption_status": "wired_to_hard_currency_and_supply_settlement",
+  "consumption_note": "本表已由运行时只读消费：model_adapter._hard_currency_external_account 将粮食进口与能源创汇、外债黄金共同核入硬通货约束；agriculture_food_grain_import_state 继续把粮食进口、收成、价格冻结和食品补贴传导到供应、财政、共和国调拨和群众生活复查。外生值不得由模型或玩家改写；玩家只能缓冲其传导效果。",
+  "primary_unit": "million_metric_tons",
+  "basis_caveat": "粮食产量各家口径差异显著(USDA 估值 vs 苏联官方 vs 后世专家重估)，本表对产量采区间(band)而非单点；进口量含小麦与饲料粮，年度间波动大。补贴为财政侧约束，单独标注单位。",
+  "grain_import_series": [
+    {"date": "1984", "value": 55.5, "evidence_grade": "C", "source_id": "EXO-GRAIN-SRC-01", "note": "1984/85 销售年度进口高位锚(含小麦与饲料粮)。"},
+    {"date": "1985", "value_band": "~55", "evidence_grade": "C", "source_id": "EXO-GRAIN-SRC-01", "note": "模拟起点 M01 年的进口量约值；持续高位，占用大量硬通货。"}
+  ],
+  "grain_harvest_series": [
+    {"date": "1986", "value": 210, "evidence_grade": "C", "source_id": "EXO-GRAIN-SRC-02", "note": "丰年级别(约值)。"},
+    {"date": "1989", "value": 211, "evidence_grade": "C", "source_id": "EXO-GRAIN-SRC-02", "note": "高位(约值)。"},
+    {"date": "1990", "value_band": "218-235", "evidence_grade": "C", "source_id": "EXO-GRAIN-SRC-02", "note": "口径分歧最大年份：USDA 约 235、后世专家重估约 218；落表采区间，绝不取单点冒充权威。", "calibration_status": "band_only"}
+  ],
+  "price_freeze_anchors": [
+    {"item": "面包", "frozen_since": "1954", "evidence_grade": "C", "source_id": "EXO-GRAIN-SRC-03", "note": "零售面包价格长期冻结，是隐性补贴与排队短缺的结构性根源；接入后作 ⑧排队短缺 的外生刚性参数，绝不强制结局。"},
+    {"item": "肉类", "frozen_since": "1962/1968", "evidence_grade": "C", "source_id": "EXO-GRAIN-SRC-03", "note": "肉价两轮冻结后长期未动，1962 新切尔卡斯克事件即与肉价上调有关；作价格刚性外生锚。"}
+  ],
+  "related_baseline_points": [
+    {"key": "food_grain_subsidy_1989", "value": 56, "unit": "billion_rubles_per_year", "evidence_grade": "C", "source_id": "EXO-GRAIN-SRC-03", "note": "1989 语境食品补贴约值(仅作语境锚，非 1985 起点定值)；接入财政侧前须按年份折算，避免把 1989 值误用作 M01 基期。", "calibration_status": "context_anchor_only"}
+  ],
+  "remaining_gaps": [
+    "1985-06 起点(M01)的食品补贴定值(现仅有 1989 语境锚；落 fiscal_ledger 前必做，否则只能标 calibration_missing)。",
+    "1986-1991 逐年粮食进口量的权威序列(现仅有 1984/1985 锚点)。",
+    "1990 产量 USDA 口径 vs 专家重估的换算说明(落物理量前必做，现留区间)。",
+    "Narkhoz 1985(582pp)粮食物理产量与进口的 OCR 提取(证据A，与油价表共用此缺口)。"
+  ],
+  "sources": [
+    {"source_id": "EXO-GRAIN-SRC-01", "name": "USDA PS&D / Wikipedia Soviet grain imports 摘述", "note": "粮食进口量历史序列。"},
+    {"source_id": "EXO-GRAIN-SRC-02", "name": "USDA 产量估值 + 后世专家重估摘述", "note": "粮食产量(口径分歧，采区间)。"},
+    {"source_id": "EXO-GRAIN-SRC-03", "name": "Wikipedia 苏联消费价格/食品补贴 摘述", "note": "价格冻结锚与食品补贴规模。"}
+  ]
+}

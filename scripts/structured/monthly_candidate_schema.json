@@ -1,0 +1,67 @@
+{
+  "schema_id": "monthly-candidate-schema-v1",
+  "schema_version": "monthly-candidate-schema-2026-06-12",
+  "description": "月度候选包(monthly_candidate)的强契约：以声明式数据规定一个有效候选必须满足的顶层键、类型、子结构与公开月报列契约。校验器 _candidate_contract_failures 读取本表执行；缺表或本表损坏时回退到等价的内置默认(行为与历史一致)。把候选当作不可信入口数据校验：防止被篡改或异常的模型路径候选静默通过。",
+  "closure_note": "本版所有 active 条件均已对 83 个真实动态回归候选离线影子验证 divergence=0(零违例)，再经 full 闸门 B 重放确认，方纳入 active。绝不臆造条件。",
+  "enforcement_note": "active 条件违例即并入既有 CANDIDATE-CONTRACT-INVALID 阻断码(不另起平行阻断)。shadow_conditions 仅记录、不阻断，留待后续收紧前再做 divergence=0 影子验证。本版 shadow_conditions 为空。",
+  "required_top_level_keys": [
+    "monthly_report_candidate",
+    "documents",
+    "numeric_flows",
+    "events",
+    "hard_state_candidate",
+    "state_delta",
+    "month_id",
+    "year_month"
+  ],
+  "top_level_types": {
+    "monthly_report_candidate": "object",
+    "hard_state_candidate": "object",
+    "state_delta": "object",
+    "documents": "array",
+    "numeric_flows": "array",
+    "events": "array",
+    "month_id": "string",
+    "year_month": "string"
+  },
+  "monthly_report_required_columns": [
+    "column_1",
+    "column_2",
+    "column_3",
+    "column_4",
+    "column_5",
+    "column_6"
+  ],
+  "document_contract": {
+    "min_count": 1,
+    "element_type": "object",
+    "required_keys": [
+      "document_id",
+      "options"
+    ],
+    "min_options_per_document": 2
+  },
+  "numeric_flow_contract": {
+    "element_type": "object",
+    "required_keys": [
+      "field",
+      "flow_id",
+      "month_id",
+      "mechanism_id",
+      "formula_id",
+      "old_value",
+      "raw_delta",
+      "modifier",
+      "delta_value",
+      "new_value",
+      "input_snapshot",
+      "calculation_basis",
+      "runtime_function",
+      "recompute_status"
+    ]
+  },
+  "event_contract": {
+    "element_type": "object"
+  },
+  "shadow_conditions": []
+}

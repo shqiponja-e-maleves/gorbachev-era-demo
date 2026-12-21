@@ -1,0 +1,37 @@
+{
+  "candidate_contract": {
+    "external_evidence_ledger_field": "hidden_backend.external_fact_checks",
+    "external_fact_checks_must_not_change_rules": true,
+    "model_may_not_use_external_context_for_settlement": true
+  },
+  "external_fact_check": {
+    "allowed": true,
+    "allowed_scopes": [
+      "person_biography",
+      "public_data",
+      "event_date",
+      "event_context",
+      "translation_standardization",
+      "terminology_disambiguation"
+    ],
+    "frontend_rule": "如核查结果影响玩家判断，只能以前台自然语言后果呈现，不显示来源技术细节",
+    "phase": "during_simulation_only",
+    "prohibited_targets": [
+      "rule_definition",
+      "mechanism_definition",
+      "index_delta",
+      "formula_definition",
+      "settlement_threshold"
+    ]
+  },
+  "failure_code": "SOURCE-BOUNDARY-INVALID",
+  "formula_basis": "locked_docx_full_text",
+  "index_effect_basis": "locked_docx_full_text",
+  "mechanism_basis": "locked_docx_full_text",
+  "policy_id": "SOURCE-BOUNDARY-001",
+  "rule_basis": "locked_docx_full_text",
+  "script_source": "长期剧情推演游戏_历史关系分级闭环八十三轮修订版.docx",
+  "script_source_hash": "4676f6900d304bf2c6b22d5414a05b38fafab919bd14fbe1820031d0147b8924",
+  "settlement_basis": "locked_docx_full_text",
+  "validation_method": "source_boundary_policy_check"
+}

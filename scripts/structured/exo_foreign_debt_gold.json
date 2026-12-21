@@ -1,0 +1,37 @@
+{
+  "table_id": "exo-foreign-debt-gold-v1",
+  "kind": "exogenous_historical_series",
+  "compiled": "2026-06-12",
+  "title": "外生历史序列：苏联对外硬通货债务总额 + 黄金储备（1984-1991）",
+  "hard_rule": "外生历史输入序列：模型与运行时不得修改这些值；仅由玩家决策缓冲其向计算态的传导。结局由计算态得出，绝不把任何外生数字写成强制结局。真实缺口优先权威源回填，无法定值者标 calibration_missing 并留研究线索，绝不臆造。",
+  "consumption_status": "wired_to_hard_currency_settlement",
+  "consumption_note": "本表已由运行时只读消费：model_adapter._hard_currency_external_account 将对外债务、黄金储备事件锚和硬通货约束合成为硬通货月账，并通过 FORM-FISCAL-003、external_economy_feedback_state 与国际金融、粮食进口、能源硬通货能力等后续状态相连。债务/黄金仍属不可改写外生压力；玩家只能通过政策缓冲其传导效果。",
+  "primary_unit": "billion_usd_gross",
+  "basis_caveat": "对外债务多家口径不一（总额 vs 净额、是否含经互会内部清算）；本表采毛口径(gross)总额锚点。黄金储备为机密项，公开数仅末期可考，早期留 calibration_missing。",
+  "debt_series": [
+    {"date": "1984-12", "value": 25.6, "evidence_grade": "C", "source_id": "EXO-DEBT-SRC-01", "note": "戈尔巴乔夫上任前基期(毛口径，约值)。"},
+    {"date": "1989-12", "value_band": "50-60", "evidence_grade": "D", "source_id": "EXO-DEBT-SRC-01", "note": "已出现无法按期偿付迹象的年份；区间为研究线索，待权威回填。", "calibration_status": "band_only"},
+    {"date": "1991-12", "value_band": "~80", "evidence_grade": "C", "source_id": "EXO-DEBT-SRC-01", "note": "解体前夕总额锚点(约值)。"}
+  ],
+  "gold_series": [
+    {"date": "1985-06", "value": null, "evidence_grade": "missing", "source_id": "EXO-DEBT-SRC-02", "note": "模拟起点 M01 黄金储备：苏联机密项，公开权威值缺。", "calibration_status": "calibration_missing", "research_lead": "Gosbank/苏共政治局机密档案；可由 1991 末期值与 1989-91 抛售量反推上界，但反推须标推导而非定值。"},
+    {"date": "1991-01", "value": null, "evidence_grade": "D", "source_id": "EXO-DEBT-SRC-02", "note": "1990 全年至 1991 初大规模抛售黄金以维持进口与偿债。", "calibration_status": "event_anchor"},
+    {"date": "1991-10", "value": 240, "unit": "metric_tons", "evidence_grade": "C", "source_id": "EXO-DEBT-SRC-02", "note": "解体前夕仅剩约 240 吨(史称从约千吨级抛售至此)；按当时金价约值 25 亿美元。"}
+  ],
+  "trigger_events": [
+    {"date": "1989", "event": "对外债务出现无法按期偿付迹象", "role": "硬通货约束收紧的外生压力；不得写成强制结局，仅作外生输入冲击。", "evidence_grade": "D", "source_id": "EXO-DEBT-SRC-01"},
+    {"date": "1990-1991", "event": "大规模抛售黄金储备(累计约 135+ 吨级别的连续抛售)", "role": "外生流动性枯竭信号；接入后仅缓冲玩家可用硬通货，绝不强制结局。", "evidence_grade": "D", "source_id": "EXO-DEBT-SRC-02"}
+  ],
+  "related_baseline_points": [
+    {"key": "gorbachev_era_net_borrowing_1985_1991", "value_band": "~70", "unit": "billion_usd_gross_cumulative", "evidence_grade": "D", "source_id": "EXO-DEBT-SRC-01", "note": "戈尔巴乔夫时期累计净举债约值；口径敏感，落表前须与债务总额锚点去重，避免与 1984 基期叠加重复计。"}
+  ],
+  "remaining_gaps": [
+    "1985-06 起点黄金储备的权威定值(机密项；落 hard_state 黄金行前必做，否则只能留 calibration_missing)。",
+    "对外债务毛口径 vs 净口径、是否含经互会内部清算的换算基差(用于深化 FORM-WEST-001/FORM-FISCAL-003 的外债压力分解)。",
+    "1986-1988 债务年度轨迹的逐年权威值(现仅有 1984/1989/1991 锚点，中间靠区间)。"
+  ],
+  "sources": [
+    {"source_id": "EXO-DEBT-SRC-01", "name": "Wikipedia Soviet foreign debt / IMF-World Bank 1991 苏联经济研究摘述", "note": "对外硬通货债务总额轨迹。"},
+    {"source_id": "EXO-DEBT-SRC-02", "name": "Gaidar《Collapse of an Empire》/ 公开黄金储备抛售摘述", "note": "1990-91 黄金抛售与末期储备。"}
+  ]
+}

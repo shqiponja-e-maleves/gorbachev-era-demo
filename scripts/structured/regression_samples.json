@@ -1,0 +1,5116 @@
+[
+  {
+    "expected_backend": [
+      "document_ledger_item",
+      "numeric_flows",
+      "review_queue"
+    ],
+    "expected_frontend": [
+      "反酗酒运动执行尺度",
+      "财政压力",
+      "供应瓶颈"
+    ],
+    "forbidden_frontend": [
+      "complete_fiscal_detail",
+      "formula_registry",
+      "rule_call_table"
+    ],
+    "input_directive": "批准稳妥推进反酗酒运动，要求保留财政和供应复查",
+    "month_id": "M01",
+    "recompute_report": {
+      "actual_outputs": [
+        "反酗酒运动执行尺度",
+        "财政压力",
+        "供应瓶颈"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "反酗酒运动执行尺度",
+        "财政压力",
+        "供应瓶颈"
+      ],
+      "month_id": "M01",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "批准稳妥推进反酗酒运动，要求保留财政和供应复查",
+        "required_candidate_terms": [
+          "反酗酒",
+          "财政",
+          "供应"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "document_ledger_item",
+          "numeric_flows",
+          "review_queue"
+        ],
+        "expected_frontend": [
+          "反酗酒运动执行尺度",
+          "财政压力",
+          "供应瓶颈"
+        ]
+      },
+      "sample_id": "REG-M01-ANTI-ALCOHOL",
+      "triggered_formulas": [
+        "FORM-FISCAL-001"
+      ],
+      "triggered_rules": [
+        "TIME-STATE",
+        "HARD-STATE",
+        "VIS-AUDIT",
+        "FORM-FISCAL-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-M01-ANTI-ALCOHOL",
+    "required_candidate_terms": [
+      "反酗酒",
+      "财政",
+      "供应"
+    ],
+    "required_modules": [
+      "TIME-STATE",
+      "HARD-STATE",
+      "VIS-AUDIT",
+      "FORM-FISCAL-001"
+    ],
+    "required_projection_terms": [
+      "反酗酒运动执行尺度",
+      "财政",
+      "供应"
+    ],
+    "scenario_name": "M01反酗酒启动包",
+    "year_month": "1985-06"
+  },
+  {
+    "expected_backend": [
+      "enterprise_execution_state",
+      "agency_execution_delta",
+      "fiscal_supply_review"
+    ],
+    "expected_frontend": [
+      "企业执行力",
+      "机关执行率",
+      "试点成本"
+    ],
+    "forbidden_frontend": [
+      "cadre_political_vector",
+      "complete_formula_flow"
+    ],
+    "input_directive": "批准企业自主权扩大试点，但要求财政和计划机关承接",
+    "month_id": "M26",
+    "recompute_report": {
+      "actual_outputs": [
+        "企业执行力",
+        "机关执行率",
+        "试点成本"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "企业执行力",
+        "机关执行率",
+        "试点成本"
+      ],
+      "month_id": "M26",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "批准企业自主权扩大试点，但要求财政和计划机关承接",
+        "required_candidate_terms": [
+          "国家企业法",
+          "国家订货",
+          "企业"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "enterprise_execution_state",
+          "agency_execution_delta",
+          "fiscal_supply_review"
+        ],
+        "expected_frontend": [
+          "企业执行力",
+          "机关执行率",
+          "试点成本"
+        ]
+      },
+      "sample_id": "REG-1987-ENTERPRISE-LAW",
+      "triggered_formulas": [
+        "FORM-COMPLEXITY-001"
+      ],
+      "triggered_rules": [
+        "FORM-COMPLEXITY-001",
+        "HARD-STATE",
+        "DIRECTIVE"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-1987-ENTERPRISE-LAW",
+    "required_candidate_terms": [
+      "国家企业法",
+      "国家订货",
+      "企业"
+    ],
+    "required_modules": [
+      "FORM-COMPLEXITY-001",
+      "HARD-STATE",
+      "DIRECTIVE"
+    ],
+    "required_projection_terms": [
+      "国家企业法",
+      "企业",
+      "财政"
+    ],
+    "scenario_name": "1987国家企业法",
+    "year_month": "1987-07"
+  },
+  {
+    "expected_backend": [
+      "tax_ledger",
+      "price_pressure_state",
+      "black_market_risk"
+    ],
+    "expected_frontend": [
+      "供应稳定",
+      "价格风险",
+      "群众反应"
+    ],
+    "forbidden_frontend": [
+      "full_tax_detail",
+      "hidden_backend"
+    ],
+    "input_directive": "批准合作社法，但要求价格、税收和黑市风险月度复查",
+    "month_id": "M36",
+    "recompute_report": {
+      "actual_outputs": [
+        "供应稳定",
+        "价格风险",
+        "群众反应"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "供应稳定",
+        "价格风险",
+        "群众反应"
+      ],
+      "month_id": "M36",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "批准合作社法，但要求价格、税收和黑市风险月度复查",
+        "required_candidate_terms": [
+          "合作社法",
+          "价格",
+          "黑市"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "tax_ledger",
+          "price_pressure_state",
+          "black_market_risk"
+        ],
+        "expected_frontend": [
+          "供应稳定",
+          "价格风险",
+          "群众反应"
+        ]
+      },
+      "sample_id": "REG-1988-COOPERATIVE-LAW",
+      "triggered_formulas": [
+        "FORM-FISCAL-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "triggered_rules": [
+        "FORM-FISCAL-001",
+        "FORM-REPUBLIC-001",
+        "VIS-AUDIT"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-1988-COOPERATIVE-LAW",
+    "required_candidate_terms": [
+      "合作社法",
+      "价格",
+      "黑市"
+    ],
+    "required_modules": [
+      "FORM-FISCAL-001",
+      "FORM-REPUBLIC-001",
+      "VIS-AUDIT"
+    ],
+    "required_projection_terms": [
+      "合作社法",
+      "价格",
+      "黑市"
+    ],
+    "scenario_name": "1988合作社法",
+    "year_month": "1988-05"
+  },
+  {
+    "expected_backend": [
+      "mass_action_event",
+      "wage_pressure",
+      "supply_constraint"
+    ],
+    "expected_frontend": [
+      "群众行动",
+      "工资压力",
+      "供应约束"
+    ],
+    "forbidden_frontend": [
+      "probability_model_full_table"
+    ],
+    "input_directive": "要求部长会议提出工资、供应和秩序恢复方案",
+    "month_id": "M50",
+    "recompute_report": {
+      "actual_outputs": [
+        "群众行动",
+        "工资压力",
+        "供应约束"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "群众行动",
+        "工资压力",
+        "供应约束"
+      ],
+      "month_id": "M50",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求部长会议提出工资、供应和秩序恢复方案",
+        "required_candidate_terms": [
+          "矿工",
+          "工资",
+          "供应"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "mass_action_event",
+          "wage_pressure",
+          "supply_constraint"
+        ],
+        "expected_frontend": [
+          "群众行动",
+          "工资压力",
+          "供应约束"
+        ]
+      },
+      "sample_id": "REG-1989-MINERS-STRIKE",
+      "triggered_formulas": [
+        "FORM-FISCAL-001"
+      ],
+      "triggered_rules": [
+        "PRESSURE",
+        "HARD-STATE",
+        "FORM-FISCAL-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-1989-MINERS-STRIKE",
+    "required_candidate_terms": [
+      "矿工",
+      "工资",
+      "供应"
+    ],
+    "required_modules": [
+      "PRESSURE",
+      "HARD-STATE",
+      "FORM-FISCAL-001"
+    ],
+    "required_projection_terms": [
+      "矿工",
+      "工资",
+      "供应"
+    ],
+    "scenario_name": "1989矿工罢工",
+    "year_month": "1989-07"
+  },
+  {
+    "expected_backend": [
+      "banking_state",
+      "cash_non_cash_constraint",
+      "republic_feedback"
+    ],
+    "expected_frontend": [
+      "货币改革影响",
+      "群众信任",
+      "共和国反馈"
+    ],
+    "forbidden_frontend": [
+      "complete_cash_non_cash_table"
+    ],
+    "input_directive": "批准货币改革但要求公开口径、银行执行和共和国反馈复查",
+    "month_id": "M68",
+    "recompute_report": {
+      "actual_outputs": [
+        "货币改革影响",
+        "群众信任",
+        "共和国反馈"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "货币改革影响",
+        "群众信任",
+        "共和国反馈"
+      ],
+      "month_id": "M68",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "批准货币改革但要求公开口径、银行执行和共和国反馈复查",
+        "required_candidate_terms": [
+          "货币改革",
+          "现金",
+          "银行"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "banking_state",
+          "cash_non_cash_constraint",
+          "republic_feedback"
+        ],
+        "expected_frontend": [
+          "货币改革影响",
+          "群众信任",
+          "共和国反馈"
+        ]
+      },
+      "sample_id": "REG-1991-CURRENCY-REFORM",
+      "triggered_formulas": [
+        "FORM-FISCAL-001"
+      ],
+      "triggered_rules": [
+        "FORM-FISCAL-001",
+        "HARD-STATE",
+        "VIS-AUDIT"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-1991-CURRENCY-REFORM",
+    "required_candidate_terms": [
+      "货币改革",
+      "现金",
+      "银行"
+    ],
+    "required_modules": [
+      "FORM-FISCAL-001",
+      "HARD-STATE",
+      "VIS-AUDIT"
+    ],
+    "required_projection_terms": [
+      "货币改革",
+      "现金",
+      "银行"
+    ],
+    "scenario_name": "1991货币改革",
+    "year_month": "1991-01"
+  },
+  {
+    "expected_backend": [
+      "politburo_vote_snapshot",
+      "actor_preference_matrix",
+      "actor_initiative_queue",
+      "nonlinear_crisis_state",
+      "mechanism_source_index_hash"
+    ],
+    "expected_frontend": [
+      "政治局表决",
+      "机关承接",
+      "共和国反馈"
+    ],
+    "forbidden_frontend": [
+      "faction_weight",
+      "actor_preference_matrix",
+      "mechanism_source_index"
+    ],
+    "input_directive": "原则批准，但不得运动式推进；提交政治局表决，要求书记处和部长会议分别承接干部、财政和供应边界，三个月后复查共和国反馈。",
+    "month_id": "M56",
+    "recompute_report": {
+      "actual_outputs": [
+        "政治局表决",
+        "机关承接",
+        "共和国反馈"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "政治局表决",
+        "机关承接",
+        "共和国反馈"
+      ],
+      "month_id": "M56",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "原则批准，但不得运动式推进；提交政治局表决，要求书记处和部长会议分别承接干部、财政和供应边界，三个月后复查共和国反馈。",
+        "required_candidate_terms": [
+          "政治局",
+          "表决",
+          "书记处",
+          "部长会议"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "politburo_vote_snapshot",
+          "actor_preference_matrix",
+          "actor_initiative_queue",
+          "nonlinear_crisis_state",
+          "mechanism_source_index_hash"
+        ],
+        "expected_frontend": [
+          "政治局表决",
+          "机关承接",
+          "共和国反馈"
+        ]
+      },
+      "sample_id": "REG-POLITBURO-FACTION-SPLIT",
+      "triggered_formulas": [
+        "FORM-POLITBURO-001",
+        "FORM-ACTOR-001",
+        "FORM-NONLINEAR-001",
+        "FORM-CADRE-001"
+      ],
+      "triggered_rules": [
+        "FORM-POLITBURO-001",
+        "FORM-ACTOR-001",
+        "FORM-NONLINEAR-001",
+        "FORM-CADRE-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-POLITBURO-FACTION-SPLIT",
+    "required_candidate_terms": [
+      "政治局",
+      "表决",
+      "书记处",
+      "部长会议"
+    ],
+    "required_modules": [
+      "FORM-POLITBURO-001",
+      "FORM-ACTOR-001",
+      "FORM-NONLINEAR-001",
+      "FORM-CADRE-001"
+    ],
+    "required_projection_terms": [
+      "政治局",
+      "承接",
+      "复查"
+    ],
+    "scenario_name": "政治局内部派系制衡与表决修正",
+    "year_month": "1990-01"
+  },
+  {
+    "expected_backend": [
+      "endgame_legal_fact_map",
+      "republic_control_state",
+      "international_recognition_state"
+    ],
+    "expected_frontend": [
+      "制度事实状态",
+      "共和国事实控制",
+      "终局压力"
+    ],
+    "forbidden_frontend": [
+      "endgame_formula_full_matrix",
+      "full_defect_matrix"
+    ],
+    "input_directive": "进入终局审计，按十一栏事实状态判定",
+    "month_id": "M75-M79",
+    "recompute_report": {
+      "actual_outputs": [
+        "制度事实状态",
+        "共和国事实控制",
+        "终局压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "制度事实状态",
+        "共和国事实控制",
+        "终局压力"
+      ],
+      "month_id": "M75-M79",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "进入终局审计，按十一栏事实状态判定",
+        "required_candidate_terms": [
+          "终局",
+          "制度事实",
+          "共和国"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "endgame_legal_fact_map",
+          "republic_control_state",
+          "international_recognition_state"
+        ],
+        "expected_frontend": [
+          "制度事实状态",
+          "共和国事实控制",
+          "终局压力"
+        ]
+      },
+      "sample_id": "REG-M75-M79-ENDGAME",
+      "triggered_formulas": [
+        "FORM-ENDGAME-001"
+      ],
+      "triggered_rules": [
+        "ENDGAME",
+        "FORM-ENDGAME-001",
+        "REGRESSION"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-M75-M79-ENDGAME",
+    "required_candidate_terms": [
+      "终局",
+      "制度事实",
+      "共和国"
+    ],
+    "required_modules": [
+      "ENDGAME",
+      "FORM-ENDGAME-001",
+      "REGRESSION"
+    ],
+    "required_projection_terms": [
+      "终局",
+      "制度事实",
+      "共和国"
+    ],
+    "scenario_name": "终局样本与制度事实审计",
+    "year_month": "1991-08..1991-12"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M02",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M02",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M02",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M02",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M02月度基础闭环覆盖样本",
+    "year_month": "1985-07"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M03",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M03",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M03",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M03",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M03月度基础闭环覆盖样本",
+    "year_month": "1985-08"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M04",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M04",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M04",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M04",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M04月度基础闭环覆盖样本",
+    "year_month": "1985-09"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M05",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M05",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M05",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M05",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M05月度基础闭环覆盖样本",
+    "year_month": "1985-10"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M06",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M06",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M06",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M06",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M06月度基础闭环覆盖样本",
+    "year_month": "1985-11"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M07",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M07",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M07",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M07",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M07月度基础闭环覆盖样本",
+    "year_month": "1985-12"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M08",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M08",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M08",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M08",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M08月度基础闭环覆盖样本",
+    "year_month": "1986-01"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M09",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M09",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M09",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M09",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M09月度基础闭环覆盖样本",
+    "year_month": "1986-02"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M10",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M10",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M10",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M10",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M10月度基础闭环覆盖样本",
+    "year_month": "1986-03"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M11",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M11",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M11",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M11",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M11月度基础闭环覆盖样本",
+    "year_month": "1986-04"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M12",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M12",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M12",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M12",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M12月度基础闭环覆盖样本",
+    "year_month": "1986-05"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M13",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M13",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M13",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M13",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M13月度基础闭环覆盖样本",
+    "year_month": "1986-06"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M14",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M14",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M14",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M14",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M14月度基础闭环覆盖样本",
+    "year_month": "1986-07"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M15",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M15",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M15",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M15",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M15月度基础闭环覆盖样本",
+    "year_month": "1986-08"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M16",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M16",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M16",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M16",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M16月度基础闭环覆盖样本",
+    "year_month": "1986-09"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M17",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M17",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M17",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M17",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M17月度基础闭环覆盖样本",
+    "year_month": "1986-10"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M18",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M18",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M18",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M18",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M18月度基础闭环覆盖样本",
+    "year_month": "1986-11"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M19",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M19",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M19",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M19",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M19月度基础闭环覆盖样本",
+    "year_month": "1986-12"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M20",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M20",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M20",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M20",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M20月度基础闭环覆盖样本",
+    "year_month": "1987-01"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M21",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M21",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M21",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M21",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M21月度基础闭环覆盖样本",
+    "year_month": "1987-02"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M22",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M22",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M22",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M22",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M22月度基础闭环覆盖样本",
+    "year_month": "1987-03"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M23",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M23",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M23",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M23",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M23月度基础闭环覆盖样本",
+    "year_month": "1987-04"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M24",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M24",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M24",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M24",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M24月度基础闭环覆盖样本",
+    "year_month": "1987-05"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M25",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M25",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M25",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M25",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M25月度基础闭环覆盖样本",
+    "year_month": "1987-06"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M27",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M27",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M27",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M27",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M27月度基础闭环覆盖样本",
+    "year_month": "1987-08"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M28",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M28",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M28",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M28",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M28月度基础闭环覆盖样本",
+    "year_month": "1987-09"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M29",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M29",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M29",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M29",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M29月度基础闭环覆盖样本",
+    "year_month": "1987-10"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M30",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M30",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M30",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M30",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M30月度基础闭环覆盖样本",
+    "year_month": "1987-11"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M31",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M31",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M31",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M31",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M31月度基础闭环覆盖样本",
+    "year_month": "1987-12"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M32",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M32",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M32",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M32",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M32月度基础闭环覆盖样本",
+    "year_month": "1988-01"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M33",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M33",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M33",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M33",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M33月度基础闭环覆盖样本",
+    "year_month": "1988-02"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M34",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M34",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M34",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M34",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M34月度基础闭环覆盖样本",
+    "year_month": "1988-03"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M35",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M35",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M35",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M35",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M35月度基础闭环覆盖样本",
+    "year_month": "1988-04"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M36",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M36",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M36",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M36",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M36月度基础闭环覆盖样本",
+    "year_month": "1988-05"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M37",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M37",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M37",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M37",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M37月度基础闭环覆盖样本",
+    "year_month": "1988-06"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M38",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M38",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M38",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M38",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M38月度基础闭环覆盖样本",
+    "year_month": "1988-07"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M39",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M39",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M39",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M39",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M39月度基础闭环覆盖样本",
+    "year_month": "1988-08"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M40",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M40",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M40",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M40",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M40月度基础闭环覆盖样本",
+    "year_month": "1988-09"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M41",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M41",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M41",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M41",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M41月度基础闭环覆盖样本",
+    "year_month": "1988-10"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M42",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M42",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M42",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M42",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M42月度基础闭环覆盖样本",
+    "year_month": "1988-11"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M43",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M43",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M43",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M43",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M43月度基础闭环覆盖样本",
+    "year_month": "1988-12"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M44",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M44",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M44",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M44",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M44月度基础闭环覆盖样本",
+    "year_month": "1989-01"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M45",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M45",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M45",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M45",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M45月度基础闭环覆盖样本",
+    "year_month": "1989-02"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M46",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M46",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M46",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M46",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M46月度基础闭环覆盖样本",
+    "year_month": "1989-03"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M47",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M47",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M47",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M47",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M47月度基础闭环覆盖样本",
+    "year_month": "1989-04"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M48",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M48",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M48",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M48",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M48月度基础闭环覆盖样本",
+    "year_month": "1989-05"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M49",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M49",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M49",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M49",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M49月度基础闭环覆盖样本",
+    "year_month": "1989-06"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M51",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M51",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M51",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M51",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M51月度基础闭环覆盖样本",
+    "year_month": "1989-08"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M52",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M52",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M52",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M52",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M52月度基础闭环覆盖样本",
+    "year_month": "1989-09"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M53",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M53",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M53",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M53",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M53月度基础闭环覆盖样本",
+    "year_month": "1989-10"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M54",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M54",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M54",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M54",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M54月度基础闭环覆盖样本",
+    "year_month": "1989-11"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M55",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M55",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M55",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M55",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M55月度基础闭环覆盖样本",
+    "year_month": "1989-12"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M57",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M57",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M57",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M57",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M57月度基础闭环覆盖样本",
+    "year_month": "1990-02"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M58",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M58",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M58",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M58",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M58月度基础闭环覆盖样本",
+    "year_month": "1990-03"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M59",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M59",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M59",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M59",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M59月度基础闭环覆盖样本",
+    "year_month": "1990-04"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M60",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M60",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M60",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M60",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M60月度基础闭环覆盖样本",
+    "year_month": "1990-05"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M61",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M61",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M61",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M61",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M61月度基础闭环覆盖样本",
+    "year_month": "1990-06"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M62",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M62",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M62",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M62",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M62月度基础闭环覆盖样本",
+    "year_month": "1990-07"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M63",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M63",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M63",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M63",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M63月度基础闭环覆盖样本",
+    "year_month": "1990-08"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M64",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M64",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M64",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M64",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M64月度基础闭环覆盖样本",
+    "year_month": "1990-09"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M65",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M65",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M65",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M65",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M65月度基础闭环覆盖样本",
+    "year_month": "1990-10"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M66",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M66",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M66",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M66",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M66月度基础闭环覆盖样本",
+    "year_month": "1990-11"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M67",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M67",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M67",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M67",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M67月度基础闭环覆盖样本",
+    "year_month": "1990-12"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M69",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M69",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M69",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M69",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M69月度基础闭环覆盖样本",
+    "year_month": "1991-02"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M70",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M70",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M70",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M70",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M70月度基础闭环覆盖样本",
+    "year_month": "1991-03"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M71",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M71",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M71",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M71",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M71月度基础闭环覆盖样本",
+    "year_month": "1991-04"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M72",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M72",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M72",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M72",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M72月度基础闭环覆盖样本",
+    "year_month": "1991-05"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M73",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M73",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M73",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M73",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M73月度基础闭环覆盖样本",
+    "year_month": "1991-06"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M74",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M74",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M74",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M74",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M74月度基础闭环覆盖样本",
+    "year_month": "1991-07"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M01",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M01",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M01-CONT-01",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M01-CONT-01",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M01月度基础闭环覆盖样本",
+    "year_month": "1985-06"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M02",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M02",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M02-CONT-02",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M02-CONT-02",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M02月度基础闭环覆盖样本",
+    "year_month": "1985-07"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M03",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M03",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M03-CONT-03",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M03-CONT-03",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M03月度基础闭环覆盖样本",
+    "year_month": "1985-08"
+  },
+  {
+    "expected_backend": [
+      "numeric_flows"
+    ],
+    "expected_frontend": [
+      "财政压力"
+    ],
+    "forbidden_frontend": [
+      "formula_registry",
+      "hidden_backend"
+    ],
+    "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+    "month_id": "M04",
+    "recompute_report": {
+      "actual_outputs": [
+        "财政压力"
+      ],
+      "drift_value": 0,
+      "expected_outputs": [
+        "财政压力"
+      ],
+      "month_id": "M04",
+      "pass_or_fail": "pass",
+      "reason_if_unrecomputable": "",
+      "recompute_inputs": {
+        "input_directive": "要求维持月度财政、供应和共和国反馈复查",
+        "required_candidate_terms": [
+          "财政"
+        ]
+      },
+      "recompute_outputs": {
+        "expected_backend": [
+          "numeric_flows"
+        ],
+        "expected_frontend": [
+          "财政压力"
+        ]
+      },
+      "sample_id": "REG-MONTHLY-M04-CONT-04",
+      "triggered_formulas": [
+        "FORM-UNION-001"
+      ],
+      "triggered_rules": [
+        "HARD-STATE",
+        "FORM-UNION-001"
+      ],
+      "unrecomputable_items": []
+    },
+    "regression_sample_id": "REG-MONTHLY-M04-CONT-04",
+    "required_candidate_terms": [
+      "财政"
+    ],
+    "required_modules": [
+      "HARD-STATE",
+      "FORM-UNION-001"
+    ],
+    "required_projection_terms": [
+      "财政"
+    ],
+    "scenario_name": "M04月度基础闭环覆盖样本",
+    "year_month": "1985-09"
+  }
+]

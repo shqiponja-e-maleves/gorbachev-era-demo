@@ -1,0 +1,804 @@
+{
+  "formula_link_index": {
+    "FORM-ACTOR-001": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "FORM-AUTHORITY-LOCUS-001": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "FORM-CADRE-001": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "FORM-COMPLEXITY-001": [
+      "MECH-SRC-01"
+    ],
+    "FORM-DIRECTIVE-SEM-001": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "FORM-ENDGAME-001": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "FORM-FISCAL-001": [
+      "MECH-SRC-01"
+    ],
+    "FORM-FISCAL-002": [
+      "MECH-SRC-01"
+    ],
+    "FORM-FISCAL-003": [
+      "MECH-SRC-01"
+    ],
+    "FORM-FISCAL-004": [
+      "MECH-SRC-01"
+    ],
+    "FORM-NONLINEAR-001": [
+      "MECH-SRC-01",
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "FORM-POLITBURO-001": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "FORM-REPUBLIC-001": [
+      "MECH-SRC-01",
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ]
+  },
+  "index_id": "MECHANISM-SOURCE-INDEX-1980-1991-V1",
+  "indicator_link_index": {
+    "企业执行力": [
+      "MECH-SRC-01"
+    ],
+    "供应稳定": [
+      "MECH-SRC-01"
+    ],
+    "保守派压力": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "全党团结": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "公开性压力": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "共和国离心风险": [
+      "MECH-SRC-01",
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "军队服从": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "危机热度": [
+      "MECH-SRC-01",
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "国际环境": [
+      "MECH-SRC-01"
+    ],
+    "总书记权威": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "机关执行率": [
+      "MECH-SRC-02",
+      "MECH-SRC-03"
+    ],
+    "群众支持": [
+      "MECH-SRC-01"
+    ],
+    "财政压力": [
+      "MECH-SRC-01"
+    ]
+  },
+  "linkage_count": 3,
+  "mechanism_links": [
+    {
+      "domain": "economy",
+      "faction_orientation_axes": [],
+      "failure_code": "MECHANISM-SOURCE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-FISCAL-001",
+        "FORM-FISCAL-002",
+        "FORM-FISCAL-003",
+        "FORM-FISCAL-004",
+        "FORM-NONLINEAR-001",
+        "FORM-COMPLEXITY-001",
+        "FORM-REPUBLIC-001"
+      ],
+      "indicator_fields": [
+        "财政压力",
+        "供应稳定",
+        "企业执行力",
+        "群众支持",
+        "共和国离心风险",
+        "国际环境",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "供应短缺级联",
+        "财政现金信任",
+        "共和国法权竞争"
+      ],
+      "parameter_groups": [
+        "fiscal_flow_deltas",
+        "fiscal_magnitude_defaults",
+        "external_economic_deltas",
+        "republic_risk_deltas",
+        "monthly_rollover_indicator_deltas"
+      ],
+      "runtime_entrypoint": "ValidationEngine.check_fiscal_supply_money_balance_and_check_nonlinear_lag_queue",
+      "settlement_objects": [
+        "fiscal_supply_money_balance",
+        "historical_magnitude_account",
+        "external_economic_constraints",
+        "nonlinear_lag_queue",
+        "republic_ledger"
+      ],
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "validation_method": "mechanism_source_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "domain": "politics",
+      "faction_orientation_axes": [
+        "组织纪律派",
+        "经济行政派",
+        "意识形态更新派",
+        "外交改革派",
+        "保守稳定集团",
+        "激进民主集团",
+        "共和国主权集团"
+      ],
+      "failure_code": "MECHANISM-SOURCE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-ACTOR-001",
+        "FORM-POLITBURO-001",
+        "FORM-AUTHORITY-LOCUS-001",
+        "FORM-DIRECTIVE-SEM-001",
+        "FORM-CADRE-001",
+        "FORM-REPUBLIC-001",
+        "FORM-NONLINEAR-001",
+        "FORM-ENDGAME-001"
+      ],
+      "indicator_fields": [
+        "全党团结",
+        "总书记权威",
+        "机关执行率",
+        "保守派压力",
+        "公开性压力",
+        "共和国离心风险",
+        "军队服从",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "政治局分歧传导",
+        "公开性释放压力",
+        "共和国法权竞争"
+      ],
+      "parameter_groups": [
+        "directive_indicator_deltas",
+        "workstream_indicator_deltas",
+        "politburo_vote",
+        "republic_risk_deltas",
+        "historical_pressure_indicator_deltas"
+      ],
+      "runtime_entrypoint": "ValidationEngine.check_actor_preference_matrix_and_check_politburo_vote",
+      "settlement_objects": [
+        "actor_preference_matrix",
+        "politburo_vote_snapshot",
+        "directive_semantic_state",
+        "personnel_registry",
+        "endgame_audit"
+      ],
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "validation_method": "mechanism_source_linkage_check",
+      "visibility_level": "backend"
+    },
+    {
+      "domain": "politburo_politics",
+      "faction_orientation_axes": [
+        "改革联盟",
+        "组织纪律保守派",
+        "经济行政谨慎派",
+        "意识形态正统派",
+        "共和国主权化代表",
+        "强力稳定派",
+        "外交改革派"
+      ],
+      "failure_code": "MECHANISM-SOURCE-LINKAGE-MISSING",
+      "formula_ids": [
+        "FORM-POLITBURO-001",
+        "FORM-AUTHORITY-LOCUS-001",
+        "FORM-ACTOR-001",
+        "FORM-NONLINEAR-001",
+        "FORM-CADRE-001",
+        "FORM-DIRECTIVE-SEM-001",
+        "FORM-REPUBLIC-001",
+        "FORM-ENDGAME-001"
+      ],
+      "indicator_fields": [
+        "全党团结",
+        "总书记权威",
+        "机关执行率",
+        "保守派压力",
+        "公开性压力",
+        "共和国离心风险",
+        "军队服从",
+        "危机热度"
+      ],
+      "nonlinear_domains": [
+        "政治局分歧传导",
+        "公开性释放压力",
+        "共和国法权竞争",
+        "机关执行观望"
+      ],
+      "parameter_groups": [
+        "politburo_vote",
+        "directive_indicator_deltas",
+        "workstream_indicator_deltas",
+        "historical_pressure_indicator_deltas",
+        "republic_risk_deltas"
+      ],
+      "runtime_entrypoint": "ValidationEngine.check_actor_preference_matrix_and_check_politburo_vote",
+      "settlement_objects": [
+        "actor_preference_matrix",
+        "politburo_vote_snapshot",
+        "nonlinear_crisis_state",
+        "personnel_registry",
+        "numeric_flows",
+        "endgame_audit"
+      ],
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "validation_method": "mechanism_source_linkage_check",
+      "visibility_level": "backend"
+    }
+  ],
+  "paragraph_count": 1531,
+  "source_count": 3,
+  "source_index_hash": "b0b7d611140e5cfe4608cc5233a96145bba68613c75b3ef501357130f269a5a1",
+  "sources": [
+    {
+      "domain": "economy",
+      "file_name": "1980-1991苏联计划经济运行机制说明.docx",
+      "file_sha256": "97c11297f8f4c5f0133af23c89864efa8bb96dd525306a8a59b0ab10bdf3c3b9",
+      "keyword_counts": {
+        "供应": 99,
+        "共和国": 261,
+        "横向经济联系": 17,
+        "物资": 109,
+        "计划": 281,
+        "财政": 80
+      },
+      "local_package_path": "scripts/mechanism_sources/1980-1991苏联计划经济运行机制说明.docx",
+      "paragraph_count": 331,
+      "source_id": "MECH-SRC-01",
+      "source_name": "1980—1991年苏联计划经济运行机制说明",
+      "source_type": "planned_economy",
+      "table_count": 11,
+      "table_row_count": 58,
+      "visibility_level": "backend"
+    },
+    {
+      "domain": "politics",
+      "file_name": "1985-1991苏共中央与全苏中央机关派系斗争机制研究.docx",
+      "file_sha256": "06b3747f892a9b7ddacfdea0efd7964a4a6b9484c4e6e7063258469d498d8f52",
+      "keyword_counts": {
+        "书记处": 13,
+        "共和国": 142,
+        "干部": 96,
+        "意识形态": 48,
+        "政治局": 22,
+        "派系": 62
+      },
+      "local_package_path": "scripts/mechanism_sources/1985-1991苏共中央与全苏中央机关派系斗争机制研究.docx",
+      "paragraph_count": 468,
+      "source_id": "MECH-SRC-02",
+      "source_name": "1985—1991年苏共中央及全苏中央机关派系斗争机制研究",
+      "source_type": "central_faction_struggle",
+      "table_count": 8,
+      "table_row_count": 68,
+      "visibility_level": "backend"
+    },
+    {
+      "domain": "politburo_politics",
+      "file_name": "1985-1991苏共中央政治局权力斗争与派系机制研究.docx",
+      "file_sha256": "800e6e353be23926529b566820e16459826f52e00e431c31427e1af76ee41a2a",
+      "keyword_counts": {
+        "书记处": 38,
+        "候补委员": 27,
+        "干部": 139,
+        "总书记": 30,
+        "政治局": 225,
+        "斗争": 40,
+        "权力": 63
+      },
+      "local_package_path": "scripts/mechanism_sources/1985-1991苏共中央政治局权力斗争与派系机制研究.docx",
+      "paragraph_count": 732,
+      "source_id": "MECH-SRC-03",
+      "source_name": "1985—1991年苏共中央政治局内部权力制衡、派系斗争与意识形态矛盾机制研究",
+      "source_type": "politburo_faction_struggle",
+      "table_count": 15,
+      "table_row_count": 118,
+      "visibility_level": "backend"
+    }
+  ],
+  "table_count": 34,
+  "topic_row_count": 51,
+  "topic_rows": [
+    {
+      "paragraph_ordinal": 1,
+      "row_id": "MECH-TOPIC-0001",
+      "source_excerpt": "1980—1991年苏联五年计划与日常计划经济运行机制说明",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "计划编制",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 2,
+      "row_id": "MECH-TOPIC-0002",
+      "source_excerpt": "全联盟—共和国计划编制、计划执行、物资调配、横向经济联系、基础设施建设与财政税收机制",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "计划编制",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 6,
+      "row_id": "MECH-TOPIC-0003",
+      "source_excerpt": "本报告以1980—1991年为时间范围，解释苏联五年计划和日常计划经济在全联盟与各加盟共和国范围内的运行规则。报告特别关注计划编制、计划执行、物资协调、生产安排、共和国间横向经济联系、全联盟基础设施建设、道路桥梁和铁路建设、全联盟税收与共和国预算关系，以及戈尔巴乔夫后期计划经济在经济机制上如何被削弱和破坏。",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "计划编制",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 2,
+      "row_id": "MECH-TOPIC-0004",
+      "source_excerpt": "全联盟—共和国计划编制、计划执行、物资调配、横向经济联系、基础设施建设与财政税收机制",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "物资供应",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 6,
+      "row_id": "MECH-TOPIC-0005",
+      "source_excerpt": "本报告以1980—1991年为时间范围，解释苏联五年计划和日常计划经济在全联盟与各加盟共和国范围内的运行规则。报告特别关注计划编制、计划执行、物资协调、生产安排、共和国间横向经济联系、全联盟基础设施建设、道路桥梁和铁路建设、全联盟税收与共和国预算关系，以及戈尔巴乔夫后期计划经济在经济机制上如何被削弱和破坏。",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "物资供应",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 7,
+      "row_id": "MECH-TOPIC-0006",
+      "source_excerpt": "报告的核心判断是：苏联计划经济的生命线并非单一年度产量指标，而是通过物资平衡、国家订货、供应限额、跨共和国合同、统一运输、预算再分配和银行结算形成的横向再生产网络。1989年共和国商品交换总额中，共和国间交换占55%，说明苏联经济空间高度依赖跨共和国实物流和计划价格体系。1990—1991年共和国主权化、企业自主化、财政地方化和物资供应去中心化同时发生，使旧的纵向计划约束削弱，而新的市场契约和统一财政—货币规则尚未建立，最终造成横向经济联系断裂、中央财政能力下降、基础部门运行",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "物资供应",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 2,
+      "row_id": "MECH-TOPIC-0007",
+      "source_excerpt": "全联盟—共和国计划编制、计划执行、物资调配、横向经济联系、基础设施建设与财政税收机制",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "财政货币",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 6,
+      "row_id": "MECH-TOPIC-0008",
+      "source_excerpt": "本报告以1980—1991年为时间范围，解释苏联五年计划和日常计划经济在全联盟与各加盟共和国范围内的运行规则。报告特别关注计划编制、计划执行、物资协调、生产安排、共和国间横向经济联系、全联盟基础设施建设、道路桥梁和铁路建设、全联盟税收与共和国预算关系，以及戈尔巴乔夫后期计划经济在经济机制上如何被削弱和破坏。",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "财政货币",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 7,
+      "row_id": "MECH-TOPIC-0009",
+      "source_excerpt": "报告的核心判断是：苏联计划经济的生命线并非单一年度产量指标，而是通过物资平衡、国家订货、供应限额、跨共和国合同、统一运输、预算再分配和银行结算形成的横向再生产网络。1989年共和国商品交换总额中，共和国间交换占55%，说明苏联经济空间高度依赖跨共和国实物流和计划价格体系。1990—1991年共和国主权化、企业自主化、财政地方化和物资供应去中心化同时发生，使旧的纵向计划约束削弱，而新的市场契约和统一财政—货币规则尚未建立，最终造成横向经济联系断裂、中央财政能力下降、基础部门运行",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "财政货币",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 2,
+      "row_id": "MECH-TOPIC-0010",
+      "source_excerpt": "全联盟—共和国计划编制、计划执行、物资调配、横向经济联系、基础设施建设与财政税收机制",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "横向联系",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 6,
+      "row_id": "MECH-TOPIC-0011",
+      "source_excerpt": "本报告以1980—1991年为时间范围，解释苏联五年计划和日常计划经济在全联盟与各加盟共和国范围内的运行规则。报告特别关注计划编制、计划执行、物资协调、生产安排、共和国间横向经济联系、全联盟基础设施建设、道路桥梁和铁路建设、全联盟税收与共和国预算关系，以及戈尔巴乔夫后期计划经济在经济机制上如何被削弱和破坏。",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "横向联系",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 7,
+      "row_id": "MECH-TOPIC-0012",
+      "source_excerpt": "报告的核心判断是：苏联计划经济的生命线并非单一年度产量指标，而是通过物资平衡、国家订货、供应限额、跨共和国合同、统一运输、预算再分配和银行结算形成的横向再生产网络。1989年共和国商品交换总额中，共和国间交换占55%，说明苏联经济空间高度依赖跨共和国实物流和计划价格体系。1990—1991年共和国主权化、企业自主化、财政地方化和物资供应去中心化同时发生，使旧的纵向计划约束削弱，而新的市场契约和统一财政—货币规则尚未建立，最终造成横向经济联系断裂、中央财政能力下降、基础部门运行",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "横向联系",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 7,
+      "row_id": "MECH-TOPIC-0013",
+      "source_excerpt": "报告的核心判断是：苏联计划经济的生命线并非单一年度产量指标，而是通过物资平衡、国家订货、供应限额、跨共和国合同、统一运输、预算再分配和银行结算形成的横向再生产网络。1989年共和国商品交换总额中，共和国间交换占55%，说明苏联经济空间高度依赖跨共和国实物流和计划价格体系。1990—1991年共和国主权化、企业自主化、财政地方化和物资供应去中心化同时发生，使旧的纵向计划约束削弱，而新的市场契约和统一财政—货币规则尚未建立，最终造成横向经济联系断裂、中央财政能力下降、基础部门运行",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "企业机制",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 10,
+      "row_id": "MECH-TOPIC-0014",
+      "source_excerpt": "2. 二、1980年代苏联计划经济的组织架构：从全联盟目标到企业任务",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "企业机制",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 12,
+      "row_id": "MECH-TOPIC-0015",
+      "source_excerpt": "4. 四、计划执行的日常机制：国家订货、合同、供应、发运、结算与仲裁",
+      "source_id": "MECH-SRC-01",
+      "source_type": "planned_economy",
+      "topic": "企业机制",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 3,
+      "row_id": "MECH-TOPIC-0016",
+      "source_excerpt": "资料口径：1985年3月至1991年12月；机构口径：苏共中央政治局、书记处、中央委员会及其主要职能部门，苏联最高苏维埃、人民代表大会、部长会议、国家计划与经济管理机关、强力机关以及联盟—共和国关系中的全苏中央机关。",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "政治局书记处",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 6,
+      "row_id": "MECH-TOPIC-0017",
+      "source_excerpt": "1985—1991年苏共中央内部斗争的历史意义，不在于若干个人之间的权力竞争，而在于苏联党国体制的统合机制在改革过程中逐级失效。戈尔巴乔夫最初依靠政治局和书记处推动“加速”和干部更新，形成包含组织纪律派、经济行政派、意识形态更新派和外交改革派的复合联盟；但改革一旦进入公开性、干部竞争、党政分开、人民代表大会、取消宪法第六条和新联盟条约阶段，原先被同一政治语言包裹的各派目标开始分裂。党内斗争先是表现为对干部政策和反官僚主义的解释权争夺，继而演化为关于斯大林问题、社会主义道路、党",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "政治局书记处",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 62,
+      "row_id": "MECH-TOPIC-0018",
+      "source_excerpt": "本报告所称“苏共中央以及其他苏联全苏中央机关的内部派系斗争”，并不把1985—1991年的政治分化简单理解为若干固定集团之间的权力争夺，而是将其界定为党国体制内部围绕政治合法性、干部任免权、意识形态解释权、经济改革方向、联盟国家结构、强力机关使用边界以及对外战略路线而形成的流动性政治联盟、制度性利益集团和公开化政治平台之间的持续冲突。这里的“派系”不是苏共党章意义上的合法派别；在1985—1988年，它主要表现为政治局、书记处、中央各部、部长会议系统、强力机关和共和国党委之间",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "政治局书记处",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 1,
+      "row_id": "MECH-TOPIC-0019",
+      "source_excerpt": "1985—1991年苏共中央及全苏中央机关内部派系斗争、政治斗争与意识形态斗争的机制研究",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "意识形态",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 6,
+      "row_id": "MECH-TOPIC-0020",
+      "source_excerpt": "1985—1991年苏共中央内部斗争的历史意义，不在于若干个人之间的权力竞争，而在于苏联党国体制的统合机制在改革过程中逐级失效。戈尔巴乔夫最初依靠政治局和书记处推动“加速”和干部更新，形成包含组织纪律派、经济行政派、意识形态更新派和外交改革派的复合联盟；但改革一旦进入公开性、干部竞争、党政分开、人民代表大会、取消宪法第六条和新联盟条约阶段，原先被同一政治语言包裹的各派目标开始分裂。党内斗争先是表现为对干部政策和反官僚主义的解释权争夺，继而演化为关于斯大林问题、社会主义道路、党",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "意识形态",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 62,
+      "row_id": "MECH-TOPIC-0021",
+      "source_excerpt": "本报告所称“苏共中央以及其他苏联全苏中央机关的内部派系斗争”，并不把1985—1991年的政治分化简单理解为若干固定集团之间的权力争夺，而是将其界定为党国体制内部围绕政治合法性、干部任免权、意识形态解释权、经济改革方向、联盟国家结构、强力机关使用边界以及对外战略路线而形成的流动性政治联盟、制度性利益集团和公开化政治平台之间的持续冲突。这里的“派系”不是苏共党章意义上的合法派别；在1985—1988年，它主要表现为政治局、书记处、中央各部、部长会议系统、强力机关和共和国党委之间",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "意识形态",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 3,
+      "row_id": "MECH-TOPIC-0022",
+      "source_excerpt": "资料口径：1985年3月至1991年12月；机构口径：苏共中央政治局、书记处、中央委员会及其主要职能部门，苏联最高苏维埃、人民代表大会、部长会议、国家计划与经济管理机关、强力机关以及联盟—共和国关系中的全苏中央机关。",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "行政机关",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 6,
+      "row_id": "MECH-TOPIC-0023",
+      "source_excerpt": "1985—1991年苏共中央内部斗争的历史意义，不在于若干个人之间的权力竞争，而在于苏联党国体制的统合机制在改革过程中逐级失效。戈尔巴乔夫最初依靠政治局和书记处推动“加速”和干部更新，形成包含组织纪律派、经济行政派、意识形态更新派和外交改革派的复合联盟；但改革一旦进入公开性、干部竞争、党政分开、人民代表大会、取消宪法第六条和新联盟条约阶段，原先被同一政治语言包裹的各派目标开始分裂。党内斗争先是表现为对干部政策和反官僚主义的解释权争夺，继而演化为关于斯大林问题、社会主义道路、党",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "行政机关",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 7,
+      "row_id": "MECH-TOPIC-0024",
+      "source_excerpt": "报告的基本判断是：苏联解体并非由单一派系单独造成，而是由改革型党国体制在去中心化过程中未能建立替代性协调机制所导致。改革削弱了旧的党政垂直链条，但法律、联邦、财政、市场和政党竞争机制没有同步成熟；由此，派系斗争从可管理的路线分歧外溢为社会动员、经济失序、民族主权化、强力机关政治化和外交战略争议。",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "行政机关",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 3,
+      "row_id": "MECH-TOPIC-0025",
+      "source_excerpt": "资料口径：1985年3月至1991年12月；机构口径：苏共中央政治局、书记处、中央委员会及其主要职能部门，苏联最高苏维埃、人民代表大会、部长会议、国家计划与经济管理机关、强力机关以及联盟—共和国关系中的全苏中央机关。",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "共和国主权",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 6,
+      "row_id": "MECH-TOPIC-0026",
+      "source_excerpt": "1985—1991年苏共中央内部斗争的历史意义，不在于若干个人之间的权力竞争，而在于苏联党国体制的统合机制在改革过程中逐级失效。戈尔巴乔夫最初依靠政治局和书记处推动“加速”和干部更新，形成包含组织纪律派、经济行政派、意识形态更新派和外交改革派的复合联盟；但改革一旦进入公开性、干部竞争、党政分开、人民代表大会、取消宪法第六条和新联盟条约阶段，原先被同一政治语言包裹的各派目标开始分裂。党内斗争先是表现为对干部政策和反官僚主义的解释权争夺，继而演化为关于斯大林问题、社会主义道路、党",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "共和国主权",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 7,
+      "row_id": "MECH-TOPIC-0027",
+      "source_excerpt": "报告的基本判断是：苏联解体并非由单一派系单独造成，而是由改革型党国体制在去中心化过程中未能建立替代性协调机制所导致。改革削弱了旧的党政垂直链条，但法律、联邦、财政、市场和政党竞争机制没有同步成熟；由此，派系斗争从可管理的路线分歧外溢为社会动员、经济失序、民族主权化、强力机关政治化和外交战略争议。",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "共和国主权",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 3,
+      "row_id": "MECH-TOPIC-0028",
+      "source_excerpt": "资料口径：1985年3月至1991年12月；机构口径：苏共中央政治局、书记处、中央委员会及其主要职能部门，苏联最高苏维埃、人民代表大会、部长会议、国家计划与经济管理机关、强力机关以及联盟—共和国关系中的全苏中央机关。",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "紧急状态",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 6,
+      "row_id": "MECH-TOPIC-0029",
+      "source_excerpt": "1985—1991年苏共中央内部斗争的历史意义，不在于若干个人之间的权力竞争，而在于苏联党国体制的统合机制在改革过程中逐级失效。戈尔巴乔夫最初依靠政治局和书记处推动“加速”和干部更新，形成包含组织纪律派、经济行政派、意识形态更新派和外交改革派的复合联盟；但改革一旦进入公开性、干部竞争、党政分开、人民代表大会、取消宪法第六条和新联盟条约阶段，原先被同一政治语言包裹的各派目标开始分裂。党内斗争先是表现为对干部政策和反官僚主义的解释权争夺，继而演化为关于斯大林问题、社会主义道路、党",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "紧急状态",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 7,
+      "row_id": "MECH-TOPIC-0030",
+      "source_excerpt": "报告的基本判断是：苏联解体并非由单一派系单独造成，而是由改革型党国体制在去中心化过程中未能建立替代性协调机制所导致。改革削弱了旧的党政垂直链条，但法律、联邦、财政、市场和政党竞争机制没有同步成熟；由此，派系斗争从可管理的路线分歧外溢为社会动员、经济失序、民族主权化、强力机关政治化和外交战略争议。",
+      "source_id": "MECH-SRC-02",
+      "source_type": "central_faction_struggle",
+      "topic": "紧急状态",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 1,
+      "row_id": "MECH-TOPIC-0031",
+      "source_excerpt": "1985—1991年苏共中央政治局内部权力制衡、派系斗争与意识形态矛盾的机制研究",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "制度性制衡",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 6,
+      "row_id": "MECH-TOPIC-0032",
+      "source_excerpt": "二、政治局作为制度性制衡装置的组织原理",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "制度性制衡",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 9,
+      "row_id": "MECH-TOPIC-0033",
+      "source_excerpt": "五、核心委员的履历、性格、网络与权力制衡功能",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "制度性制衡",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 1,
+      "row_id": "MECH-TOPIC-0034",
+      "source_excerpt": "1985—1991年苏共中央政治局内部权力制衡、派系斗争与意识形态矛盾的机制研究",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "阶段结构",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 7,
+      "row_id": "MECH-TOPIC-0035",
+      "source_excerpt": "三、1985—1991年政治斗争的阶段结构",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "阶段结构",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 16,
+      "row_id": "MECH-TOPIC-0036",
+      "source_excerpt": "1985—1991年的苏共中央政治局，不能简单理解为一个封闭的“最高决策会议”，也不能机械套用“改革派—保守派”的二分法。政治局在戈尔巴乔夫时期同时承担四种职能：第一，作为总书记权威合法化的确认机关；第二，作为干部路线、经济路线、意识形态路线和外交路线之间的仲裁机关；第三，作为联盟中央与共和国党组织之间的资源交换机关；第四，作为党权向国家权力、传媒权力、议会权力和共和国权力外溢时的最后整合机关。正是这四种职能之间的错位，使得政治局内部斗争的真实机制比传统“宫廷斗争”复杂得多。",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "阶段结构",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 1,
+      "row_id": "MECH-TOPIC-0037",
+      "source_excerpt": "1985—1991年苏共中央政治局内部权力制衡、派系斗争与意识形态矛盾的机制研究",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "派系网络",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 3,
+      "row_id": "MECH-TOPIC-0038",
+      "source_excerpt": "说明：本报告以1985年3月至1991年8月苏共中央政治局的实际运行为对象，以俄语历史文献库、戈尔巴乔夫基金会、俄罗斯法律数据库、苏共历史工具书和相关人物档案为基本资料来源。文中所谓“性格特点”不作私人心理诊断，而仅指公开政治行为所显示的决策风格、组织风格、沟通风格和风险偏好；所谓“熟人网络”不指私人密谋关系，而指由地方任职、中央机关任职、行业部门、外交安全系统、意识形态系统、共和国党组织和长期共事关系构成的政治资本结构。",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "派系网络",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 8,
+      "row_id": "MECH-TOPIC-0039",
+      "source_excerpt": "四、派系划分及其动态变化",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "派系网络",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 3,
+      "row_id": "MECH-TOPIC-0040",
+      "source_excerpt": "说明：本报告以1985年3月至1991年8月苏共中央政治局的实际运行为对象，以俄语历史文献库、戈尔巴乔夫基金会、俄罗斯法律数据库、苏共历史工具书和相关人物档案为基本资料来源。文中所谓“性格特点”不作私人心理诊断，而仅指公开政治行为所显示的决策风格、组织风格、沟通风格和风险偏好；所谓“熟人网络”不指私人密谋关系，而指由地方任职、中央机关任职、行业部门、外交安全系统、意识形态系统、共和国党组织和长期共事关系构成的政治资本结构。",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "核心委员",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 9,
+      "row_id": "MECH-TOPIC-0041",
+      "source_excerpt": "五、核心委员的履历、性格、网络与权力制衡功能",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "核心委员",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 17,
+      "row_id": "MECH-TOPIC-0042",
+      "source_excerpt": "资料处理遵循“公开文献—制度文本—人物履历—事件场景—结构推导”的顺序。首先，以1986年二十七大、1987年1月干部政策全会、1987年6月经济管理改革全会、1988年十九次代表会议、1990年总统制与宪法第六条修改、1990年二十八大、1991年八月事件前后的法律与政治文件，重建制度环境；其次，以政治局组成变化和成员履历重建权力资源分布；再次，以尼娜·安德烈耶娃事件、叶利钦冲突、民族共和国危机、总统制设立、二十八大改组和八月事件为关键事件，考察派系如何由隐性职能分歧转化为",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "核心委员",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 10,
+      "row_id": "MECH-TOPIC-0043",
+      "source_excerpt": "六、候补委员与边缘席位的政治作用",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "候补委员",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 62,
+      "row_id": "MECH-TOPIC-0044",
+      "source_excerpt": "政治局委员与候补委员的起止时间",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "候补委员",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 193,
+      "row_id": "MECH-TOPIC-0045",
+      "source_excerpt": "候补委员后转委员；书记；宣传、公开性、后期外交事务",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "候补委员",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 3,
+      "row_id": "MECH-TOPIC-0046",
+      "source_excerpt": "说明：本报告以1985年3月至1991年8月苏共中央政治局的实际运行为对象，以俄语历史文献库、戈尔巴乔夫基金会、俄罗斯法律数据库、苏共历史工具书和相关人物档案为基本资料来源。文中所谓“性格特点”不作私人心理诊断，而仅指公开政治行为所显示的决策风格、组织风格、沟通风格和风险偏好；所谓“熟人网络”不指私人密谋关系，而指由地方任职、中央机关任职、行业部门、外交安全系统、意识形态系统、共和国党组织和长期共事关系构成的政治资本结构。",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "共和国代表化",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 11,
+      "row_id": "MECH-TOPIC-0047",
+      "source_excerpt": "七、1990—1991年“共和国代表化政治局”的结构变形",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "共和国代表化",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 16,
+      "row_id": "MECH-TOPIC-0048",
+      "source_excerpt": "1985—1991年的苏共中央政治局，不能简单理解为一个封闭的“最高决策会议”，也不能机械套用“改革派—保守派”的二分法。政治局在戈尔巴乔夫时期同时承担四种职能：第一，作为总书记权威合法化的确认机关；第二，作为干部路线、经济路线、意识形态路线和外交路线之间的仲裁机关；第三，作为联盟中央与共和国党组织之间的资源交换机关；第四，作为党权向国家权力、传媒权力、议会权力和共和国权力外溢时的最后整合机关。正是这四种职能之间的错位，使得政治局内部斗争的真实机制比传统“宫廷斗争”复杂得多。",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "共和国代表化",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 1,
+      "row_id": "MECH-TOPIC-0049",
+      "source_excerpt": "1985—1991年苏共中央政治局内部权力制衡、派系斗争与意识形态矛盾的机制研究",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "政策影响",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 3,
+      "row_id": "MECH-TOPIC-0050",
+      "source_excerpt": "说明：本报告以1985年3月至1991年8月苏共中央政治局的实际运行为对象，以俄语历史文献库、戈尔巴乔夫基金会、俄罗斯法律数据库、苏共历史工具书和相关人物档案为基本资料来源。文中所谓“性格特点”不作私人心理诊断，而仅指公开政治行为所显示的决策风格、组织风格、沟通风格和风险偏好；所谓“熟人网络”不指私人密谋关系，而指由地方任职、中央机关任职、行业部门、外交安全系统、意识形态系统、共和国党组织和长期共事关系构成的政治资本结构。",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "政策影响",
+      "visibility_level": "backend"
+    },
+    {
+      "paragraph_ordinal": 6,
+      "row_id": "MECH-TOPIC-0051",
+      "source_excerpt": "二、政治局作为制度性制衡装置的组织原理",
+      "source_id": "MECH-SRC-03",
+      "source_type": "politburo_faction_struggle",
+      "topic": "政策影响",
+      "visibility_level": "backend"
+    }
+  ],
+  "visibility_level": "backend"
+}
